@@ -6,10 +6,10 @@
 from curvesimulator.curvesim import curvesim
 curvesim("MyConfigFileName.ini")
 ```
-This script will 
-* read the config file
-* simulate the motions of the bodies
-* produce a video of the moving bodies and the resulting lightcurve
+This script 
+* reads the config file
+* simulates the motions of the bodies
+* produces a [video](https://github.com/lichtgestalter/curvesimulator/wiki/Video) of the moving bodies and the resulting lightcurve
 
 Everything else you configure in the [config file](https://github.com/lichtgestalter/curvesimulator/wiki/Config-file).
 
@@ -29,4 +29,4 @@ _bodies_
 
 _lightcurve_
 
-Printing out parameters, bodies and lightcurve gives you just some basic information. Use a debugger to see what data is available in these objects.
+Printing out parameters, bodies and lightcurve gives you just some basic information. Use a debugger to see exactly what data is available in these objects.
