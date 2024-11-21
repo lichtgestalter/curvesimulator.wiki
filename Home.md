@@ -23,10 +23,10 @@ print(parameters)
 print(bodies)
 print(lightcurve)
 ```
-_parameters_ contains the parameters from the config file, but also some parameters derived from that.
+_parameters_ contains the parameters (except those of the celestial bodies) from the config file, but also some parameters derived from that.
 
-_bodies_ 
+_bodies_ contains the parameters of the celestial bodies from the config file and a lot of parameters derived from that. It also contains in _bodies[n].positions_ all 3D positions of each body that were calculated during the simulation. (_n_ is the index of the body, starting with 0.)
 
-_lightcurve_
+_lightcurve.array_ contains every brightness value that has been calculated during the simulation.
 
-Printing out parameters, bodies and lightcurve gives you just some basic information. Use a debugger to see exactly what data is available in these objects.
+Printing out _parameters_, _bodies_ and _lightcurve_ gives you just some basic information. Use a debugger to see exactly what data is available in these objects.
