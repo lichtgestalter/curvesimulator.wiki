@@ -1,7 +1,5 @@
 # How to use curvesimulator in your Python code
 
-Check the documentation on the curvesimulator's [GitHub Wiki](https://github.com/lichtgestalter/curvesimulator/wiki)
-
 ## Short version
 
 ```python
