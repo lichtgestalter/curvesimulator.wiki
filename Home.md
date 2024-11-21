@@ -6,8 +6,12 @@
 from curvesimulator.curvesim import curvesim
 curvesim("MyConfigFileName.ini")
 ```
-Yes, that's it. Everything else you configure in the config file.
-This script will read the config file, simulate the motion of the bodies and produce a video of this.
+This script will 
+* read the config file
+* simulate the motions of the bodies
+* produce a video of the moving bodies and the resulting lightcurve
+
+Everything else you configure in the [config file](https://github.com/lichtgestalter/curvesimulator/wiki/Config-file).
 
 ## Long version
 
