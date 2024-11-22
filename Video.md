@@ -1,6 +1,8 @@
 What does the video show?
 
-left view (top view when i=90°):   projection (x,y,z) -> (x,z), order = -y (minus y-axis points to viewer)
+For exoplanets, an inclination of 90 degrees typically means that the orbital plane is viewed edge-on from Earth.
 
-right view (edge view when i=90°): projection (x,y,z) -> (x,y), order =  z       (z-axis points to viewer)
+For star systems whose planets have an inclination of about 90 degrees, the top left part of the video displays an overhead view of the planet's orbits by projecting the 3D space (x,y,z) onto 2D space (x,z) with the y-axis pointing away from Earth.
+
+Accordingly, the top right part of the video then displays an edge-on view of the planet's orbits by projecting the 3D space (x,y,z) onto 2D space (x,y) with the z-axis pointing to Earth.
 
