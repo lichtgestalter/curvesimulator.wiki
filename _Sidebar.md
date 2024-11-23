@@ -2,9 +2,9 @@
 
 ## Main Pages
 - [[Home]]
+- [[Your Python Code]]
 - [[Config File]]
 - [[Video]]
-- [[Your Python Code]]
 - [[foo]]
 
 ## Additional Resources
