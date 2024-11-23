@@ -8,5 +8,4 @@
 - [[foo]]
 
 ## Additional Resources
-- [GitHub Repository](https://github.com/lichtgestalter/curvesimulator)
-- [Issue Tracker](https://github.com/lichtgestalter/curvesimulator/issues)
+- [Example Config File](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
