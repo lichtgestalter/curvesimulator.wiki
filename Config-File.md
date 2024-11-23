@@ -1,1 +1,1 @@
-Page about the config file
+This page describes the config file and its parameters.
