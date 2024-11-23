@@ -6,7 +6,7 @@ This page shows how you can use Curvesimulator in your Python code
 from curvesimulator.curvesim import curvesim
 curvesim("MyConfigFileName.ini")
 ```
-This script 
+The above script 
 * reads the config file
 * simulates the motions of the bodies
 * produces a [video](https://github.com/lichtgestalter/curvesimulator/wiki/Video) of the moving bodies and the resulting lightcurve
