@@ -4,9 +4,9 @@
 - [[Home]]
 - [[Config File]]
 - [[Video]]
-- [[API Documentation]]
-- [[Troubleshooting]]
+- [[Your Python Code]]
+- [[foo]]
 
 ## Additional Resources
-- [GitHub Repository](https://github.com/username/project)
-- [Issue Tracker](https://github.com/username/project/issues)
+- [GitHub Repository](https://github.com/lichtgestalter/curvesimulator)
+- [Issue Tracker](https://github.com/lichtgestalter/curvesimulator/issues)
