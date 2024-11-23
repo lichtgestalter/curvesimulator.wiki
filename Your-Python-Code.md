@@ -1,6 +1,6 @@
-# How to use curvesimulator in your Python code
+This page shows how you can use Curvesimulator in your Python code
 
-## Short version
+### Short version
 
 ```python
 from curvesimulator.curvesim import curvesim
