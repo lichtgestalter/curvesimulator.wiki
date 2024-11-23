@@ -3,7 +3,7 @@
 ## Main Pages
 - [[Home]]
 - [[Your Python Code]]
-- [[Config File]]
+- [[Config File and Parameters]]
 - [[Video]]
 - [[What does Curvesimulator do?]]
 
