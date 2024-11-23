@@ -13,7 +13,7 @@ This script
 
 Everything else you configure in the [config file](https://github.com/lichtgestalter/curvesimulator/wiki/Config-file).
 
-## Long version
+### Long version
 
 If you not just want to produce a video but are also interested in some of the simulation results, use this code:
 ```python
