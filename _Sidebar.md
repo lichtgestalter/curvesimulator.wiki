@@ -2,8 +2,8 @@
 
 ## Main Pages
 - [[Home]]
-- [[Getting Started]]
-- [[Features]]
+- [[Config File]]
+- [[Video]]
 - [[API Documentation]]
 - [[Troubleshooting]]
 
