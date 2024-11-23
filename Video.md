@@ -6,3 +6,4 @@ For star systems whose planets have an inclination of about 90 degrees, the top 
 
 Accordingly, the top right part of the video then displays an edge-on view of the planet's orbits by projecting the 3D space (x,y,z) onto 2D space (x,y) with the z-axis pointing to Earth.
 
+FOO lightcurve BAR
