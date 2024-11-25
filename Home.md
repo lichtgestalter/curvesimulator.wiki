@@ -14,9 +14,5 @@ CurveSimulator uses ffmpeg to convert the data into a video. Download an executa
 
 For questions and comments open an issue on [GitHub](https://github.com/lichtgestalter/curvesimulator/issues).
 
+Find out more about [how CurveSimulator works](How-CurveSimulator-works).
 
-- [[Your Python Code]]
-- [[How CurveSimulator works]]
-
-
-- [Example videos](https://www.youtube.com/@lichterzauber/playlists)
