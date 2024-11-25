@@ -5,7 +5,7 @@
 - [[Your Python Code]]
 - [[Config File and Parameters]]
 - [[Video]]
-- [[What does Curvesimulator do?]]
+- [[CurveSimulator's functionality]]
 
 ## Additional Resources
 - [Example videos](https://www.youtube.com/@lichterzauber/playlists)
