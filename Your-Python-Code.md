@@ -25,7 +25,7 @@ print(lightcurve)
 ```
 _parameters_ contains the parameters (except those of the celestial bodies) from the config file, but also some parameters derived from that.
 
-_bodies_ contains the parameters of the celestial bodies from the config file and a lot of parameters derived from that. It also contains in _bodies[n].positions_ all 3D positions of each body that were calculated during the simulation. (_n_ is the index of the body, starting with 0.)
+_bodies_ contains the parameters of the celestial bodies from the config file and a lot of parameters derived from that. It also contains in _bodies[n].positions_ all 3D positions of each body that were calculated during the simulation. (Where _n_ is the index of the body, starting with 0.)
 
 _lightcurve.array_ contains every brightness value that has been calculated during the simulation.
 
