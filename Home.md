@@ -1,5 +1,9 @@
+[configuration file]([[Config File and Parameters]])
+
+[configuration file]([Config File and Parameters])
+
 [configuration file](Config File and Parameters)
-[configuration file](Config File and Parameters)
+
 [[Config File and Parameters]]
 
 # CurveSimulator Documentation
