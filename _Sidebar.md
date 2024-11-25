@@ -1,4 +1,4 @@
-# XXX Project Wiki XX
+# CurveSimulator Documentation
 
 - [[Home]]
 - [[Your Python Code]]
