@@ -1,6 +1,6 @@
 xxx
 
-[configuration file](Config File and Parameters)
+[configuration file](Config-File-and-Parameters)
 
 [configuration file]('Config File and Parameters')
 
