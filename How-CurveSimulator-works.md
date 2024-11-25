@@ -3,8 +3,7 @@ The main steps of CurveSimulator's algorithm are
 * Read the parameters from the [configuration file](Config-File-and-Parameters).
 * Initialize the celestial bodies.
 * If not provided in the config file, calculate the state vector of each body from its Kepler orbit parameters.
-* Simulate the movements of the celestial bodies and the total luminosity iteratively. 
-    * Start with the initial state vectors (positions and velocities) of all bodies.
+* Simulate the movements of the celestial bodies and the total luminosity iteratively, starting with the initial state vectors (positions and velocities) of all bodies.
     * Calculate if bodies eclipse each other and how much. Calculate the star system's resulting total luminosity.
     * Calculate the positions of all bodies after a short period of time (defined in the config file), assuming the bodies move in straight lines.
     * Using the bodies' new positions, calculate the gravitational forces between all bodies. Use these to update each body's velocity.
