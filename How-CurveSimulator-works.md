@@ -9,4 +9,4 @@ The main steps of CurveSimulator's algorithm are
     * Calculate the positions of all bodies after a short period of time (defined in the config file), assuming the bodies move in straight lines.
     * Using the bodies' new positions, calculate the gravitational forces between all bodies.
     * Start with the next iteration, using the new positions and velocities of all bodies
-* Use a subsample of the calculated positions and luminosities to generate the video. Calculating the physics is much faster than animating it. Therefore only 1/sampling_rate of the calculated iterations is used as a frame in the animation.
+* Use a subsample of the calculated positions and luminosities to generate the video. Calculating the physics is much faster than animating. Therefore only 1/sampling_rate of the calculated iterations is used as a frame in the animation.
