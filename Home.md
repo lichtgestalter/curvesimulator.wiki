@@ -1,5 +1,7 @@
 [configuration file]([[Config File and Parameters]]) Link, aber Dopplung (Linktext und Seitenname)
 
+[configuration file]([Config File and Parameters]) ???
+
 [configuration file]([Config_File_and_Parameters])  falscher Link
 
 [configuration file](Config File and Parameters) kein Link
