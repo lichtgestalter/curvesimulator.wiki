@@ -6,6 +6,6 @@ For star systems whose planets have an inclination of about 90 degrees, the top 
 
 Accordingly, the top right part of the video then displays an edge-on view of the planet's orbits by projecting the 3D space (x,y,z) onto 2D space (x,y) with the z-axis pointing to Earth.
 
-Have a look at this [Example Video](https://github.com/lichtgestalter/curvesimulator/blob/master/animations/SolarSystem.mp4) (To download, click on the 'download raw file' icon on the right).
+Have a look at this [Example Video](https://github.com/lichtgestalter/curvesimulator/blob/master/animations/SolarSystem.mp4) (To download, click on the 'download raw file' icon on the right). Or watch this version with awful compression artefacts courtesy of youtube (https://youtu.be/7diyCCIqiIc).
 
 FOO lightcurve BAR
