@@ -1,5 +1,9 @@
 [configuration file](Config File and Parameters)
 
+[configuration file]('Config File and Parameters')
+
+[configuration file]("Config File and Parameters")
+
 [configuration file]([[Config File and Parameters]]) Link, aber Dopplung (Linktext und Seitenname)
 
 [configuration file]([Config File and Parameters]) kein Link
