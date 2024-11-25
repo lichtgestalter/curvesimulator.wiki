@@ -1,7 +1,7 @@
 This page describes the config file and its parameters.
 
 
-
+```python
 [Example Config File](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
 
 
@@ -95,3 +95,4 @@ color = 0.01, 0.99, 0.01                   # RGB value in animation
 ;t = 0                                      # [s] arbitrary point in time (typically time since last time of transit)
 ;beta = None                                # Limb darkening
 ;color = 0.71, 0.09, 0.41                   # RGB value in animation
+```
