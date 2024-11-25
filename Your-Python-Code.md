@@ -1,4 +1,4 @@
-This page shows how you can use Curvesimulator in your Python code
+This page shows how you can use CurveSimulator in your Python code
 
 ### Short version
 
