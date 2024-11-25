@@ -1,21 +1,3 @@
-xxx
-
-[configuration file](Config-File-and-Parameters)
-
-[configuration file]('Config File and Parameters')
-
-[configuration file]("Config File and Parameters")
-
-[configuration file]([[Config File and Parameters]]) Link, aber Dopplung (Linktext und Seitenname)
-
-[configuration file]([Config File and Parameters]) kein Link
-
-[configuration file]([Config_File_and_Parameters])  falscher Link
-
-[configuration file](Config File and Parameters) kein Link
-
-[[Config File and Parameters]] Link, aber nur mit Seitennamen
-
 # CurveSimulator Documentation
 
 CurveSimulator: A Star System and Lightcurve Simulator
@@ -24,7 +6,7 @@ CurveSimulator generates a [video](Video) of the movements and eclipses of celes
 
 It takes just 2 lines of python code to produce the video.
 
-In a [configuration file](Config File and Parameters), specify the physical properties of the stars and planets in your system. Also, provide some parameters of the video you want to make. The meaning of the configuration parameters is documented here and in an [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini).
+In a [configuration file](Config-File-and-Parameters), specify the physical properties of the stars and planets in your system. Also, provide some parameters of the video you want to make. The meaning of the configuration parameters is documented here and in an [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini).
 
 CurveSimulator is fast and the videos use little disk space. A video takes about the same time to produce as its playing time and uses less than 0.5 MB disc space per minute.
 
