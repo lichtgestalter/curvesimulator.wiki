@@ -1,4 +1,4 @@
-# Curvesimulator Documentation
+# CurveSimulator Documentation
 
 
 FOO [video](https://github.com/lichtgestalter/curvesimulator/wiki/Video)
