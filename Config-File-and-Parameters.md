@@ -1,10 +1,8 @@
 This page describes the config file and its parameters.
 
-
-```python
 [Example Config File](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
 
-
+```python
 [DEFAULT]
 
 [Astronomical Constants]
