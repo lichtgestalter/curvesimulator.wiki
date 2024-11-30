@@ -11,10 +11,7 @@ The config file consists of these sections:
 * plus a section for each celestial body in your simulation
 
 
-# Astronomical Constants
-## Astronomical Constants
 ### Astronomical Constants
-#### Astronomical Constants
 
 ```python
 [Astronomical Constants]
@@ -32,6 +29,7 @@ v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit wa
 ```
 
 
+### Video
 
 ```python
 [Video]
@@ -44,6 +42,8 @@ sampling_rate = 200          # <int> Calculating the physics is much faster than
 ```
 
 
+
+### Scale
 
 ```python
 [Scale]
@@ -60,6 +60,7 @@ max_radius = 0.5             # [%] <float> (if autoscale on) maximum radius of l
 ```
 
 
+### Plot
 
 ```python
 [Plot]
@@ -75,16 +76,21 @@ red_dot_width = 1/200        # <float> relative width of red dot in lightcurve p
 ```
 
 
+### Debug      
 
 ```python
 [Debug]                       # For debugging purposes only. Ignore the whole section if you aren't a curvesimulator developer.
 # debug_L = [0, 20, 40, 88] # run funktion debug_print_points for these values of L. First value should be 0.
 debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for these values of L. First value should be 0.
+```
+
+### Celestial Body Section
 
 # all following sections define physical bodies in the simulation
 # the section names define the names of the bodies
 ;[ExampleBody]
 
+```python
 [Sun]
 body_type = star                           # star/planet
 mass = 1.0 * m_sun                         # [kg]
