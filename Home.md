@@ -24,7 +24,7 @@ Find out more about [how CurveSimulator works](How-CurveSimulator-works).
 
 4. Download this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) to the same directory as your Python script.
 
-5. Run your script. If all went well, you have just generated your first video with CurveSimulator. If not [contact me](https://github.com/lichtgestalter/curvesimulator/issues).
+5. Run your script. If all went well, you have just generated your first video with CurveSimulator. If not, [contact me](https://github.com/lichtgestalter/curvesimulator/issues).
  
 
 
