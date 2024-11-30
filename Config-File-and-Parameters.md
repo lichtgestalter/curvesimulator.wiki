@@ -2,9 +2,16 @@ This page describes the config file and its parameters.
 
 [Example Config File](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
 
-```python
-[DEFAULT]
 
+Astronomical Constants
+Video
+Scale
+Plot
+Debug        # For debugging purposes only. Ignore the whole section if you aren't a curvesimulator developer.
+
+
+
+```python
 [Astronomical Constants]
 # you may use the astronomical constants defined in this section in all following sections, e.g. scope_left = 1.9 * au
 g  = 6.67430e-11             # [m**3/kg/s**2] <float> gravitational constant +/- 0.00015
@@ -17,7 +24,11 @@ m_jup = 1.8981246e27         # [kg]  <float> Jupiter mass
 r_earth = 6.378135e6         # [m]   <float> Earth radius
 m_earth = 5.9720e24          # [kg]  <float> Earth mass
 v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit was circular)
+```
 
+
+
+```python
 [Video]
 video_file = ../animations/testing.mp4  # <string> the resulting video is saved in this file
 frames = 29                  # <int> number of frames of video. Proportional to this program's run time and to the lenght of the animation.
