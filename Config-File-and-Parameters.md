@@ -86,9 +86,8 @@ debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for t
 
 ### Celestial Body Section
 
-# all following sections define physical bodies in the simulation
-# the section names define the names of the bodies
-;[ExampleBody]
+all following sections define physical bodies in the simulation
+the section names define the names of the bodies
 
 ```python
 [Sun]
