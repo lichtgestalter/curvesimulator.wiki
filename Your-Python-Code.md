@@ -11,7 +11,7 @@ The above script
 * simulates the motions of the bodies
 * produces a [video](https://github.com/lichtgestalter/curvesimulator/wiki/Video) of the moving bodies and the resulting lightcurve
 
-Everything else you configure in the [config file](https://github.com/lichtgestalter/curvesimulator/wiki/Config-file).
+Exactly what the program does, gets defined in the [config file](https://github.com/lichtgestalter/curvesimulator/wiki/Config-file).
 
 ### Long version
 
