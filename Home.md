@@ -16,3 +16,13 @@ For questions and comments open an issue on [GitHub](https://github.com/lichtges
 
 Find out more about [how CurveSimulator works](How-CurveSimulator-works).
 
+
+##Getting started
+1. Install the [package](https://pypi.org/project/curvesimulator/), for example with "pip install curvesimulator" ##Getting started##Getting started
+
+2. CurveSimulator uses ffmpeg to convert the data into a video. Download an executable version of ffmpeg from [ffmpeg.org](https://www.ffmpeg.org/download.html). Extract the downloaded zip file and (on Windows) add "yourdriveandpath\FFmpeg\bin" to the environment variable PATH.
+
+3.
+
+
+
