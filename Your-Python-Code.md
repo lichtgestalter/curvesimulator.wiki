@@ -3,7 +3,7 @@ This page shows how you can use CurveSimulator in your Python code
 ### Short version
 
 ```python
-from curvesimulator.curvesim import curvesim
+from curvesimulator import curvesim
 curvesim("MyConfigFileName.ini")
 ```
 The above script 
