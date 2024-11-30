@@ -20,9 +20,12 @@ Find out more about [how CurveSimulator works](How-CurveSimulator-works).
 ## Getting started
 1. Install the [package](https://pypi.org/project/curvesimulator/), for example with "pip install curvesimulator"
 
-2. CurveSimulator uses ffmpeg to convert the data into a video. Download an executable version of ffmpeg from [ffmpeg.org](https://www.ffmpeg.org/download.html). Extract the downloaded zip file and (on Windows) add "yourdriveandpath\FFmpeg\bin" to the environment variable PATH.
+2. CurveSimulator uses ffmpeg to convert the data into a video. Find and download an executable version of ffmpeg via [ffmpeg.org](https://www.ffmpeg.org/download.html). Extract the downloaded zip file and (on Windows) add "yourdriveandpath\FFmpeg\bin" to the environment variable PATH.
 
-3.
+3. Download this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini).
+
+4. Run [this code](Your-Python-Code). If all went well, you have just generated your first video with CurveSimulator.
+ 
 
 
 
