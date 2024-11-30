@@ -1,6 +1,6 @@
 This page describes the config file and its parameters.
 
-See also this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
+Alternatively, have a look at this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini) where each parameter is explained in an inline comment.
 
 The config file consists of these sections:
 * Astronomical Constants
