@@ -11,15 +11,21 @@ The config file consists of these sections:
 * plus a section for each celestial body in your simulation
 
 
-### Astronomical Constants
-you may use the astronomical constants defined in this section in all following sections, e.g. 
 
+
+### Astronomical Constants
 From this section, CurveSimulator uses only g, the gravitational constant. 
 The other parameters are there just for your convenience. You can use them in your definitions of other parameters in the config file.
-Example 1: You can express the size of the visible area in a plot in astronomical units
+
+Example 1: You can express the size of the visible area in a plot in astronomical units:
 ```python
 scope_left = 2.5 * au
 scope_right = 3.3 * au
+```
+
+Example 2: You can express the mass of an exoplanet in jupiter masses:
+```python
+mass = 0.88 * m_jup
 ```
 
 
