@@ -4,7 +4,7 @@ This page shows how you can use CurveSimulator in your Python code
 
 ```python
 from curvesimulator import curvesim
-curvesim("MyConfigFileName.ini")
+curvesim("MyFirstConfigFile.ini")
 ```
 The above script 
 * reads the config file
@@ -18,7 +18,7 @@ Exactly what the program does, gets defined in the [config file](https://github.
 If you not just want to produce a video but are also interested in some of the simulation results, use this code:
 ```python
 from curvesimulator import curvesim
-parameters, bodies, lightcurve = curvesim(config_file="../configurations/SolarSystem.ini")
+parameters, bodies, lightcurve = curvesim("MyFirstConfigFile.ini")
 print(parameters)
 print(bodies)
 print(lightcurve)
