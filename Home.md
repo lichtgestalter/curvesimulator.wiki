@@ -22,9 +22,11 @@ Find out more about [how CurveSimulator works](How-CurveSimulator-works).
 
 2. CurveSimulator uses ffmpeg to convert the data into a video. Find and download an executable version of ffmpeg via [ffmpeg.org](https://www.ffmpeg.org/download.html). Extract the downloaded zip file and (on Windows) add "yourdriveandpath\FFmpeg\bin" to the environment variable PATH.
 
-3. Download this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini).
+3. Create a Python script with [this code](Your-Python-Code).
 
-4. Run [this code](Your-Python-Code). If all went well, you have just generated your first video with CurveSimulator.
+4. Download this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) to same directory as your Python script.
+
+5. Run your script. If all went well, you have just generated your first video with CurveSimulator.
  
 
 
