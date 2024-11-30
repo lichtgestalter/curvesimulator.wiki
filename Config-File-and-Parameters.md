@@ -11,6 +11,10 @@ The config file consists of these sections:
 * plus a section for each celestial body in your simulation
 
 
+# Astronomical Constants
+## Astronomical Constants
+### Astronomical Constants
+#### Astronomical Constants
 
 ```python
 [Astronomical Constants]
