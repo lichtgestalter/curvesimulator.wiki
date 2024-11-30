@@ -14,8 +14,7 @@ The config file consists of these sections:
 
 
 ### Astronomical Constants
-From this section, CurveSimulator uses only g, the gravitational constant. 
-The other parameters are there just for your convenience. You can use them in your definitions of other parameters in the config file.
+The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
 
 Example 1: Expressing the size of the visible area in a plot in astronomical units:
 ```python
