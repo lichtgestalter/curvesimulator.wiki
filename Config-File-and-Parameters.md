@@ -36,6 +36,11 @@ fps = 30                     # <int> frames per second in video. Proportional to
 dt = 3600                    # [s] <int> time difference between iterations. Proportional to the velocity of the objects in the animation. Needs to be small in order to calculate with sufficient precision when objects are close to each other.
 sampling_rate = 200          # <int> Calculating the physics is much faster than animating it. Therefore only 1/sampling_rate of the calculated iterations is used as a frame in the animation.
 
+```
+
+
+
+```python
 [Scale]
 scope_left = 6.0 * au        # [m] <float> scope of left plotting window is [-scope_left, scope_left]. Middle of window is (0.0, 0.0)
 scope_right = 6.0 * au       # [m] <float> scope of right plotting window is [-scope_right, scope_right]. Middle of window is (0.0, 0.0)
@@ -47,6 +52,11 @@ planet_scale_right = 1000.0  # [1] <float> (if autoscale off) animate planets wi
 min_radius = 0.5             # [%] <float> (if autoscale on) radius of smallest body in animation relative to plot scope. radius=1 would fill the whole plot.
 max_radius = 0.5             # [%] <float> (if autoscale on) maximum radius of largest body in animation relative to plot scope. radius=1 would fill the whole plot. If necessary, scaling will be done logaritmically instead of linear.
 
+```
+
+
+
+```python
 [Plot]
 x_unit = d                   # <string> allowed values: s (seconds), h (hours), d (days), m (months), y (years)
 # adjust the following plot parameters in this section only if the plots do not fit well on your screen
@@ -57,6 +67,11 @@ ylim = 1.0                   # <float> left and right view both show y-values be
 red_dot_height = 1/13        # <float> relative height of red dot in lightcurve plot
 red_dot_width = 1/200        # <float> relative width of red dot in lightcurve plot
 
+```
+
+
+
+```python
 [Debug]                       # For debugging purposes only. Ignore the whole section if you aren't a curvesimulator developer.
 # debug_L = [0, 20, 40, 88] # run funktion debug_print_points for these values of L. First value should be 0.
 debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for these values of L. First value should be 0.
