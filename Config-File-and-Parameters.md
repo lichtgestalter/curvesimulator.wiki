@@ -1,13 +1,14 @@
 This page describes the config file and its parameters.
 
-[Example Config File](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
+See also this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/SolarSystem.ini)
 
-
-Astronomical Constants
-Video
-Scale
-Plot
-Debug        # For debugging purposes only. Ignore the whole section if you aren't a curvesimulator developer.
+The config file consists of these sections:
+* Astronomical Constants
+* Video
+* Scale
+* Plot
+* Debug      
+* plus a section for each celestial body in your simulation
 
 
 
