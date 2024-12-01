@@ -48,10 +48,15 @@ v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit wa
 ```python
 [Video]
 video_file = ../animations/testing.mp4  # <string> the resulting video is saved in this file
-frames = 29                  # <int> number of frames of video. Proportional to this program's run time and to the lenght of the animation.
-fps = 30                     # <int> frames per second in video. Proportional to the velocity of the objects in the animation. Inverse proportional to lenght of video.
-dt = 3600                    # [s] <int> time difference between iterations. Proportional to the velocity of the objects in the animation. Needs to be small in order to calculate with sufficient precision when objects are close to each other.
-sampling_rate = 200          # <int> Calculating the physics is much faster than animating it. Therefore only 1/sampling_rate of the calculated iterations is used as a frame in the animation.
+frames = 29                  # <int> number of frames of video. Proportional to this program's run time and to 
+                             # the length of the animation.
+fps = 30                     # <int> frames per second in video. Proportional to the velocity of the objects in 
+                             # the animation. Inverse proportional to length of video.
+dt = 3600                    # [s] <int> time difference between iterations. Proportional to the velocity of the 
+                             # objects in the animation. Needs to be small in order to calculate with sufficient 
+                             # precision when objects are close to each other.
+sampling_rate = 200          # <int> Calculating the physics is much faster than animating it. Therefore only 
+                             # 1/sampling_rate of the calculated iterations is used as a frame in the animation.
 
 ```
 
