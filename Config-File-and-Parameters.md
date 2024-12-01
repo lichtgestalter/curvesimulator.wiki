@@ -25,8 +25,9 @@ Example 2: Expressing the mass of an exoplanet in jupiter masses:
 ```python
 mass = 0.88 * m_jup
 ```
+Do not remove parameters from this section.
 
-This is the whole section. Do not remove parameters from it.
+This is the whole section: 
 ```python
 [Astronomical Constants]
 g  = 6.67430e-11             # [m**3/kg/s**2] <float> gravitational constant +/- 0.00015
