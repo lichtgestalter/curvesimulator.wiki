@@ -14,7 +14,6 @@ The config file consists of these sections:
 
 
 ### Astronomical Constants
-Do not edit this section.
 The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
 
 Example 1: Expressing the size of the visible area in a plot in astronomical units:
@@ -27,7 +26,7 @@ Example 2: Expressing the mass of an exoplanet in jupiter masses:
 mass = 0.88 * m_jup
 ```
 
-
+This is the whole section. Do not remove parameters from it.
 ```python
 [Astronomical Constants]
 g  = 6.67430e-11             # [m**3/kg/s**2] <float> gravitational constant +/- 0.00015
