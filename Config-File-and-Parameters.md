@@ -121,7 +121,7 @@ all following sections define physical bodies in the simulation
 the section names define the names of the bodies
 
 ```python
-[Sun]
+[TestSun]
 body_type = star                           # star/planet
 mass = 1.0 * m_sun                         # [kg]
 radius = 1.0 * r_sun                       # [m]
@@ -131,33 +131,18 @@ velocity = 0.0, 0.0, 0.0                   # [m/s], [m/s], [m/s]
 beta = 2.3                                 # Limb darkening
 color = 0.99, 0.99, 0.11                   # RGB value in animation
 
-[Test]
+[TestPlanet]
 body_type = planet                         # star/planet
 mass = 0.642e24                            # [kg]
 radius = 3346e03                           # [m]
 luminosity = 0.0                           # [W]
-a = 1.001 * au                              # [m] semi-major axis
-e = 0.500000001                          # [1] eccentricity
+a = 1.1 * au                               # [m] semi-major axis
+e = 0.1                                    # [1] eccentricity
 i = 88.0                                   # [deg] inclination. 90° means we see the orbit edge-on.
-longitude_of_ascending_node = 30          # [deg] Ω: longitude of ascending node
-longitude_of_periapsis = 20                 # [deg] ϖ: longitude of periapsis
-L = 1                                      # [deg] mean longitude
-t = 0                                      # [s] arbitrary point in time (typically time since last time of transit)
+longitude_of_ascending_node = 0            # [deg] Ω: longitude of ascending node
+longitude_of_periapsis = 0                 # [deg] ϖ: longitude of periapsis
+L = 0                                      # [deg] mean longitude
+t = 0                                      # [s] arbitrary point in time (typically time since last transit)
 beta = None                                # Limb darkening
 color = 0.01, 0.99, 0.01                   # RGB value in animation
-
-;[Test2]
-;body_type = planet                         # star/planet
-;mass = 0.642e24                            # [kg]
-;radius = 3346e03                           # [m]
-;luminosity = 0.0                           # [W]
-;a = 1.001 * au                              # [m] semi-major axis
-;e = 0.00000001                          # [1] eccentricity
-;i = 88.0                                   # [deg] inclination. 90° means we see the orbit edge-on.
-;longitude_of_ascending_node = 30          # [deg] Ω: longitude of ascending node
-;longitude_of_periapsis = 20                 # [deg] ϖ: longitude of periapsis
-;L = 1                                      # [deg] mean longitude
-;t = 0                                      # [s] arbitrary point in time (typically time since last time of transit)
-;beta = None                                # Limb darkening
-;color = 0.71, 0.09, 0.41                   # RGB value in animation
 ```
