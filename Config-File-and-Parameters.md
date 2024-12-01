@@ -53,9 +53,9 @@ frames = 90                    # <int> number of frames of video. Proportional t
                                # and to the length of the animation.
 fps = 30                       # <int> frames per second in video. Proportional to the velocity of the
                                # objects in the animation. Inverse proportional to length of video.
-dt = 3600                      # [s] <int> time difference between iterations. Proportional to the velocity
-                               # of the objects in the animation. Needs to be small in order to calculate
-                               # with sufficient precision when objects are close to each other.
+dt = 3600                      # [s] <int> time difference between simulation iterations. Proportional to the
+                               # velocity of the objects in the animation. Needs to be small in order to
+                               # calculate with sufficient precision when objects are close to each other.
                                # Reasonable values can easily be under 10 seconds or over 10000 seconds. If
                                # your orbits change after a few rotations then you probably need a smaller value.
 sampling_rate = 200            # <int> Calculating the physics is much faster than animating it. Therefore only 
@@ -68,6 +68,12 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
 
 
 ### Scale
+This section controls the size of objects in the animation.
+
+scope_left and scope_right define the scope of the two plots of the star system, i.e. the real world distance between the left and right border of the plots. 
+
+The other parameters control how large the celestial bodies will be in the animation.
+
 
 ```python
 [Scale]
