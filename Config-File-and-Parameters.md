@@ -60,6 +60,8 @@ dt = 3600                      # [s] <int> time difference between iterations. P
                                # your orbits change after a few rotations then you probably need a smaller value.
 sampling_rate = 200            # <int> Calculating the physics is much faster than animating it. Therefore only 
                                # 1/sampling_rate of the calculated iterations is used as a frame in the animation.
+                               # In other words: The simulation's number of calculated iterations and also the
+                               # length of the array with lightcurve data will be equal to frames * sampling_rate. 
 
 ```
 
@@ -87,7 +89,6 @@ min_radius = 0.5             # [%] <float> (if autoscale on) radius of smallest 
 max_radius = 0.5             # [%] <float> (if autoscale on) maximum radius of largest body in animation 
                              # relative to plot scope. radius=1 would fill the whole plot. 
                              # If necessary, scaling will be done logarithmically instead of linear.
-
 ```
 
 
