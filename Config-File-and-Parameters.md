@@ -70,10 +70,12 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
 ### Scale
 This section controls the size of objects in the animation.
 
-scope_left and scope_right define the scope of the two plots of the star system, i.e. the real world distance between the left and right border of the plots. 
+scope_left and scope_right define the scope of the two views of the star system, i.e. the real world distance between the left and right border of the plots. 
 
-The other parameters control how large the celestial bodies will be in the animation.
+The other parameters control how large the celestial bodies will be in the animation. This is needed to solve the problem that stars are typically so much larger than planets, that a meaningful animation cannot plot stars and planets to scale.
 
+autoscaling = on usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear.
+min_radius max_radius (Beschreibung falsch? Programm Bug?)
 
 ```python
 [Scale]
