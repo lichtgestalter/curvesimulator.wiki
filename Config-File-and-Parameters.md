@@ -69,15 +69,24 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
 
 ```python
 [Scale]
-scope_left = 6.0 * au        # [m] <float> scope of left plotting window is [-scope_left, scope_left]. Middle of window is (0.0, 0.0)
-scope_right = 6.0 * au       # [m] <float> scope of right plotting window is [-scope_right, scope_right]. Middle of window is (0.0, 0.0)
+scope_left = 6.0 * au        # [m] <float> scope of left plotting window is [-scope_left, scope_left].
+                             # Middle of window is (0.0, 0.0)
+scope_right = 6.0 * au       # [m] <float> scope of right plotting window is [-scope_right, scope_right].
+                             # Middle of window is (0.0, 0.0)
 autoscaling = on             # <string> allowed values: on, off
-star_scale_left = 100.0      # [1] <float> (if autoscale off) animate stars with StarScale_left times enlarged radius in left view.
-planet_scale_left = 1000.0   # [1] <float> (if autoscale off) animate planets with PlanetScale_left times enlarged radius in left view.
-star_scale_right = 100.0     # [1] <float> (if autoscale off) animate stars with StarScale_right times enlarged radius in right view.
-planet_scale_right = 1000.0  # [1] <float> (if autoscale off) animate planets with PlanetScale_right times enlarged radius in right view.
-min_radius = 0.5             # [%] <float> (if autoscale on) radius of smallest body in animation relative to plot scope. radius=1 would fill the whole plot.
-max_radius = 0.5             # [%] <float> (if autoscale on) maximum radius of largest body in animation relative to plot scope. radius=1 would fill the whole plot. If necessary, scaling will be done logaritmically instead of linear.
+star_scale_left = 100.0      # [1] <float> (if autoscale off) animate stars with StarScale_left times 
+                             # enlarged radius in left view.
+planet_scale_left = 1000.0   # [1] <float> (if autoscale off) animate planets with PlanetScale_left times
+                             # enlarged radius in left view.
+star_scale_right = 100.0     # [1] <float> (if autoscale off) animate stars with StarScale_right times
+                             # enlarged radius in right view.
+planet_scale_right = 1000.0  # [1] <float> (if autoscale off) animate planets with PlanetScale_right times
+                             # enlarged radius in right view.
+min_radius = 0.5             # [%] <float> (if autoscale on) radius of smallest body in animation relative 
+                             # to plot scope. radius=1 would fill the whole plot.
+max_radius = 0.5             # [%] <float> (if autoscale on) maximum radius of largest body in animation 
+                             # relative to plot scope. radius=1 would fill the whole plot. 
+                             # If necessary, scaling will be done logarithmically instead of linear.
 
 ```
 
