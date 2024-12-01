@@ -14,6 +14,7 @@ The config file consists of these sections:
 
 
 ### Astronomical Constants
+Do not edit this section.
 The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
 
 Example 1: Expressing the size of the visible area in a plot in astronomical units:
