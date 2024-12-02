@@ -78,6 +78,11 @@ _autoscaling = on_ usually gives the best results. The scaling will be done auto
 
 _min_radius_  _max_radius_
 
+_autoscaling = off_
+
+_star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_
+
+
 ```python
 [Scale]
 scope_left = 6.0 * au        # [m] <float> scope of left plotting window is [-scope_left, scope_left].
