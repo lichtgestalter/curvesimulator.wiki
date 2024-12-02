@@ -76,7 +76,7 @@ The other parameters control how large the celestial bodies will be in the anima
 
 _autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear.
 
-min_radius max_radius (Beschreibung falsch? Programm Bug?)
+_min_radius_  _max_radius_
 
 ```python
 [Scale]
@@ -93,10 +93,10 @@ star_scale_right = 100.0     # [1] <float> (if autoscale off) animate stars with
                              # enlarged radius in right view.
 planet_scale_right = 1000.0  # [1] <float> (if autoscale off) animate planets with PlanetScale_right times
                              # enlarged radius in right view.
-min_radius = 0.5             # [%] <float> (if autoscale on) radius of smallest body in animation relative 
-                             # to plot scope. radius=1 would fill the whole plot.
-max_radius = 0.5             # [%] <float> (if autoscale on) maximum radius of largest body in animation 
-                             # relative to plot scope. radius=1 would fill the whole plot. 
+min_radius = 2.0             # [%] <float> (if autoscale on) radius of smallest body in animation relative
+                             # to plot scope. radius=100 would fill the whole plot.
+max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of largest body in animation
+                             # relative to plot scope. radius=100 would fill the whole plot.
                              # If necessary, scaling will be done logarithmically instead of linear.
 ```
 
