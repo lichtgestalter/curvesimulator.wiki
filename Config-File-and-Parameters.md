@@ -75,6 +75,7 @@ _scope_left_ and _scope_right_ define the scope of the two views of the star sys
 The other parameters control how large the celestial bodies will be in the animation. This is needed to solve the problem that stars are typically so much larger than planets, that a meaningful animation cannot plot stars and planets to scale.
 
 _autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear.
+
 min_radius max_radius (Beschreibung falsch? Programm Bug?)
 
 ```python
