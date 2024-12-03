@@ -4,7 +4,6 @@ Alternatively, have a look at this [example config file](https://github.com/lich
 
 The config file consists of the sections _Astronomical Constants_, _Video_, _Scale_, _Plot_, _Debug_ plus a section for each celestial body in your simulation. Do not remove any parameters.
 
-
 ### Astronomical Constants
 ```python
 [Astronomical Constants]
@@ -49,10 +48,7 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
                                # 1/sampling_rate of the calculated iterations is used as a frame in the animation.
                                # In other words: The simulation's number of calculated iterations and also the
                                # length of the array with lightcurve data will be equal to frames * sampling_rate. 
-
 ```
-
-
 
 ### Scale
 This section controls the size of objects in the animation.
@@ -64,7 +60,6 @@ Stars are typically so much larger than planets, that a meaningful animation can
 _autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear. _min_radius_  and _max_radius_ specify the radius of the smallest and the largest object in the animation.
 
 Alternatively, with _autoscaling = off_, you can define independently the scale of stars and planets for the overhead view (left) and the edge-on view (right), using the parameters _star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_.
-
 
 ```python
 [Scale]
@@ -88,13 +83,11 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
                              # If necessary, scaling will be done logarithmically instead of linear.
 ```
 
-
 ### Plot
-
+"This section controls the units of the lightcurve's x-axis, the size of the running red dot on the lightcurve, and the size of the overhead view and edge-on view. Apart from _x_unit_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio."
 ```python
 [Plot]
 x_unit = d                   # <string> allowed values: s (seconds), h (hours), d (days), m (months), y (years)
-# adjust the following plot parameters in this section only if the plots do not fit well on your screen
 figure_width = 16            # <int>   width of figure which contains all plots and animations
 figure_height = 8            # <int>   height of figure which contains all plots and animations
 xlim = 1.25                  # <float> left and right view both show x-values between -Xlim and + Xlim
@@ -103,7 +96,6 @@ red_dot_height = 1/13        # <float> relative height of red dot in lightcurve 
 red_dot_width = 1/200        # <float> relative width of red dot in lightcurve plot
 
 ```
-
 
 ### Debug      
 
