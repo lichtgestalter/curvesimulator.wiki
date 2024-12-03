@@ -6,18 +6,6 @@ The config file consists of the sections _Astronomical Constants_, _Video_, _Sca
 
 
 ### Astronomical Constants
-The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
-
-Example 1: Expressing the size of the visible area in a plot in astronomical units:
-```python
-scope_left = 2.5 * au
-```
-
-Example 2: Expressing the mass of an exoplanet in jupiter masses:
-```python
-mass = 0.88 * m_jup
-```
-
 This is the whole section: 
 ```python
 [Astronomical Constants]
@@ -32,8 +20,17 @@ r_earth = 6.378135e6         # [m]   <float> Earth radius
 m_earth = 5.9720e24          # [kg]  <float> Earth mass
 v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit was circular)
 ```
+The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
 
+Example 1: Expressing the size of the visible area in a plot in astronomical units:
+```python
+scope_left = 2.5 * au
+```
 
+Example 2: Expressing the mass of an exoplanet in jupiter masses:
+```python
+mass = 0.88 * m_jup
+```
 ### Video
 This section controls length and quality of the simulation and the resulting video.
 
