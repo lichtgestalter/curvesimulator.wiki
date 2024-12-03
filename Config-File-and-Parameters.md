@@ -104,7 +104,7 @@ debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for t
                                          # First value should be 0.
 ```
 
-### Celestial Body Section
+### Celestial Body Sections
 
 All following sections define physical bodies in the simulation. The section names define the names of the bodies.
 
