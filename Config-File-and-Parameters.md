@@ -29,9 +29,9 @@ Example 2: Expressing the mass of an exoplanet in jupiter masses:
 ```python
 mass = 0.88 * m_jup
 ```
+
 ### Video
 This section controls length and quality of the simulation and the resulting video.
-
 ```python
 [Video]
 video_file = MyFirstVideo.mp4  # <string> the resulting video is saved in this file
@@ -60,7 +60,6 @@ Stars are typically so much larger than planets, that a meaningful animation can
 _autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear. _min_radius_  and _max_radius_ specify the radius of the smallest and the largest object in the animation.
 
 Alternatively, with _autoscaling = off_, you can define independently the scale of stars and planets for the overhead view (left) and the edge-on view (right), using the parameters _star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_.
-
 ```python
 [Scale]
 scope_left = 6.0 * au        # [m] <float> scope of left plotting window is [-scope_left, scope_left].
@@ -84,7 +83,7 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
 ```
 
 ### Plot
-"This section controls the units of the lightcurve's x-axis, the size of the running red dot on the lightcurve, and the size of the overhead view and edge-on view. Apart from _x_unit_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio."
+This section controls the units of the lightcurve's x-axis, the size of the running red dot on the lightcurve, and the size of the overhead view and edge-on view. Apart from _x_unit_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
 ```python
 [Plot]
 x_unit = d                   # <string> allowed values: s (seconds), h (hours), d (days), m (months), y (years)
@@ -98,17 +97,16 @@ red_dot_width = 1/200        # <float> relative width of red dot in lightcurve p
 ```
 
 ### Debug      
-
+For debugging purposes only. Ignore this section if you aren't a CurveSimulator developer.
 ```python
-[Debug]                       # For debugging purposes only. Ignore the whole section if you aren't a curvesimulator developer.
+[Debug]
 # debug_L = [0, 20, 40, 88] # run funktion debug_print_points for these values of L. First value should be 0.
 debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for these values of L. First value should be 0.
 ```
 
 ### Celestial Body Section
 
-all following sections define physical bodies in the simulation
-the section names define the names of the bodies
+All following sections define physical bodies in the simulation. The section names define the names of the bodies.
 
 ```python
 [TestSun]
