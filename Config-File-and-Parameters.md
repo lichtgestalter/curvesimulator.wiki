@@ -63,9 +63,7 @@ Stars are typically so much larger than planets, that a meaningful animation can
 
 _autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear. _min_radius_  and _max_radius_ specify the radius of the smallest and the largest object in the animation.
 
-Alternatively, with _autoscaling = off_, you can define independently the scale of stars and planets. 
-
-_star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_
+Alternatively, with _autoscaling = off_, you can define independently the scale of stars and planets for the overhead view (left) and the edge-on view (right), using the parameters _star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_.
 
 
 ```python
