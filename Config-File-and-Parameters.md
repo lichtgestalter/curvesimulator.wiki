@@ -101,7 +101,8 @@ For debugging purposes only. Ignore this section if you aren't a CurveSimulator 
 ```python
 [Debug]
 # debug_L = [0, 20, 40, 88] # run funktion debug_print_points for these values of L. First value should be 0.
-debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for these values of L. First value should be 0.
+debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for these values of L. 
+                                         # First value should be 0.
 ```
 
 ### Celestial Body Section
