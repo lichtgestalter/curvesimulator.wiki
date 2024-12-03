@@ -6,7 +6,6 @@ The config file consists of the sections _Astronomical Constants_, _Video_, _Sca
 
 
 ### Astronomical Constants
-This is the whole section: 
 ```python
 [Astronomical Constants]
 g  = 6.67430e-11             # [m**3/kg/s**2] <float> gravitational constant +/- 0.00015
