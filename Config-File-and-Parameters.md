@@ -2,16 +2,7 @@ This page describes the config file and its parameters.
 
 Alternatively, have a look at this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) where each parameter is explained in an inline comment.
 
-The config file consists of these sections:
-* Astronomical Constants
-* Video
-* Scale
-* Plot
-* Debug      
-* plus a section for each celestial body in your simulation
-
-
-
+The config file consists of the sections _Astronomical Constants_, _Video_, _Scale_, _Plot_, _Debug_ plus a section for each celestial body in your simulation.
 
 ### Astronomical Constants
 The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
