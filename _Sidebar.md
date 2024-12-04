@@ -5,3 +5,4 @@
 - [[Config File and Parameters]]
 - [[Video]]
 - [[How CurveSimulator works]]
+- [[The Future of CurevSimulator]]
