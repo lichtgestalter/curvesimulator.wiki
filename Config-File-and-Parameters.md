@@ -108,7 +108,9 @@ debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for t
 
 All following sections define physical bodies in the simulation. The section names define the names of the bodies.
 
-In star systems with at least one planet and more than one star, one star is assumed to be in the center and the planet's orbit parameters refer to this star. The other star's orbit has to be specified as a statevector (parameters _startposition_ and _velocity_).                    
+In star systems with at least one planet and more than one star, one star is assumed to initially be in the center and not moving. The planet's orbit parameters refer to this star. The other star's orbit has to be specified as a state vector (parameters _startposition_ and _velocity_).
+
+Note that not all Kepler orbit parameters have to be provided because some parameters can be derived from others. This gives you some flexibility. Instead of Kepler paramters you can also just provide a state vector. For each celestial body, the provided orbit paramters may be a different subset of the possible parameters.
 
 ```python
 [TestSun]
