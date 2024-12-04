@@ -7,5 +7,5 @@ Depending on popular demand, the following features may be added in the future:
 * Model variable stars:
     * Parameters for regular luminosity changes: amplitude, periode, phase(shift)
 * Radial velocity:
-    * Generate extra plot (as PNG-file?) of the radial velocity (movement of star to/from viewer) of each star in the system.
+    * Generate extra plot (in the video or as separate PNG-file?) of the radial velocity (movement of star to/from viewer) of each star in the system.
     * Change the color of stars during the animation depending on its radial velocity.
