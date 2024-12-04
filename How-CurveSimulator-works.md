@@ -1,4 +1,4 @@
-#### The main steps of CurveSimulator's algorithm are:
+The main steps of CurveSimulator's algorithm are:
 
 * Read the parameters from the [configuration file](Config-File-and-Parameters).
 * Initialize the celestial bodies.
