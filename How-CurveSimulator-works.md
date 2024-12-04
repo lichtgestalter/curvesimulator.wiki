@@ -1,4 +1,4 @@
-The main steps of CurveSimulator's algorithm are
+###The main steps of CurveSimulator's algorithm are
 
 * Read the parameters from the [configuration file](Config-File-and-Parameters).
 * Initialize the celestial bodies.
@@ -10,5 +10,5 @@ The main steps of CurveSimulator's algorithm are
     * Start with the next iteration, using the updated positions and velocities of all bodies.
 * Use a subsample of the calculated positions and luminosities to generate the [video](Video). Because calculating the physics is much faster than animating, only 1 in _sampling_rate_ of the calculated iterations is used as a frame in the animation. Each frame is generated using matplotlib. The frames are converted into a video using ffmpeg. 
 
-This does not work right now
+####This does not work right now
 * Triply Eclipsing Triples, i.e. 3 (or more) bodies in line of sight are currently not handled correctly
