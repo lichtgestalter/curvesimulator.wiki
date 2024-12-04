@@ -136,7 +136,8 @@ L = 1                                      # [deg] mean longitude
 # nu, ma, ea, T:   Only true anomaly or mean_anomaly or eccentric_anomaly or time_of_periapsis has to be provided.
 # ma can be calculated from ϖ and L.
 # ω can be calculated from ϖ and Ω.
-# nu = 0                                   # [deg] true anomaly. Per definition = 270° at the time of an exoplanet's primary transit.
+# nu = 0                                   # [deg] true anomaly. 
+                                           # Per definition = 270° at the time of an exoplanet's primary transit.
 # ma = 0                                   # [deg] mean anomaly
 # ea = 0                                   # [deg] eccentric anomaly
 # T = 0                                    # [s] Time of periapsis
