@@ -108,6 +108,8 @@ debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for t
 
 All following sections define physical bodies in the simulation. The section names define the names of the bodies.
 
+In star systems with at least one planet and more than one star, one star is assumed to be in the center and the planet's orbit parameters refer to this star. The other star's orbit has to be specified as a statevector (parameters _startposition_ and _velocity_).                    
+
 ```python
 [TestSun]
 body_type = star                           # star/planet
