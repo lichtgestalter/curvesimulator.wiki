@@ -55,7 +55,7 @@ This section controls the size of objects in the animation.
 
 _scope_left_ and _scope_right_ define the scope of the two views of the star system, i.e. the real world distance between the left and right border of the plots. 
 
-Stars are typically so much larger than planets, that a meaningful animation cannot plot stars and planets to scale. Therefore CurveSimulator has some parameters to control how large the celestial bodies will be in the animation.
+Stars are typically so much larger than planets, that a meaningful animation cannot plot stars and planets to scale. Therefore CurveSimulator has some parameters to control how large the celestial bodies will be in the animation. Of course, when the planets are enlarged in the animation relative to their sun, eclipses in the animation seem to be longer than in reality.
 
 _autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear. _min_radius_  and _max_radius_ specify the radius of the smallest and the largest object in the animation.
 
