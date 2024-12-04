@@ -129,10 +129,16 @@ luminosity = 0.0                           # [W]
 a = 1.1 * au                               # [m] semi-major axis
 e = 0.1                                    # [1] eccentricity
 i = 88.0                                   # [deg] inclination. 90° means we see the orbit edge-on.
-longitude_of_ascending_node = 0            # [deg] Ω: longitude of ascending node
-longitude_of_periapsis = 0                 # [deg] ϖ: longitude of periapsis
-L = 0                                      # [deg] mean longitude
-t = 0                                      # [s] arbitrary point in time (typically time since last transit)
-beta = None                                # Limb darkening
-color = 0.01, 0.99, 0.01                   # RGB value in animation
+longitude_of_ascending_node = 5            # [deg] Ω: longitude of ascending node
+longitude_of_periapsis = 10                # [deg] ϖ: longitude of periapsis
+L = 1                                      # [deg] mean longitude
+# argument_of_periapsis = 0                # [deg] ω: argument of periapsis
+# nu, ma, ea, T:   Only true anomaly or mean_anomaly or eccentric_anomaly or time_of_periapsis has to be provided.
+# ma can be calculated from ϖ and L.
+# ω can be calculated from ϖ and Ω.
+# nu = 0                                   # [deg] true anomaly. Per definition = 270° at the time of an exoplanet's primary transit.
+# ma = 0                                   # [deg] mean anomaly
+# ea = 0                                   # [deg] eccentric anomaly
+# T = 0                                    # [s] Time of periapsis
+# t = 0                                    # [s] arbitrary point in time (typically time since last time of transit)
 ```
