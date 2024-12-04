@@ -141,5 +141,6 @@ L = 1                                      # [deg] mean longitude
 # ma = 0                                   # [deg] mean anomaly
 # ea = 0                                   # [deg] eccentric anomaly
 # T = 0                                    # [s] Time of periapsis
-# t = 0                                    # [s] arbitrary point in time (typically time since last time of transit)
+# t = 0                                    # [s] arbitrary point in time, 
+                                           # typically time since last time of transit
 ```
