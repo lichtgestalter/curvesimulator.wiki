@@ -47,7 +47,7 @@ dt = 3600                      # [s] <int> time difference between simulation it
 sampling_rate = 200            # <int> Calculating the physics is much faster than animating it. Therefore only 
                                # 1/sampling_rate of the calculated iterations is used as a frame in the animation.
                                # In other words: The simulation's number of calculated iterations and also the
-                               # length of the array with lightcurve data will be equal to frames * sampling_rate. 
+                               # length of the array with light curve data will be equal to frames * sampling_rate. 
 ```
 
 ### Scale
@@ -83,7 +83,7 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
 ```
 
 ### Plot
-This section controls the units of the lightcurve's x-axis, the size of the running red dot on the lightcurve, and the size of the overhead view and edge-on view. Apart from _x_unit_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
+This section controls the units of the light curve's x-axis, the size of the running red dot on the light curve, and the size of the overhead view and edge-on view. Apart from _x_unit_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
 ```python
 [Plot]
 x_unit = d                   # <string> allowed values: s (seconds), h (hours), d (days), m (months), y (years)
@@ -91,8 +91,8 @@ figure_width = 16            # <int>   width of figure which contains all plots 
 figure_height = 8            # <int>   height of figure which contains all plots and animations
 xlim = 1.25                  # <float> left and right view both show x-values between -Xlim and + Xlim
 ylim = 1.0                   # <float> left and right view both show y-values between -Ylim and + Ylim
-red_dot_height = 1/13        # <float> relative height of red dot in lightcurve plot
-red_dot_width = 1/200        # <float> relative width of red dot in lightcurve plot
+red_dot_height = 1/13        # <float> relative height of red dot in light curve plot
+red_dot_width = 1/200        # <float> relative width of red dot in light curve plot
 
 ```
 
