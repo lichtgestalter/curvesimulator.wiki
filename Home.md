@@ -1,8 +1,8 @@
-# CurveSimulator: A Star System and Lightcurve Simulator
+# CurveSimulator: A Star System and Light Curve Simulator
 
-CurveSimulator generates a [video](Video) of the movements and eclipses of celestial bodies and the resulting lightcurve. 
+CurveSimulator generates a [video](Video) of the movements and eclipses of celestial bodies and the resulting light curve. 
 
-This is especially useful for star systems that contain exoplanets detected using the transit method. The video simultanously displays a view of the star system from the top and from the side alongside the lightcurve of the system's total luminosity over time.
+This is especially useful for star systems that contain exoplanets detected using the transit method. The video simultanously displays a view of the star system from the top and from the side alongside the light curve of the system's total luminosity over time.
 
 It takes just [2 lines of python code](Your-Python-Code) to produce the video.
 
