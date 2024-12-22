@@ -22,3 +22,11 @@ CurveSimulator accepts different combinations of orbital elements. Different orb
 There is also an optional parameter t, if you wish to specify an additional time difference, by which the initial position is moved.
 
 ## bcbcbhcvcvh
+In each figure's upper part, the used orbital elements are shown.
+Elements being explained in the figure are colored red.
+As in CurveSimulator's videos, the left part of each figure is typically an overhead view and the right part shows an edge-on view.
+
+![L](https://github.com/user-attachments/assets/5d72ccaa-c434-47fd-9f8c-9d82a79a38a5)
+
+![nu](https://github.com/user-attachments/assets/9962b409-a2a6-433f-9f74-475f09adaecf)
+
