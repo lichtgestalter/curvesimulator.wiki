@@ -28,7 +28,7 @@ As in CurveSimulator's videos, the left part of each figure is typically an over
 
 ![Coordinate_system](https://github.com/user-attachments/assets/1dce3937-9b65-42ed-a20e-c08f28cbe0d5)
 
-![L](https://github.com/user-attachments/assets/a32f1318-438d-4251-bb52-285e00480a78)
+![L](https://github.com/user-attachments/assets/5c5ce50a-1ca4-4d01-820b-b4dc82b388a8)
 
 ![nu](https://github.com/user-attachments/assets/99672a30-8d05-459b-8bc9-a5c612cc0791)
 
