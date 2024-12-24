@@ -26,21 +26,25 @@ In each figure's upper part, the used orbital elements are shown.
 Elements being explained in the figure are colored red.
 As in CurveSimulator's videos, the left part of each figure is typically an overhead view and the right part shows an edge-on view.
 
-![L](https://github.com/user-attachments/assets/5127ebb0-fd08-49a6-aa96-d91b91f89b88)
+![Coordinate_system](https://github.com/user-attachments/assets/1dce3937-9b65-42ed-a20e-c08f28cbe0d5)
 
-![nu](https://github.com/user-attachments/assets/51ff2a3e-a1dc-4554-88b6-6efc38811ef3)
+![L](https://github.com/user-attachments/assets/a32f1318-438d-4251-bb52-285e00480a78)
 
-![ea](https://github.com/user-attachments/assets/3d0f5f62-9b38-4848-99e0-fc784727b735)
+![nu](https://github.com/user-attachments/assets/99672a30-8d05-459b-8bc9-a5c612cc0791)
 
-![ma](https://github.com/user-attachments/assets/60c8a4d1-d674-410f-ab70-54095a5ab617)
+![ea](https://github.com/user-attachments/assets/bd568044-eaf8-46ed-a263-892e30843690)
 
-![T](https://github.com/user-attachments/assets/86f300ff-220c-44dc-ac85-6535acf22af4)
+![ma](https://github.com/user-attachments/assets/d7ae7437-7094-47db-9209-d0937de7a309)
 
-![angles1](https://github.com/user-attachments/assets/2d6b0fb0-910b-45c5-921c-a5780e7d8471)
+![T](https://github.com/user-attachments/assets/b2ff7e95-808c-45dd-be6a-709cc612a0b7)
 
-![angles_nu](https://github.com/user-attachments/assets/83a9bf7c-0ec6-4318-b100-e3009309b894)
+![little_omega](https://github.com/user-attachments/assets/bb152310-fe03-4356-a1df-927159182ab0)
 
-![angles2](https://github.com/user-attachments/assets/676a018f-8df0-44be-a7ec-da4972a5a0b2)
+![angles_nu](https://github.com/user-attachments/assets/05295bba-157d-47f3-ac17-5be6ee7753ee)
+
+![big_omega](https://github.com/user-attachments/assets/80116805-a9e2-4b06-a4a1-e39de4b8bdea)
+
+
 
 
 
