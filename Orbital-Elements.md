@@ -36,7 +36,7 @@ As in CurveSimulator's videos, the left part of each figure is typically an over
 
 ![ma](https://github.com/user-attachments/assets/d7ae7437-7094-47db-9209-d0937de7a309)
 
-![T](https://github.com/user-attachments/assets/b2ff7e95-808c-45dd-be6a-709cc612a0b7)
+![T](https://github.com/user-attachments/assets/f751e699-b912-40f7-82cd-811b56490e8c)
 
 ![little_omega](https://github.com/user-attachments/assets/bb152310-fe03-4356-a1df-927159182ab0)
 
