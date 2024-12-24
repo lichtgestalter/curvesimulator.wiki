@@ -4,7 +4,7 @@ For exoplanets, an inclination of 90 degrees typically means that the orbital pl
 
 For star systems whose planets have an inclination of about 90 degrees, the top left part of the video displays an overhead view of the planet's orbits by projecting the 3D space (right-handed coordinate system x,y,z) onto 2D space (x=right, z=down) with the y-axis pointing to the viewpoint.
 
-Accordingly, the top right part of the video then displays an edge-on view of the planet's orbits by projecting the 3D space onto 2D space (x=right, y=up) with the z-axis pointing to the viewpoint.
+Accordingly, the top right part of the video then displays an edge-on view of the planet's orbits by projecting the 3D space onto 2D space (x=right, y=up) with the z-axis pointing to the viewpoint and the planets orbiting clockwise.
 
 The bottom part of the video shows the resulting light curve. The moving red dot indicates the position on the light curve corresponding to the constellations in the animations above.
 
