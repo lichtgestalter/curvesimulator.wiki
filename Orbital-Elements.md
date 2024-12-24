@@ -30,7 +30,7 @@ As in CurveSimulator's videos, the left part of each figure is typically an over
 
 ![L](https://github.com/user-attachments/assets/5c5ce50a-1ca4-4d01-820b-b4dc82b388a8)
 
-![nu](https://github.com/user-attachments/assets/99672a30-8d05-459b-8bc9-a5c612cc0791)
+![nu](https://github.com/user-attachments/assets/16a411b0-5d8a-411f-a2ca-0f3f10099775)
 
 ![ea](https://github.com/user-attachments/assets/bd568044-eaf8-46ed-a263-892e30843690)
 
@@ -40,7 +40,7 @@ As in CurveSimulator's videos, the left part of each figure is typically an over
 
 ![little_omega](https://github.com/user-attachments/assets/bb152310-fe03-4356-a1df-927159182ab0)
 
-![angles_nu](https://github.com/user-attachments/assets/05295bba-157d-47f3-ac17-5be6ee7753ee)
+![angles_nu](https://github.com/user-attachments/assets/19e7c2fa-ed01-4612-8876-98f12037b0f6)
 
 ![big_omega](https://github.com/user-attachments/assets/80116805-a9e2-4b06-a4a1-e39de4b8bdea)
 
