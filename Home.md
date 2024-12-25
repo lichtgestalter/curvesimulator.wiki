@@ -10,17 +10,20 @@ Users can specify the physical properties of stars and planets in their system t
 For more detailed information on the inner workings of CurveSimulator, explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
 
 ## Why use CurveSimulator?
-* CurveSimulator is especially useful for star systems that contain objects that sometimes eclipse each other. Especially exoplanets detected using the transit method. 
 
-* When writing a paper about a star system, include a video or a link to a video in the paper.
+* **Ideal for Eclipse Simulations:** CurveSimulator is especially useful for simulating star systems with objects that occasionally eclipse each other, particularly exoplanets detected using the transit method.
 
-* Use CurveSimulator to verify your results for the physical properties of the star system (masses, radii, orbital elements, ...). Generate a video using your results and check if the simulation's results (time of transit, depth of transit, impact parameter, ...) match your expectations. If not, maybe add an additional, fictional planet and see how this changes the outcome.
+* **Enhanced Research Presentations:** When writing papers about star systems, researchers can include videos or links to simulations, providing a dynamic visual representation of their findings.
 
-* Track changes in orbiting periods and the resulting transit variations.
+* **Result Verification:** Users can verify their calculations of a star system's physical properties by generating a video and comparing the simulation's results (e.g., transit timing, depth, impact parameter) with expected values.
 
-* It takes just [2 lines of python code](Your-Python-Code) to produce the video.
+* **Hypothesis Testing:** The tool allows for the addition of fictional planets, enabling users to observe how these changes affect the system's behavior.
 
-* CurveSimulator is fast and the videos use very little disk space. A video takes about the same time to produce as its playing time and uses less than 0.5 MB disc space per minute.
+* **Orbital Variation Analysis:** CurveSimulator can track changes in orbiting periods and the resulting transit variations.
+
+* **Simplicity and Efficiency:** Generating a video requires just [two lines of Python code](Your-Python-Code).
+
+* **Resource-Friendly:** The software is fast and produces compact video files, typically taking about the same time to produce as the video's runtime and using less than 0.5 MB of disk space per minute.
 
 ## Getting started
 1. Install the [package](https://pypi.org/project/curvesimulator/), for example with "pip install curvesimulator".
