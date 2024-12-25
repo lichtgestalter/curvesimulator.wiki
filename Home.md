@@ -4,7 +4,7 @@
 
 CurveSimulator generates [videos](Video) depicting the movements and eclipses of celestial bodies along with their resulting light curves. The video output simultaneously displays an overhead view and an edge-on view of the star system, accompanied by a graph showing the system's total luminosity over time.
 
-Users can specify the physical properties of stars and planets in their system through a [configuration file](Config-File-and-Parameters). Additionally, various parameters for the desired video output can be set. To gain a deeper understanding of how orbital elements influence the orbits shown in the video, refer to the [Orbital Elements](https://www.perplexity.ai/search/Orbital-Elements) section.
+Users can specify the physical properties of stars and planets in their system through a [configuration file](Config-File-and-Parameters). Additionally, various parameters for the desired video output can be set. To gain a deeper understanding of how orbital elements influence the orbits shown in the video, refer to the [Orbital Elements](Orbital-Elements) section.
 
 
 For more detailed information on the inner workings of CurveSimulator, explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
