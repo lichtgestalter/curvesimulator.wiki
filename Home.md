@@ -2,7 +2,7 @@
 
 ## What does CurveSimulator?
 
-CurveSimulator generates a [video](Video) of the movements and eclipses of celestial bodies and the resulting light curve. The video simultanously displays a view of the star system from the top and from the side alongside the light curve of the system's total luminosity over time.
+CurveSimulator generates a [video](Video) of the movements and eclipses of celestial bodies and the resulting light curve. The video simultanously displays an overhead view and an edge-on view of the star system alongside the light curve of the system's total luminosity over time.
 
 In a [configuration file](Config-File-and-Parameters), specify the physical properties of the stars and planets in your system. Also, provide some parameters of the video you want to make. Learn [how the orbital elements influence the orbits shown in the video](Orbital-Elements).
 
