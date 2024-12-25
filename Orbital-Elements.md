@@ -1,28 +1,32 @@
 ## Choice of orbital elements
 
 CurveSimulator accepts different combinations of orbital elements. Different orbits in the same simulation may be described using different subsets of the orbital elements. If the state vector (startposition and velocity) is known, no orbit elements have to be provided.
+
+The first body in the config file is considered to be the primary star of the system. No orbit parameters are needed for this body. Its initial position is (0, 0, 0) and its velocity vector follows from the velocity vectors and masses of all other bodies in the system.
+
+The abbreviation and typical value for a transiting planet are given in parentheses.
  
 #### Mandatory parameters:
 * semi-major axis (a)
-* eccentricity (e)
-* inclination (i)
+* eccentricity (e = 0)
+* inclination (i = 90)
 
 #### Two of the following three parameters have to be provided:
-* longitude of ascending node (Ω)
-* longitude of periapsis (ϖ)
-* argument of periapsis (ω)
+* longitude of ascending node (Ω = 0)
+* longitude of periapsis (ϖ = 0)
+* argument of periapsis (ω = 0)
 
 #### One of the following five parameters has to be provided in order to specify the initial position on the orbit.
-* mean longitude (L)
-* true anomaly (nu)
-* mean anomaly (ma)
-* eccentric anomaly (ea)
-* time of periapsis (T)
+* mean longitude (L = 0 at periapsis)
+* true anomaly (nu = 0 at periapsis, nu = 90 at time of primary transit, nu = 270 at time of secondary transit)
+* mean anomaly (ma = 0 at periapsis)
+* eccentric anomaly (ea = 0 at periapsis)
+* time of periapsis (T = 0 at periapsis)
 
 There is also an optional parameter t, if you wish to specify an additional time difference, by which the initial position is moved.
 
 ## Effect of the individual parameters
-In each figure's upper part, the used orbital elements are shown.
+In each of the following figures, the used orbital elements are shown in the upper part.
 Elements being explained in the figure are colored red.
 As in CurveSimulator's videos, the left part of each figure is typically an overhead view and the right part shows an edge-on view.
 
