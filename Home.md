@@ -9,11 +9,13 @@ In a [configuration file](Config-File-and-Parameters), specify the physical prop
 Find out more about [how CurveSimulator works](How-CurveSimulator-works).
 
 ## Why use CurveSimulator?
-* CurveSimulator is especially useful for star systems that contain exoplanets detected using the transit method. 
+* CurveSimulator is especially useful for star systems that contain objects that sometimes eclipse each other. Especially exoplanets detected using the transit method. 
 
 * When writing a paper about a star system, include a video or a link to a video in the paper.
 
 * Use CurveSimulator to verify your results for the physical properties of the star system (masses, radii, orbital elements, ...). Generate a video using your results and check if the simulation's results (time of transit, depth of transit, impact parameter, ...) match your expectations. If not, maybe add an additional, fictional planet and see how this changes the outcome.
+
+* Track changes in orbiting periods and the resulting transit variations.
 
 * It takes just [2 lines of python code](Your-Python-Code) to produce the video.
 
