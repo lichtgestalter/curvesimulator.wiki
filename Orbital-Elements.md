@@ -26,11 +26,11 @@ The abbreviation and typical value for a transiting planet are given in parenthe
 There is also an optional parameter t, if you wish to specify an additional time difference, by which the initial position is moved.
 
 ## Effect of the individual parameters
-In each of the following figures, the used orbital elements are shown in the upper part.
-Elements being explained in the figure are colored red.
-As in CurveSimulator's videos, the left part of each figure is typically an overhead view and the right part shows an edge-on view.
-
 ![Coordinate_system](https://github.com/user-attachments/assets/1dce3937-9b65-42ed-a20e-c08f28cbe0d5)
+
+In each of the following figures, the used orbital elements are shown in the upper part.
+Elements of interest in the particular figure are colored red.
+As in CurveSimulator's videos, the left part of each figure is typically an overhead view and the right part shows an edge-on view.
 
 ![L](https://github.com/user-attachments/assets/5c5ce50a-1ca4-4d01-820b-b4dc82b388a8)
 
