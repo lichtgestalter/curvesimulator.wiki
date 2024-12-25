@@ -28,7 +28,7 @@ There is also an optional parameter t, if you wish to specify an additional time
 ## Effect of the individual parameters
 ![Coordinate_system](https://github.com/user-attachments/assets/1dce3937-9b65-42ed-a20e-c08f28cbe0d5)
 
-In each of the following figures, the used orbital elements are shown in the upper part.
+In each of the following figures, the used values of the orbital elements are shown in the upper part.
 Elements of interest in the particular figure are colored red.
 As in CurveSimulator's videos, the left part of each figure is typically an overhead view and the right part shows an edge-on view.
 
