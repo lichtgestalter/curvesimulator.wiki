@@ -6,7 +6,7 @@ This is especially useful for star systems that contain exoplanets detected usin
 
 It takes just [2 lines of python code](Your-Python-Code) to produce the video.
 
-In a [configuration file](Config-File-and-Parameters), specify the physical properties of the stars and planets in your system. Also, provide some parameters of the video you want to make.
+In a [configuration file](Config-File-and-Parameters), specify the physical properties of the stars and planets in your system. Also, provide some parameters of the video you want to make. Learn [Orbital Elements](how the orbital elements influence the orbits shown in the video).
 
 CurveSimulator is fast and the videos use little disk space. A video takes about the same time to produce as its playing time and uses less than 0.5 MB disc space per minute.
 
