@@ -7,7 +7,7 @@ CurveSimulator generates [videos](Video) depicting the movements and eclipses of
 Users can specify the physical properties of stars and planets in their system through a [configuration file](Config-File-and-Parameters). Additionally, various parameters for the desired video output can be set. To gain a deeper understanding of how orbital elements influence the orbits shown in the video, refer to the [Orbital Elements](https://www.perplexity.ai/search/Orbital-Elements) section.
 
 
-For more detailed information on the inner workings of CurveSimulator, explore the [How CurveSimulator Works](https://www.perplexity.ai/search/How-CurveSimulator-works) section.
+For more detailed information on the inner workings of CurveSimulator, explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
 
 ## Why use CurveSimulator?
 * CurveSimulator is especially useful for star systems that contain objects that sometimes eclipse each other. Especially exoplanets detected using the transit method. 
