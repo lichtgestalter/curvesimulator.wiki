@@ -4,12 +4,12 @@ CurveSimulator accepts different combinations of orbital elements. Different orb
 
 The first body in the config file is considered to be the primary star of the system. No orbit parameters are needed for this body. Its initial position is (0, 0, 0) and its velocity vector follows from the velocity vectors and masses of all other bodies in the system.
 
-The abbreviation and typical value for a transiting planet are given in parentheses.
+The abbreviation and a typical value for a transiting planet are given in parentheses.
  
 #### Mandatory parameters:
 * semi-major axis (a)
-* eccentricity (e = 0)
-* inclination (i = 90)
+* eccentricity (e = 0, circular orbit)
+* inclination (i = 90, creates an observable transit)
 
 #### Two of the following three parameters have to be provided:
 * longitude of ascending node (Ω = 0)
