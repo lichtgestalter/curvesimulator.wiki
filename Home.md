@@ -38,3 +38,12 @@ For more detailed information on the inner workings of CurveSimulator, explore t
  
 For questions and comments open an issue on [GitHub](https://github.com/lichtgestalter/curvesimulator/issues).
 
+To begin using CurveSimulator, follow these steps:
+Install the package using pip: pip install curvesimulator.
+Download and set up ffmpeg:
+Visit [ffmpeg.org](https://www.ffmpeg.org/download.html) to download an executable version.
+Extract the zip file and add the bin directory to your system's PATH environment variable.
+Create a Python script with the [required code](Your-Python-Code).
+Download the [example configuration file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) and place it in the same directory as your Python script.
+Run your script. If successful, you will have generated your first video with CurveSimulator.
+For questions, comments, or troubleshooting, please open an issue on the [CurveSimulator GitHub repository](https://github.com/lichtgestalter/curvesimulator/issues).
