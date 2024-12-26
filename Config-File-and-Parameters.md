@@ -2,7 +2,7 @@ This page describes the config file and its parameters.
 
 Alternatively, have a look at this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) where each parameter is explained in an inline comment.
 
-The config file consists of the sections _Astronomical Constants_, _Video_, _Scale_, _Plot_, _Debug_ plus a section for each celestial body in your simulation. Do not remove any parameters.
+The config file consists of the sections _Astronomical Constants_, _Video_, _Scale_, _Plot_, _Debug_ plus a section for each celestial body in the simulation. Do not remove any parameters.
 
 ### Astronomical Constants
 ```python
@@ -18,9 +18,9 @@ r_earth = 6.378135e6         # [m]   <float> Earth radius
 m_earth = 5.9720e24          # [kg]  <float> Earth mass
 v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit was circular)
 ```
-The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
+The parameters in this section are primarily provided for your convenience. You may utilize them when defining other parameters within the configuration file.
 
-Example: Expressing the size of the visible area in a plot in astronomical units:
+Example: Expressing the size of the visible area in a plot in astronomical units (in section _Scale_):
 ```python
 scope_left = 2.5 * au
 ```
@@ -48,15 +48,16 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
 ```
 
 ### Scale
-This section controls the size of objects in the animation.
+This section governs the dimensions of objects within the animation, balancing realism with visual clarity.
 
-_scope_left_ and _scope_right_ define the scope of the two views of the star system, i.e. the real world distance between the left and right border of the plots. 
+The parameters _scope_left_ and _scope_right_ define the viewing range for the two perspectives of the star system. They represent the actual distance between the left and right borders of the plots.
 
-Stars are typically so much larger than planets, that a meaningful animation cannot plot stars and planets to scale. Therefore CurveSimulator has some parameters to control how large the celestial bodies will be in the animation. Of course, when the planets are enlarged in the animation relative to their sun, eclipses in the animation seem to be longer than in reality.
+Due to the vast size difference between stars and planets, depicting them to scale in a single animation is often impractical. CurveSimulator offers parameters to adjust the relative sizes of celestial bodies in the animation. Note that this scaling typically results in animated eclipses appearing longer than they would in reality.
 
-_autoscaling = on_ usually gives the best results. The scaling will be done automatically and, if necessary, logarithmically instead of linear. _min_radius_  and _max_radius_ specify the radius of the smallest and the largest object in the animation.
+Setting _autoscaling = on_ typically yields optimal results. This option automatically adjusts scaling, applying logarithmic scaling when necessary. Use _min_radius_ and _max_radius_ to specify the smallest and largest object radii in the animation.
 
-Alternatively, with _autoscaling = off_, you can define independently the scale of stars and planets for the overhead view (left) and the edge-on view (right), using the parameters _star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_.
+Alternatively, with _autoscaling = off_, you can manually define separate scales for stars and planets in both the overhead (left) and edge-on (right) views, using the parameters _star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_.
+
 ```python
 [Scale]
 scope_left = 6.0 * au        # [m] <float> scope of left plotting window is [-scope_left, scope_left].
@@ -80,7 +81,8 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
 ```
 
 ### Plot
-This section controls the simulation's start date, the size of the running red dot on the light curve, and the size of the overhead view and edge-on view. Apart from _start_date_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
+This section controls the simulation's start date, the size of the moving red dot on the light curve, and the size of the overhead view and edge-on view. Apart from _start_date_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
+
 ```python
 [Plot]
 start_date = 2468000.0       # Barycentric Julian Date (TDB) at the start of the simulation
