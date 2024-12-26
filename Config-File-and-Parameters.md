@@ -142,7 +142,7 @@ ea = 0                               # [deg] eccentric anomaly
 T = 3 * 91.3 * 24 * 3600             # [s] Time of periapsis
                                      # The absolute time of periapsis is start_date + T
 
-t = 0                                # [t] Optional additional time difference. Defaul t=0.
+t = 0                                # [t] Optional additional time difference. Default = 0.
 
 color = 0.01, 0.99, 0.01             # RGB value in animation. Minimum = 0, maximum = 1.
 ```
