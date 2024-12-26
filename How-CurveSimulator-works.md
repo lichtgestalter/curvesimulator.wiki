@@ -1,11 +1,24 @@
-The main steps of CurveSimulator's algorithm are:
+## CurveSimulator's Core Algorithm
+CurveSimulator operates through the following main steps:
 
-* Read the parameters from the [configuration file](Config-File-and-Parameters).
-* Initialize the celestial bodies.
-* If not provided in the config file, calculate the state vector of each body from its Kepler orbit parameters.
-* Simulate the movements of the celestial bodies and the total luminosity iteratively, starting with the initial state vectors (positions and velocities) of all bodies.
-    * Calculate if bodies eclipse each other and how much. Calculate the star system's resulting total luminosity.
-    * Calculate the positions of all bodies after a short period of time (defined in the config file), assuming the bodies move in straight lines.
-    * Using the bodies' new positions, calculate the gravitational forces between all bodies. Use these to update each body's velocity.
-    * Start with the next iteration, using the updated positions and velocities of all bodies.
-* Use a subsample of the calculated positions and luminosities to generate the [video](Video). Because calculating the physics is much faster than animating, only 1 in _sampling_rate_ of the calculated iterations is used as a frame in the animation. Each frame is generated using matplotlib. The frames are converted into a video using ffmpeg. 
+* **Parameter Acquisition**
+   * Read parameters from the [configuration file](Config-File-and-Parameters).
+
+* **System Initialization**
+   * Initialize celestial bodies.
+   * If not provided in the config file, calculate each body's state vector from its Kepler orbit parameters.
+
+* **Iterative Simulation**
+
+   Starting with initial state vectors (positions and velocities) for all bodies:
+   * Calculate eclipses and resulting total luminosity of the star system.
+   * Project body positions after a short time interval (as defined in the config file), assuming linear motion.
+   * Compute inter-body gravitational forces and update velocities accordingly.
+   * Proceed to the next iteration with updated positions and velocities.
+
+* **Video Generation**
+   * Select a subsample of calculated positions and luminosities for animation.
+   * Generate individual frames using matplotlib (1 frame per _sampling_rate_ iterations).
+   * Compile frames into a [video](Video) using ffmpeg.
+
+Note: The physics simulation runs much faster than the animation process, hence the use of subsampling for video creation.
