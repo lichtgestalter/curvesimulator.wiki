@@ -1,21 +1,20 @@
-This page shows how you can use CurveSimulator in your Python code
+## Using CurveSimulator in Your Python Code
 
-### Short version
+### Quick Start
 
 ```python
 from curvesimulator import curvesim
 curvesim("MyFirstConfigFile.ini")
 ```
-The above script 
-* reads the config file
-* simulates the motions of the bodies
-* produces a [video](https://github.com/lichtgestalter/curvesimulator/wiki/Video) of the moving bodies and the resulting light curve
+This script:
+* Reads the configuration file
+* Simulates the motions of celestial bodies
+* Generates a [video](Video) displaying the moving bodies and the resulting light curve
+The specific behavior of the program is defined in the [configuration file](Config-file).
 
-Exactly what the program does, gets defined in the [config file](https://github.com/lichtgestalter/curvesimulator/wiki/Config-file).
+### Advanced Usage
+For more detailed analysis of simulation results, use the following code:
 
-### Long version
-
-If you not just want to produce a video but are also interested in some of the simulation results, use this code:
 ```python
 from curvesimulator import curvesim
 parameters, bodies, lightcurve = curvesim("MyFirstConfigFile.ini")
@@ -23,10 +22,11 @@ print(parameters)
 print(bodies)
 print(lightcurve)
 ```
-_parameters_ contains the parameters (except those of the celestial bodies) from the config file, but also some parameters derived from that.
+_parameters_ contains configuration settings (excluding celestial body parameters).
 
-_bodies_ contains the parameters of the celestial bodies from the config file and a lot of parameters derived from that. It also contains in _bodies[n].positions_ all 3D positions of each body that were calculated during the simulation. (Where _n_ is the index of the body, starting with 0.)
+_bodies_ holds celestial body parameters from the configuration file and calculated attributes. The _bodies[n].positions_ attribute stores all 3D positions calculated during the simulation for each body (where n is the zero-based index of the body).
 
-_lightcurve.array_ contains every brightness value that has been calculated during the simulation.
+_lightcurve.array_ contains all brightness values calculated during the simulation.
 
-Printing out _parameters_, _bodies_ and _lightcurve_ gives you just some basic information. Use a debugger to see exactly what data is available in these objects.
+Printing these objects provides just basic information. For a comprehensive view of the available data, use a debugger to inspect the objects in detail.
+
