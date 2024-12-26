@@ -20,16 +20,10 @@ v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit wa
 ```
 The parameters in this section are there mostly just for your convenience. You can use them in your definitions of other parameters in the config file. 
 
-Example 1: Expressing the size of the visible area in a plot in astronomical units:
+Example: Expressing the size of the visible area in a plot in astronomical units:
 ```python
 scope_left = 2.5 * au
 ```
-
-Example 2: Expressing the mass of an exoplanet in jupiter masses:
-```python
-mass = 0.88 * m_jup
-```
-
 ### Video
 This section controls length and quality of the simulation and the resulting video.
 ```python
@@ -86,10 +80,10 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
 ```
 
 ### Plot
-This section controls the units of the light curve's x-axis, the size of the running red dot on the light curve, and the size of the overhead view and edge-on view. Apart from _x_unit_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
+This section controls the simulation's start date, the size of the running red dot on the light curve, and the size of the overhead view and edge-on view. Apart from _start_date_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
 ```python
 [Plot]
-x_unit = d                   # <string> allowed values: s (seconds), h (hours), d (days), m (months), y (years)
+start_date = 2468000.0       # Barycentric Julian Date (TDB) at the start of the simulation
 figure_width = 16            # <int>   width of figure which contains all plots and animations
 figure_height = 8            # <int>   height of figure which contains all plots and animations
 xlim = 1.25                  # <float> left and right view both show x-values between -Xlim and + Xlim
@@ -101,11 +95,6 @@ red_dot_width = 1/200        # <float> relative width of red dot in light curve 
 
 ### Debug      
 For debugging purposes only. Ignore this section if you aren't a CurveSimulator developer.
-```python
-[Debug]
-debug_L = [i for i in range(0, 360, 17)] # run funktion debug_print_points for these values of L. 
-                                         # First value should be 0.
-```
 
 ### Celestial Body Sections
 
@@ -113,7 +102,7 @@ All following sections define physical bodies in the simulation. The section nam
 
 In star systems with more than one star, the first star is considered the primary star. All orbit parameters refer to the primary star. The only (or primary) star is assumed to initially be in the center and not moving. 
 
-Note that not all Kepler orbit parameters have to be provided because some parameters can be derived from others. This gives you some flexibility. Instead of Kepler paramters you can also just provide a state vector. For each celestial body, the provided orbit paramters may be a different subset of the possible parameters.
+Note that not all [Kepler orbit parameters](Orbital-Elements) have to be provided because some parameters can be derived from others. This gives you some flexibility. Instead of Kepler parameters you can also just provide a state vector. For each celestial body, the provided orbit paramters may be a different subset of the possible parameters.
 
 ```python
 [TestSun]
