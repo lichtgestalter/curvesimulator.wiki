@@ -1,11 +1,20 @@
-## Choice of orbital elements
+### Orbital Element Flexibility in CurveSimulator
+CurveSimulator offers versatile input options for defining celestial body orbits:
+* **Multiple Element Sets**: The software can process various combinations of orbital elements.
+* **Mixed Definitions**: Different orbits within the same simulation can be described using distinct subsets of orbital elements.
+* **State Vector Alternative**: If the initial position and velocity (state vector) are known, orbital elements become optional.
 
-CurveSimulator accepts different combinations of orbital elements. Different orbits in the same simulation may be described using different subsets of the orbital elements. If the state vector (startposition and velocity) is known, no orbit elements have to be provided.
+### Primary Star Configuration
+The first body listed in the configuration file is designated as the system's primary star.
+* No orbital parameters are required for this body.
+* Its initial position is set to the origin (0, 0, 0).
+* The primary star's velocity vector is derived from the masses and velocity vectors of all other bodies in the system.
 
-The first body in the config file is considered to be the primary star of the system. No orbit parameters are needed for this body. Its initial position is (0, 0, 0) and its velocity vector follows from the velocity vectors and masses of all other bodies in the system.
+### Orbital Element Notation
+For each orbital element, the following information is provided in parentheses:
+* Abbreviation used in the software
+* A typical value for a transiting planet 
 
-The abbreviation and a typical value for a transiting planet are given in parentheses.
- 
 #### Mandatory parameters:
 * semi-major axis (a)
 * eccentricity (e = 0, circular orbit)
