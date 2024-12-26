@@ -139,8 +139,8 @@ L = 0                                # [deg] mean longitude
 nu = 0                               # [deg] true anomaly.
 ma = 0                               # [deg] mean anomaly
 ea = 0                               # [deg] eccentric anomaly
-T = 3 * 91.3 * 24 * 3600             # [s] Time of periapsis
-                                     # The absolute time of periapsis is start_date + T
+T = 0                                # [s] Time of periapsis
+                                     # The absolute time of periapsis is start_date - T
 
 t = 0                                # [t] Optional additional time difference. Default = 0.
 
