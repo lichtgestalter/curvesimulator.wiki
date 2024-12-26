@@ -100,7 +100,7 @@ For debugging purposes only. Ignore this section if you aren't a CurveSimulator 
 
 All following sections define physical bodies in the simulation. The section names define the names of the bodies.
 
-In star systems with more than one star, the first star is considered the primary star. All orbit parameters refer to the primary star. The only (or primary) star is assumed to initially be in the center and not moving. 
+The first body in the config file is considered to be the primary star of the system. No orbit parameters are needed for this body. 
 
 Note that not all [Kepler orbit parameters](Orbital-Elements) have to be provided because some parameters can be derived from others. This gives you some flexibility. Instead of Kepler parameters you can also just provide a state vector. For each celestial body, the provided orbit paramters may be a different subset of the possible parameters.
 
@@ -110,9 +110,7 @@ body_type = star                     # star/planet
 mass = 1.0 * m_sun                   # [kg]
 radius = 1.0 * r_sun                 # [m]
 luminosity = 1.0 * l_sun             # [W]
-startposition = 0.0, 0.0, 0.0        # [m], [m], [m]
-velocity = 0.0, 0.0, 0.0             # [m/s], [m/s], [m/s]
-beta = 2.3                           # Limb darkening
+limb_darkening = [0.3, 0.9, -0.2]    # Limb darkening coefficients a0, a1, ..., an
 color = 0.99, 0.99, 0.11             # RGB value in animation. Minimum = 0, maximum = 1.
 
 [TestPlanet]
@@ -124,25 +122,27 @@ radius = 3346e03                     # [m]
 # startposition = 1.0 * au, 1.0 * au, 1.0 * au  # [m], [m], [m]
 # velocity = 1.0 * v_earth, 1.0 * v_earth, 1.0 * v_earth  # [m/s], [m/s], [m/s]
 
+# Mandatory parameters:
 a = 1.0 * au                         # [m] semi-major axis
-e = 0.2                              # [1] eccentricity
-i = 88.0                             # [deg] inclination. 90° means we see the orbit edge-on.
-longitude_of_ascending_node = 5      # [deg] Ω: longitude of ascending node
-longitude_of_periapsis = 10          # [deg] ϖ: longitude of periapsis
-L = 1                                # [deg] mean longitude
+e = 0.7                              # [1] eccentricity
+i = 90.0                             # [deg] inclination. 90°: we see orbit edge-on. >90°: planet moves below and
+                                     # in front of the sun, as well as above and behind the sun in edge view.
 
-# argument_of_periapsis = 0          # [deg] ω: argument of periapsis
-# nu, ma, ea, T:   Only true anomaly or mean_anomaly or eccentric_anomaly or time_of_periapsis has to be provided.
-# ma can be calculated from ϖ and L.
-# ω can be calculated from ϖ and Ω.
-# nu = 0                             # [deg] true anomaly. 
-                                     # Per definition = 0° at the time of an exoplanet's primary transit.
-# ma = 0                             # [deg] mean anomaly
-# ea = 0                             # [deg] eccentric anomaly
-# T = 0                              # [s] Time of periapsis
+# Two of the following three parameters have to be provided:
+longitude_of_ascending_node = 0      # [deg] Ω: longitude of ascending node
+longitude_of_periapsis = 0           # [deg] ϖ: longitude of periapsis
+argument_of_periapsis = 0            # [deg] ω: argument of periapsis
 
-t = 0                                # [s] arbitrary point in time (typically time since last time of transit)
-beta = None                          # Limb darkening
-luminosity = 0.0                     # [W]
+
+# One of the following five parameters has to be provided in order to specify the initial position on the orbit.
+L = 0                                # [deg] mean longitude
+nu = 0                               # [deg] true anomaly.
+ma = 0                               # [deg] mean anomaly
+ea = 0                               # [deg] eccentric anomaly
+T = 3 * 91.3 * 24 * 3600             # [s] Time of periapsis
+                                     # The absolute time of periapsis is start_date + T
+
+t = 0                                # [t] Optional additional time difference. Defaul t=0.
+
 color = 0.01, 0.99, 0.01             # RGB value in animation. Minimum = 0, maximum = 1.
 ```
