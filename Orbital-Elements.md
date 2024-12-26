@@ -28,9 +28,8 @@ For each orbital element, the following information is provided in parentheses:
 * argument of periapsis (ω = 0)
 
 #### One of the following five parameters has to be provided in order to specify the initial position on the orbit.
-* mean longitude (L = 0 at periapsis)
+* mean longitude (L = 0 at periapsis) or mean anomaly (ma = 0 at periapsis)
 * true anomaly (nu = 0 at periapsis, nu = 90 at time of primary transit, nu = 270 at time of secondary transit)
-* mean anomaly (ma = 0 at periapsis)
 * eccentric anomaly (ea = 0 at periapsis)
 * time of periapsis (T = 0 at periapsis)
 
