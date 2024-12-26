@@ -15,6 +15,8 @@ For each orbital element, the following information is provided in parentheses:
 * Abbreviation used in the software
 * A typical value for a transiting planet 
 
+## Orbital Elements
+
 #### Mandatory parameters:
 * semi-major axis (a)
 * eccentricity (e = 0, circular orbit)
