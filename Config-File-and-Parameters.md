@@ -109,42 +109,47 @@ Note that not all [Kepler orbit parameters](Orbital-Elements) have to be provide
 ```python
 [TestSun]
 body_type = star                     # star/planet
+color = 0.99, 0.99, 0.11             # RGB value in animation. Minimum = 0, maximum = 1.
 mass = 1.0 * m_sun                   # [kg]
 radius = 1.0 * r_sun                 # [m]
 luminosity = 1.0 * l_sun             # [W]
 limb_darkening = [0.3, 0.9, -0.2]    # Limb darkening coefficients a0, a1, ..., an
-color = 0.99, 0.99, 0.11             # RGB value in animation. Minimum = 0, maximum = 1.
 
 [TestPlanet]
+# Mandatory parameters:
 body_type = planet                   # star/planet
-mass = 0.642e24                      # [kg]
-radius = 3346e03                     # [m]
+color = 0.01, 0.99, 0.01             # RGB value in animation. Minimum = 0, maximum = 1.
+mass = 1.0 * m_earth                 # [kg]
+radius = 1.0 * r_earth               # [m]
 
 # if the state vector (startposition and velocity) is provided, no Kepler orbit parameters have to be provided
 # startposition = 1.0 * au, 1.0 * au, 1.0 * au  # [m], [m], [m]
 # velocity = 1.0 * v_earth, 1.0 * v_earth, 1.0 * v_earth  # [m/s], [m/s], [m/s]
 
-# Mandatory parameters:
-a = 1.0 * au                         # [m] semi-major axis
+# -----  ORBITAL ELEMENTS  -----
+# Mandatory orbital elements:
 e = 0.7                              # [1] eccentricity
 i = 90.0                             # [deg] inclination. 90°: we see orbit edge-on. >90°: planet moves below and
                                      # in front of the sun, as well as above and behind the sun in edge view.
 
+# One of the following two parameters has to be provided.
+a = 1.0 * au                         # [m] semi-major axis
+#P = 3600 * 24 * 365.25              # [s] Period
+
 # Two of the following three parameters have to be provided:
 longitude_of_ascending_node = 0      # [deg] Ω: longitude of ascending node
 longitude_of_periapsis = 0           # [deg] ϖ: longitude of periapsis
-argument_of_periapsis = 0            # [deg] ω: argument of periapsis
-
+#argument_of_periapsis = 0           # [deg] ω: argument of periapsis
 
 # One of the following five parameters has to be provided in order to specify the initial position on the orbit.
-L = 0                                # [deg] mean longitude
-nu = 0                               # [deg] true anomaly.
-ma = 0                               # [deg] mean anomaly
-ea = 0                               # [deg] eccentric anomaly
-T = 0                                # [s] Time of periapsis
+#L = 0                               # [deg] mean longitude
+nu = 40                              # [deg] true anomaly.
+#ma = 0                              # [deg] mean anomaly
+#ea = 0                              # [deg] eccentric anomaly
+#T = 0                               # [s] Time of periapsis
                                      # The absolute time of periapsis is start_date - T
 
-t = 0                                # [t] Optional additional time difference. Default = 0.
+t = 0                                # [t] Optional additional time difference. Default=0.
 
-color = 0.01, 0.99, 0.01             # RGB value in animation. Minimum = 0, maximum = 1.
+
 ```
