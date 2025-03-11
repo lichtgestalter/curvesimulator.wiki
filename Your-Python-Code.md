@@ -29,5 +29,5 @@ _bodies_ holds celestial body parameters from the configuration file and calcula
 
 _lightcurve.array_ contains all brightness values calculated during the simulation.
 
-Printing these objects provides just basic information. For a comprehensive view of the available data, use a debugger to inspect the objects in detail.
+Printing these objects provides just basic information. For a comprehensive view of the available data, use a debugger to inspect the objects in detail and use the saved results file.
 
