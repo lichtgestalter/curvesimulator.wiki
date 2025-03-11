@@ -17,9 +17,10 @@ For more detailed analysis of simulation results, use the following code:
 
 ```python
 from curvesimulator import curvesim
-parameters, bodies, lightcurve = curvesim("MyFirstConfigFile.ini")
+parameters, bodies, results, lightcurve = curvesim("MyFirstConfigFile.ini")
 print(parameters)
 print(bodies)
+print(results)
 print(lightcurve)
 ```
 _parameters_ contains configuration settings (excluding celestial body parameters).
