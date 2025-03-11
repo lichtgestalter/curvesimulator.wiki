@@ -10,7 +10,7 @@ This script:
 * Reads the configuration file
 * Simulates the motions of celestial bodies
 * Generates a [video](Video) displaying the moving bodies and the resulting light curve
-The specific behavior of the program is defined in the [configuration file](Config-file).
+The specific behavior of the program is defined in the [configuration file](Config-File-and-Parameters).
 
 ### Advanced Usage
 For more detailed analysis of simulation results, use the following code:
