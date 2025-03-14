@@ -6,7 +6,7 @@ CurveSimulator generates [videos](Video) depicting the movements and eclipses of
 
 Users can specify the physical properties of stars and planets in their system through a [configuration file](Config-File-and-Parameters). Additionally, various parameters for the desired video output can be set.
 
-Apart from the video, a result file gets saved in JSON format. It contains all configuration parameters and the resulting parameters of each transit like for example Time of Transit and Impact Parameter.
+Apart from the video, a [result file](Results) gets saved in JSON format. It contains all configuration parameters and the resulting parameters of each transit like for example Time of Transit and Impact Parameter.
 
 To gain a deeper understanding of how orbital elements influence the orbits shown in the video, refer to the [Orbital Elements](Orbital-Elements) section.
 
