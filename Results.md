@@ -1,5 +1,67 @@
 ## Results
 
+
+### JSON File Structure Description
+The JSON file describes a planetary system and transit events. It has a 
+hierarchical structure with nested dictionaries and lists.
+
+#### Top-Level Structure
+The JSON file has three main keys at the top level:
+
+* "**CurveSimulator Documentation**": This is a string providing a URL to 
+  the documentation for CurveSimulator.
+
+* "**ProgramParameters**": This is a dictionary containing various 
+  parameters related to the simulation program itself. These include physical constants, 
+  file paths, simulation settings, and figure display properties.
+
+* "**Bodies**": This is a dictionary where each key represents a celestial  
+  body in the system (e.g., a star or a planet). Each body in the "bodies" 
+  dictionary is itself a dictionary with the following keys:
+
+  * "**BodyParameters**": This is a dictionary containing physical and 
+    orbital parameters for the body.
+
+  * "**Transits**": This is a list of dictionaries, where each dictionary 
+    represents a transit event where this body is the eclipsing body. If the body 
+    does not have any transits, this list will be empty ([]). Each transit 
+    in the "Transits" list is itself a dictionary with the following keys:
+
+    * "**Transit_params**": This is a dictionary containing parameters 
+      specific to 
+  the transit event.
+
+    * "**EclipsedBody**": The name of the body being eclipsed.
+
+## -------------------
+
+
+Example: "EclipsedBody": "TOI-4504"
+
+Transit timings: T1, T2, TT, T3, T4 (float or null).
+
+Transit durations: T12, T23, T34, T14 (float or null).
+
+"b": Impact parameter (float).
+
+Example: "b": 0.46677084578927946
+
+"depth": Transit depth (float).
+
+Example: "depth": 0.014274039012100077
+
+Note: Some transit parameters may be null if they are not available or applicable to a particular transit event (see T2, T3, T12, T23, T34 in the second transit of TOI-4504c).
+
+
+
+
+
+
+## -------------------
+
+
+
+
 This is a very new feature. I am not done documenting it and I am still  
 adding features.
 
