@@ -14,6 +14,50 @@ adding features.
     "CurveSimulator Documentation": "https://github.com/lichtgestalter/curvesimulator/wiki",
     "ProgramParameters": {
         "g": 6.6743e-11,
+		...
+    },
+    "bodies": {
+        "TOI-4504": {
+            "BodyParameters": {
+                "name": "TOI-4504",
+				...
+                "body_type": "star",
+            },
+            "Transits": []
+        },
+        "TOI-4504c": {
+            "BodyParameters": {
+                "name": "TOI-4504c",
+				...
+            },
+            "Transits": [
+                {
+                    "transit_params": {
+                        "EclipsedBody": "TOI-4504",
+                        "T1": 2462391.1458333335,
+						...
+                    }
+                },
+                {
+                    "transit_params": {
+                        "EclipsedBody": "TOI-4504",
+						...
+                    }
+                },
+            ]
+        }
+    }
+}```
+
+
+Test
+
+
+```json
+{
+    "CurveSimulator Documentation": "https://github.com/lichtgestalter/curvesimulator/wiki",
+    "ProgramParameters": {
+        "g": 6.6743e-11,
         "au": 149597870700.0,
         "r_sun": 696342000.0,
         "m_sun": 1.98847e+30,
