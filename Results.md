@@ -43,6 +43,21 @@ Note: Some transit parameters may be null if they are not available or applicabl
 ## -------------------
 
 
+    CurveSimulator Documentation
+    ProgramParameters
+    Bodies
+        TOI-4504
+            BodyParameters
+            Transits
+        TOI-4504b
+            BodyParameters
+            Transits
+                    transit_params
+                    ...
+                    transit_params
+## -------------------
+
+
 
 
 This is a very new feature. I am not done documenting it and I am still  
