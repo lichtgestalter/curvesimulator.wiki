@@ -13,7 +13,8 @@ This script:
   light curve
 * Saves transit events and other [results](Results) in a JSON file
  
-The specific behavior of the program is defined in the [configuration file](Config-File-and-Parameters).
+The specific behavior of the program is defined in the [configuration file]
+(Config-File-and-Parameters).
 
 ### Advanced Usage
 For more detailed analysis of simulation results, use the following code:
@@ -36,7 +37,8 @@ zero-based index of the body).
 
 _results_ contains all program parameters, star system parameters and 
 transit data (transit times, impact parameters, ...). The content of 
-_results_ will be stored in the results file, which is specified in the configuration file.
+_results_ will be stored in the results file, which is specified in the 
+configuration file.
 
 _lightcurve.array_ contains all brightness values calculated during the 
 simulation.
