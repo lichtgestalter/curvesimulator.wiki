@@ -18,7 +18,7 @@ For each orbital element, the following information is provided in parentheses:
 ## Orbital Elements
 
 #### Mandatory parameters:
-* semi-major axis (a)
+* semi-major axis (a) or period (P)
 * eccentricity (e = 0, circular orbit)
 * inclination (i = 90, creates an observable transit)
 
