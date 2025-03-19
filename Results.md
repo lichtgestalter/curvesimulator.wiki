@@ -1,5 +1,7 @@
 ## Results
 
+CurveSimulator generates a result file. This page describes the result 
+file's structure and shows how to extract information from it.
 
 ### JSON File Structure Description
 The JSON file describes a planetary system and transit events. It has a 
@@ -11,11 +13,12 @@ The JSON file has three main keys at the top level:
   the documentation for CurveSimulator.
 
 * **ProgramParameters**: This is a dictionary containing various 
-  parameters related to the simulation program itself. These include physical constants, 
-  file paths, simulation settings, and figure display properties.
+  parameters related to the simulation program itself. These include 
+  physical constants, file paths, simulation settings, and figure display 
+  properties.
 
 * **Bodies**: This is a dictionary where each key represents a celestial  
-  body in the system (e.g., a star or a planet). Each body in the "bodies" 
+  body in the system (e.g., a star or a planet). Each body in the "Bodies" 
   dictionary is itself a dictionary with the following keys:
 
   * **BodyParameters**: This is a dictionary containing physical and 
@@ -33,7 +36,9 @@ The JSON file has three main keys at the top level:
     * **b**: Impact parameter
     * **depth**: Transit depth
 
-Note: Some transit parameters may be null if they are not available or applicable to a particular transit event (see T2, T3, T12, T23, T34 in the second transit of TOI-4504c).
+Note: Some transit parameters may be null if they are not available or 
+applicable to a particular transit event (for example T2, T3, T12, T23, T34 
+of a grazing transit).
 
 
 
@@ -52,9 +57,9 @@ Note: Some transit parameters may be null if they are not available or applicabl
         TOI-4504b
             BodyParameters
             Transits
-                    transit_params
-                    ...
-                    transit_params
+                transit_params
+                ...
+                transit_params
 ## -------------------
 
 
