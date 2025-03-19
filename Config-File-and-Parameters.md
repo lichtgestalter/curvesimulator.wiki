@@ -1,8 +1,12 @@
 This page describes the config file and its parameters.
 
-Alternatively, have a look at this [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) where each parameter is explained in an inline comment.
+Alternatively, have a look at this 
+[example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
+where each parameter is explained in an inline comment.
 
-The config file consists of the sections _Astronomical Constants_, _Video_, _Scale_, _Plot_, _Debug_ plus a section for each celestial body in the simulation. Do not remove any parameters.
+The config file consists of the sections _Astronomical Constants_, _Video_, 
+_Scale_, _Plot_ plus a section for each celestial body in the 
+simulation. Do not remove any parameters.
 
 ### Astronomical Constants
 ```python
@@ -18,14 +22,20 @@ r_earth = 6.378135e6         # [m]   <float> Earth radius
 m_earth = 5.9720e24          # [kg]  <float> Earth mass
 v_earth = 2.97852e4          # [m/s] <float> Earth orbital velocity (if orbit was circular)
 ```
-The parameters in this section are primarily provided for your convenience. You may utilize them when defining other parameters within the configuration file.
+The parameters in this section are primarily provided for your convenience. 
+You may utilize them when defining other parameters within the 
+configuration file.
 
-Example: Expressing the size of the visible area in a plot in astronomical units (in section _Scale_):
+Example: Expressing the size of the visible area in a plot in astronomical 
+units (in section _Scale_):
+
 ```python
 scope_left = 2.5 * au
 ```
 ### Video
-This section controls length and quality of the simulation and the resulting video.
+This section controls length and quality of the simulation and the 
+resulting video.
+
 ```python
 [Video]
 video_file = MyFirstVideo.mp4  # <string> the resulting video is saved in this file
@@ -48,15 +58,28 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
 ```
 
 ### Scale
-This section governs the dimensions of objects within the animation, balancing realism with visual clarity.
+This section governs the dimensions of objects within the animation, 
+balancing realism with visual clarity.
 
-The parameters _scope_left_ and _scope_right_ define the viewing range for the two perspectives of the star system. They represent the actual distance between the left and right borders of the plots.
+The parameters _scope_left_ and _scope_right_ define the viewing range for 
+the two perspectives of the star system. They represent the actual distance 
+between the left and right borders of the plots.
 
-Due to the vast size difference between stars and planets, depicting them to scale in a single animation is often impractical. CurveSimulator offers parameters to adjust the relative sizes of celestial bodies in the animation. Note that this scaling typically results in animated eclipses appearing longer than they would in reality.
+Due to the vast size difference between stars and planets, depicting them 
+to scale in a single animation is often impractical. CurveSimulator offers 
+parameters to adjust the relative sizes of celestial bodies in the 
+animation. Note that this scaling typically results in animated eclipses 
+appearing longer than they would in reality.
 
-Setting _autoscaling = on_ typically yields optimal results. This option automatically adjusts scaling, applying logarithmic scaling when necessary. Use _min_radius_ and _max_radius_ to specify the smallest and largest object radii in the animation.
+Setting _autoscaling = on_ typically yields optimal results. This option 
+automatically adjusts scaling, applying logarithmic scaling when necessary. 
+Use _min_radius_ and _max_radius_ to specify the smallest and largest 
+object radii in the animation.
 
-Alternatively, with _autoscaling = off_, you can manually define separate scales for stars and planets in both the overhead (left) and edge-on (right) views, using the parameters _star_scale_left_, _planet_scale_left_, _star_scale_right_, _planet_scale_right_.
+Alternatively, with _autoscaling = off_, you can manually define separate 
+scales for stars and planets in both the overhead (left) and edge-on (right)
+views, using the parameters _star_scale_left_, _planet_scale_left_, 
+_star_scale_right_, _planet_scale_right_.
 
 ```python
 [Scale]
@@ -81,7 +104,11 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
 ```
 
 ### Plot
-This section controls the simulation's start date, the size of the moving red dot on the light curve, and the size of the overhead view and edge-on view. Apart from _start_date_, it is best not to change the other parameters in this section, except if the plots do not fit well on your screen, for example, because your screen has an uncommon aspect ratio.
+This section controls the simulation's start date, the size of the moving 
+red dot on the light curve, and the size of the overhead view and edge-on 
+view. Apart from _start_date_, it is best not to change the other 
+parameters in this section, except if the plots do not fit well on your 
+screen, for example, because your screen has an uncommon aspect ratio.
 
 ```python
 [Plot]
@@ -95,16 +122,20 @@ red_dot_width = 1/200        # <float> relative width of red dot in light curve 
 
 ```
 
-### Debug      
-For debugging purposes only. Ignore this section if you aren't a CurveSimulator developer.
-
 ### Celestial Body Sections
 
-All following sections define physical bodies in the simulation. The section names define the names of the bodies.
+All following sections define physical bodies in the simulation. The 
+section names define the names of the bodies.
 
-The first body in the config file is considered to be the primary star of the system. No orbit parameters are needed for this body. 
+The first body in the config file is considered to be the primary star of 
+the system. No orbit parameters are needed for this body. 
 
-Note that not all [Kepler orbit parameters](Orbital-Elements) have to be provided because some parameters can be derived from others. This gives you some flexibility. Instead of Kepler parameters you can also just provide a state vector. For each celestial body, the provided orbit paramters may be a different subset of the possible parameters.
+Note that not all 
+[Kepler orbit parameters](Orbital-Elements) have to be provided because 
+some parameters can be derived from others. This gives you some flexibility.
+Instead of Kepler parameters you can also just provide a state vector. For 
+each celestial body, the provided orbit paramters may be a different subset 
+of the possible parameters.
 
 ```python
 [TestSun]

@@ -7,14 +7,12 @@ from curvesimulator import curvesim
 curvesim("MyFirstConfigFile.ini")
 ```
 This script:
-* Reads the configuration file
+* Reads the [configuration file]([Config File and Parameters]), where the behavior of the program is defined
 * Simulates the motions of celestial bodies
 * Generates a [video](Video) displaying the moving bodies and the resulting 
   light curve
 * Saves transit events and other [results](Results) in a JSON file
  
-The specific behavior of the program is defined in the [configuration file]
-([Config File and Parameters]).
 
 ### Advanced Usage
 For more detailed analysis of simulation results, use the following code:
@@ -37,13 +35,14 @@ zero-based index of the body).
 
 _results_ contains all program parameters, star system parameters and 
 transit data (transit times, impact parameters, ...). The content of 
-_results_ will be stored in the results file, which is specified in the 
-configuration file.
+_results_ will be stored in the [results file](Results), which is specified in 
+the 
+[configuration file]([Config File and Parameters]).
 
 _lightcurve.array_ contains all brightness values calculated during the 
 simulation.
 
 Printing these objects provides just basic information. For a comprehensive 
-view of the available data, use a debugger to inspect the objects in detail 
-and use the saved results file.
+view of the available data, if you like programming a lot, use a debugger to 
+inspect the objects in detail or else use the saved [results file](Results). 
 
