@@ -14,7 +14,7 @@ This script:
 * Saves transit events and other [results](Results) in a JSON file
  
 The specific behavior of the program is defined in the [configuration file]
-(Config-File-and-Parameters).
+([Config File and Parameters]).
 
 ### Advanced Usage
 For more detailed analysis of simulation results, use the following code:
