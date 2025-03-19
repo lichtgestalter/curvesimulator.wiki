@@ -19,5 +19,6 @@ The video is divided into three main sections:
 * Features a moving red dot that correlates the current position on the 
   light curve with the planetary configurations shown in the above animations
 ### Example Videos
-Have a look at this [Example Video](https://github.com/lichtgestalter/curvesimulator/blob/master/animations/TOI-4504.83days.mp4) 
+Have a look at this 
+[Example Video](https://github.com/lichtgestalter/curvesimulator/blob/master/animations/TOI-4504.83days.mp4) 
 (To download, click on the 'download raw file' icon on the right).

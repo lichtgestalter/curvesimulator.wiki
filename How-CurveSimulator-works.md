@@ -11,7 +11,8 @@ CurveSimulator operates through the following main steps:
 
 * **Iterative Simulation**
 
-   Starting with initial state vectors (positions and velocities) for all bodies:
+   Starting with initial state vectors (positions and velocities) for all 
+  bodies:
    * Calculate eclipses and resulting total luminosity of the star system.
    * Project body positions after a short time interval (as defined in the 
      config file), assuming linear motion.

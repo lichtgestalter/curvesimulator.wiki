@@ -25,7 +25,8 @@ The JSON file has three main keys at the top level:
     orbital parameters for the body.
 
   * **Transits**: This is a list of dictionaries, where each dictionary 
-    represents a transit event where this body is the eclipsing body. If the body 
+    represents a transit event where this body is the eclipsing body. If 
+    the body 
     does not have any transits, this list will be empty ([]). Each transit 
     contains a key **Transit_params** which is a dictionary containing the 
     following keys:
