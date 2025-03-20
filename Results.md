@@ -1,11 +1,29 @@
 ## Results
 
 CurveSimulator generates a result file. This page describes the result 
-file's structure and shows how to extract information from it.
+file's structure and content. It also shows how to extract information from it.
 
-### JSON File Structure Description
 The JSON file describes a planetary system and transit events. It has a 
 hierarchical structure with nested dictionaries and lists.
+
+#### JSON File Structure Overview
+
+    CurveSimulator Documentation
+    ProgramParameters
+    Bodies
+        Bodyname1
+            BodyParameters
+            Transits
+        Bodyname2
+            BodyParameters
+            Transits[
+                transit_params
+                ...
+                transit_params
+                ]
+
+
+### JSON File Content
 
 The JSON file has three main keys at the top level:
 
@@ -43,24 +61,21 @@ of a grazing transit).
 
 
 
-
-
-
-## -------------------
-
+#### JSON File Structure Overview
 
     CurveSimulator Documentation
     ProgramParameters
     Bodies
-        TOI-4504
+        Bodyname1
             BodyParameters
             Transits
-        TOI-4504b
+        Bodyname2
             BodyParameters
-            Transits
+            Transits[
                 transit_params
                 ...
                 transit_params
+                ]
 ## -------------------
 
 
