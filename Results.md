@@ -1,12 +1,13 @@
 ## Results
 
-CurveSimulator generates a result file. This page describes the result 
-file's structure and content. It also shows how to extract information from it.
+CurveSimulator generates a result file in JSON format. This page describes the 
+result file's structure and content. It also shows how to extract 
+information from it.
 
 The JSON file describes a planetary system and transit events. It has a 
 hierarchical structure with nested dictionaries and lists.
 
-#### JSON File Structure Overview
+### JSON File Structure Overview
 
     CurveSimulator Documentation
     ProgramParameters
@@ -61,34 +62,7 @@ of a grazing transit).
 
 
 
-#### JSON File Structure Overview
-
-    CurveSimulator Documentation
-    ProgramParameters
-    Bodies
-        Bodyname1
-            BodyParameters
-            Transits
-        Bodyname2
-            BodyParameters
-            Transits[
-                transit_params
-                ...
-                transit_params
-                ]
-## -------------------
-
-
-
-
-This is a very new feature. I am not done documenting it and I am still  
-adding features.
-
-* Transit data gets exported as a JSON file.
-    * Transit times: T1, T2, T3, T4, TT
-    * T14, T12 (Ingress), T23, T34 (Egress)
-    * Transit depth
-    * Impact parameter
+### Example of a result file (most parameters left out)
 
 ```json
 {
@@ -132,7 +106,7 @@ adding features.
 ```
 
 
-Test
+### Example of a complete result file
 
 
 ```json
