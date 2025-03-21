@@ -1,8 +1,8 @@
 ## Results
 
 CurveSimulator generates a result file in JSON format. This page describes the 
-result file's structure and content. It also shows how to extract 
-information from it.
+result file's structure and content. Read on the page 
+[Result Evaluation](Result-Evaluation) how to extract data from the result file.
 
 The JSON file describes a planetary system and transit events. It has a 
 hierarchical structure with nested dictionaries and lists.
@@ -175,12 +175,7 @@ of a grazing transit).
                 "e": -1,
                 "i": -19.390607989657003,
                 "t": 0.0,
-                "mu": 1.1811077872598565e+20,
-                "d": 640311896.8037537,
-                "h": 322743.19624626637,
-                "angle": 0.06348725746317443,
-                "eclipsed_area": 8750074795708.886,
-                "patch_radius": 0.02
+                "mu": 1.1811077872598565e+20
             },
             "Transits": []
         },
@@ -211,12 +206,7 @@ of a grazing transit).
                 "T": 3429199.627199993,
                 "t": 0.0,
                 "mu": 1.1811077872598565e+20,
-                "d": 67771253.0267466,
-                "h": 2984379.3732533455,
-                "angle": 0.5829481661991822,
-                "eclipsed_area": 81254676035874.55,
                 "frames_per_orbit": 0.2358394285714286,
-                "patch_radius": 0.006052808100708093,
                 "Ω_deg": 0.0,
                 "ω_deg": 270.9,
                 "ϖ_deg": 270.9,
@@ -286,12 +276,7 @@ of a grazing transit).
                 "T": 2731701.609599995,
                 "t": 0.0,
                 "mu": 1.1811077872598565e+20,
-                "d": 0.0,
-                "h": 0.0,
-                "angle": 0.0,
-                "eclipsed_area": 0.0,
                 "frames_per_orbit": 0.11589542857142858,
-                "patch_radius": 0.004,
                 "Ω_deg": 0.0,
                 "ω_deg": 93.5,
                 "ϖ_deg": 93.5,
