@@ -34,16 +34,18 @@ scope_left = 2.5 * au
 ```
 ### Video
 This section controls length and quality of the simulation and the 
-resulting video.
+resulting video. It also controls the result output.
 
 ```python
 [Video]
+comment = You can use this comment for example as diagram title in your result plots  # <string>
 video_file = MyFirstVideo.mp4  # <string> the resulting video is saved in this file
+result_file = ../results/MyFirstResult.json  # <string> simulation results like transit times are saved in this file
 frames = 90                    # <int> number of frames of video. Proportional to Curvesimulator's run time
                                # and to the length of the animation.
 fps = 30                       # <int> frames per second in video. Proportional to the velocity of the
                                # objects in the animation. Inverse proportional to length of video.
-dt = 3600                      # [s] <int> real time difference between simulation iterations. Proportional to
+dt = 3600                      # [s] <float> real time difference between simulation iterations. Proportional to
                                # the velocity of the objects in the animation. Needs to be small in order to
                                # calculate with sufficient precision when objects are close to each other.
                                # Reasonable values can easily be under 10 seconds or over 10000 seconds. If
@@ -112,7 +114,7 @@ screen, for example, because your screen has an uncommon aspect ratio.
 
 ```python
 [Plot]
-start_date = 2468000.0       # Barycentric Julian Date (TDB) at the start of the simulation
+start_date = 2468000.0       # <float> Barycentric Julian Date (TDB) at the start of the simulation
 figure_width = 16            # <int>   width of figure which contains all plots and animations
 figure_height = 8            # <int>   height of figure which contains all plots and animations
 xlim = 1.25                  # <float> left and right view both show x-values between -Xlim and + Xlim
@@ -140,47 +142,50 @@ of the possible parameters.
 ```python
 [TestSun]
 body_type = star                     # star/planet
-color = 0.99, 0.99, 0.11             # RGB value in animation. Minimum = 0, maximum = 1.
-mass = 1.0 * m_sun                   # [kg]
-radius = 1.0 * r_sun                 # [m]
-luminosity = 1.0 * l_sun             # [W]
-limb_darkening = [0.3, 0.9, -0.2]    # Limb darkening coefficients a0, a1, ..., an
+color = 0.99, 0.99, 0.11             # <float> RGB value in animation. Minimum = 0, maximum = 1.
+mass = 1.0 * m_sun                   # <float> [kg]
+radius = 1.0 * r_sun                 # <float> [m]
+luminosity = 1.0 * l_sun             # <float> [W]
+limb_darkening_parameter_type = a    # q (Kipping parameters q1,q2) or 
+                                     # u (quadratic law parameters u1,u2) or 
+                                     # a (polynomial coefficients a0,a1,a2)
+limb_darkening = [0.3, 0.9, -0.2]    # <float> Limb darkening coefficients a0, a1, ..., an
 
 [TestPlanet]
 # Mandatory parameters:
 body_type = planet                   # star/planet
-color = 0.01, 0.99, 0.01             # RGB value in animation. Minimum = 0, maximum = 1.
-mass = 1.0 * m_earth                 # [kg]
-radius = 1.0 * r_earth               # [m]
+color = 0.01, 0.99, 0.01             # <float> RGB value in animation. Minimum = 0, maximum = 1.
+mass = 1.0 * m_earth                 # <float> [kg]
+radius = 1.0 * r_earth               # <float> [m]
 
 # if the state vector (startposition and velocity) is provided, no Kepler orbit parameters have to be provided
-# startposition = 1.0 * au, 1.0 * au, 1.0 * au  # [m], [m], [m]
-# velocity = 1.0 * v_earth, 1.0 * v_earth, 1.0 * v_earth  # [m/s], [m/s], [m/s]
+# startposition = 1.0 * au, 1.0 * au, 1.0 * au  # <float> [m], [m], [m]
+# velocity = 1.0 * v_earth, 1.0 * v_earth, 1.0 * v_earth  # <float> [m/s], [m/s], [m/s]
 
 # -----  ORBITAL ELEMENTS  -----
 # Mandatory orbital elements:
-e = 0.7                              # [1] eccentricity
-i = 90.0                             # [deg] inclination. 90°: we see orbit edge-on. >90°: planet moves below and
+e = 0.7                              # <float> [1] eccentricity
+i = 90.0                             # <float> [deg] inclination. 90°: we see orbit edge-on. >90°: planet moves below and
                                      # in front of the sun, as well as above and behind the sun in edge view.
 
 # One of the following two parameters has to be provided.
-a = 1.0 * au                         # [m] semi-major axis
-#P = 3600 * 24 * 365.25              # [s] Period
+a = 1.0 * au                         # <float> [m] semi-major axis
+#P = 3600 * 24 * 365.25              # <float> [s] Period
 
 # Two of the following three parameters have to be provided:
-longitude_of_ascending_node = 0      # [deg] Ω: longitude of ascending node
-longitude_of_periapsis = 0           # [deg] ϖ: longitude of periapsis
-#argument_of_periapsis = 0           # [deg] ω: argument of periapsis
+longitude_of_ascending_node = 0      # <float> [deg] Ω: longitude of ascending node
+longitude_of_periapsis = 0           # <float> [deg] ϖ: longitude of periapsis
+#argument_of_periapsis = 0           # <float> [deg] ω: argument of periapsis
 
 # One of the following five parameters has to be provided in order to specify the initial position on the orbit.
-#L = 0                               # [deg] mean longitude
-nu = 40                              # [deg] true anomaly.
-#ma = 0                              # [deg] mean anomaly
-#ea = 0                              # [deg] eccentric anomaly
-#T = 0                               # [s] Time of periapsis
+#L = 0                               # <float> [deg] mean longitude
+nu = 40                              # <float> [deg] true anomaly.
+#ma = 0                              # <float> [deg] mean anomaly
+#ea = 0                              # <float> [deg] eccentric anomaly
+#T = 0                               # <float> [s] Time of periapsis
                                      # The absolute time of periapsis is start_date - T
 
-t = 0                                # [t] Optional additional time difference. Default=0.
+t = 0                                # <float> [t] Optional additional time difference. Default=0.
 
 
 ```
