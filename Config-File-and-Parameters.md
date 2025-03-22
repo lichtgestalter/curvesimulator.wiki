@@ -165,8 +165,8 @@ radius = 1.0 * r_earth               # <float> [m]
 # -----  ORBITAL ELEMENTS  -----
 # Mandatory orbital elements:
 e = 0.7                              # <float> [1] eccentricity
-i = 90.0                             # <float> [deg] inclination. 90°: we see orbit edge-on. >90°: planet moves below and
-                                     # in front of the sun, as well as above and behind the sun in edge view.
+i = 90.0                             # <float> [deg] inclination. 90°: we see orbit edge-on. >90°: planet moves below
+                                     # and in front of the sun, as well as above and behind the sun in edge view.
 
 # One of the following two parameters has to be provided.
 a = 1.0 * au                         # <float> [m] semi-major axis
