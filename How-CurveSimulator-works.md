@@ -25,5 +25,10 @@ CurveSimulator operates through the following main steps:
      _sampling_rate_ iterations).
    * Compile frames into a [video](Video) using ffmpeg.
 
+* **Result Output**
+    * Save the program's configuratiuon and the simulated transit parameters 
+      in a [result file](Results).
+    * [Evaluate](Result-Evaluation) the results.
+
 Note: The physics simulation runs much faster than the animation process, 
 hence the use of subsampling for video creation.
