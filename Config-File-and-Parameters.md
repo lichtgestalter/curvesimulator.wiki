@@ -40,7 +40,7 @@ resulting video. It also controls the result output.
 [Video]
 comment = You can use this comment for example as diagram title in your result plots  # <string>
 video_file = MyFirstVideo.mp4  # <string> the resulting video is saved in this file
-result_file = ../results/MyFirstResult.json  # <string> simulation results like transit times are saved in this file
+result_file = ../results/MyResult.json  # <string> simulation results like transit times are saved in this file
 frames = 90                    # <int> number of frames of video. Proportional to Curvesimulator's run time
                                # and to the length of the animation.
 fps = 30                       # <int> frames per second in video. Proportional to the velocity of the
