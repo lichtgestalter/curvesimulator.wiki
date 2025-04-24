@@ -26,21 +26,21 @@ print(bodies)
 print(results)
 print(lightcurve)
 ```
-_parameters_ contains configuration settings (excluding celestial body 
+`parameters` contains configuration settings (excluding celestial body 
 parameters).
 
-_bodies_ holds celestial body parameters from the configuration file and 
+`bodies` holds celestial body parameters from the configuration file and 
 calculated attributes. The _bodies[n].positions_ attribute stores all 3D  
 positions calculated during the simulation for each body (where n is the  
 zero-based index of the body).
 
-_results_ contains all program parameters, star system parameters and 
+`results` contains all program parameters, star system parameters and 
 transit data (transit times, impact parameters, ...). The content of 
-_results_ will be stored in the [results file](Results), which is specified in 
+`results` will be stored in the [results file](Results), which is specified in 
 the 
 [configuration file]([Config-File-and-Parameters]).
 
-_lightcurve.array_ contains all brightness values calculated during the 
+`lightcurve.array` contains all brightness values calculated during the 
 simulation.
 
 Printing these objects provides just basic information. For a comprehensive 

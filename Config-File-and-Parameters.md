@@ -4,8 +4,8 @@ Alternatively, have a look at this
 [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
 where each parameter is explained in an inline comment.
 
-The config file consists of the sections _Astronomical Constants_, _Video_, 
-_Scale_, _Plot_ plus a section for each celestial body in the 
+The config file consists of the sections `Astronomical Constants`, `Video`, 
+`Scale`, `Plot` plus a section for each celestial body in the 
 simulation. Do not remove any parameters.
 
 ### Astronomical Constants
@@ -27,7 +27,7 @@ You may utilize them when defining other parameters within the
 configuration file.
 
 Example: Expressing the size of the visible area in a plot in astronomical 
-units (in section _Scale_):
+units (in section `Scale`):
 
 ```python
 scope_left = 2.5 * au
@@ -63,7 +63,7 @@ sampling_rate = 200            # <int> Calculating the physics is much faster th
 This section governs the dimensions of objects within the animation, 
 balancing realism with visual clarity.
 
-The parameters _scope_left_ and _scope_right_ define the viewing range for 
+The parameters `scope_left` and `scope_right` define the viewing range for 
 the two perspectives of the star system. They represent the actual distance 
 between the left and right borders of the plots.
 
@@ -73,15 +73,15 @@ parameters to adjust the relative sizes of celestial bodies in the
 animation. Note that this scaling typically results in animated eclipses 
 appearing longer than they would in reality.
 
-Setting _autoscaling = on_ typically yields optimal results. This option 
+Setting `autoscaling = on` typically yields optimal results. This option 
 automatically adjusts scaling, applying logarithmic scaling when necessary. 
-Use _min_radius_ and _max_radius_ to specify the smallest and largest 
+Use `min_radius` and `max_radius` to specify the smallest and largest 
 object radii in the animation.
 
-Alternatively, with _autoscaling = off_, you can manually define separate 
+Alternatively, with `autoscaling = off`, you can manually define separate 
 scales for stars and planets in both the overhead (left) and edge-on (right)
-views, using the parameters _star_scale_left_, _planet_scale_left_, 
-_star_scale_right_, _planet_scale_right_.
+views, using the parameters `star_scale_left`, `planet_scale_left`, 
+`star_scale_right`, `planet_scale_right`.
 
 ```python
 [Scale]
@@ -108,7 +108,7 @@ max_radius = 7.0             # [%] <float> (if autoscale on) maximum radius of l
 ### Plot
 This section controls the simulation's start date, the size of the moving 
 red dot on the light curve, and the size of the overhead view and edge-on 
-view. Apart from _start_date_, it is best not to change the other 
+view. Apart from `start_date`, it is best not to change the other 
 parameters in this section, except if the plots do not fit well on your 
 screen, for example, because your screen has an uncommon aspect ratio.
 

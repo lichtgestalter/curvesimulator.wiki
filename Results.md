@@ -28,33 +28,32 @@ hierarchical structure with nested dictionaries and lists.
 
 The JSON file has three main keys at the top level:
 
-* **CurveSimulator Documentation**: This is a string providing a URL to 
+* `CurveSimulator Documentation`: This is a string providing a URL to 
   the documentation for CurveSimulator.
 
-* **ProgramParameters**: This is a dictionary containing various 
+* `ProgramParameters`: This is a dictionary containing various 
   parameters related to the simulation program itself. These include 
   physical constants, file paths, simulation settings, and figure display 
   properties.
 
-* **Bodies**: This is a dictionary where each key represents a celestial  
+* `Bodies`: This is a dictionary where each key represents a celestial  
   body in the system (e.g., a star or a planet). Each body in the "Bodies" 
   dictionary is itself a dictionary with the following keys:
 
-  * **BodyParameters**: This is a dictionary containing physical and 
+  * `BodyParameters`: This is a dictionary containing physical and 
     orbital parameters for the body.
 
-  * **Transits**: This is a list of dictionaries, where each dictionary 
+  * `Transits`: This is a list of dictionaries, where each dictionary 
     represents a transit event where this body is the eclipsing body. If 
-    the body 
-    does not have any transits, this list will be empty ([]). Each transit 
-    contains a key **Transit_params** which is a dictionary containing the 
+    the body does not have any transits, this list will be empty ([]). Each 
+    transit contains a key `Transit_params` which is a dictionary containing the 
     following keys:
 
-    * **EclipsedBody**: The name of the body being eclipsed
-    * **T1, T2, TT, T3, T4**: Transit timings
-    * **T12, T23, T34, T14**: Transit durations
-    * **b**: Impact parameter
-    * **depth**: Transit depth
+    * `EclipsedBody`: The name of the body being eclipsed
+    * `T1, T2, TT, T3, T4`: Transit timings
+    * `T12, T23, T34, T14`: Transit durations
+    * `b`: Impact parameter
+    * `depth`: Transit depth
 
 Note: Some transit parameters may be null if they are not available or 
 applicable to a particular transit event (for example T2, T3, T12, T23, T34 

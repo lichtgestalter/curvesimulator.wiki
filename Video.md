@@ -21,4 +21,4 @@ Each video is divided into three main sections:
 ### Example Videos
 Have a look at this 
 [Example Video](https://github.com/lichtgestalter/curvesimulator/blob/master/animations/TOI-4504.83days.mp4) 
-(To download, click on the 'download raw file' icon on the right).
+(To download, click on the `download raw file` icon on the right).
