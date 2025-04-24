@@ -63,7 +63,7 @@ explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
 * **Create a Python script:** Use 
    [this code](Your-Python-Code).
 
-* On the ame level as the directory where you placed the Python script, 
+* On the same level as the directory where you placed the Python script, 
   create 3 directories with the names `configurations`, `animations` and `results`.
 
 * **Create a config file:** Download this
