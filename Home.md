@@ -63,12 +63,12 @@ explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
 * **Create a Python script:** Use 
    [this code](Your-Python-Code).
 
-* In the directory where you placed the Python script, create 
-   subdirectories with the names `configurations`, `animations` and `results`.
+* On the ame level as the directory where you placed the Python script, 
+  create 3 directories with the names `configurations`, `animations` and `results`.
 
 * **Create a config file:** Download this
    [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini). 
-   Place it in the subdirectory `configurations`.
+   Place it in the directory `configurations`.
 
 * **Run your script.** If successful, you will have generated your first 
    video with CurveSimulator.
