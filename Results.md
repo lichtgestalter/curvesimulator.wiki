@@ -50,8 +50,8 @@ The JSON file has three main keys at the top level:
     following keys:
 
     * `EclipsedBody`: The name of the body being eclipsed
-    * `T1, T2, TT, T3, T4`: Transit timings
-    * `T12, T23, T34, T14`: Transit durations
+    * `T1`, `T2`, `TT`, `T3`, `T4`: Transit timings
+    * `T12`, `T23`, `T34`, `T14`: Transit durations
     * `b`: Impact parameter
     * `depth`: Transit depth
 
