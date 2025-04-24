@@ -71,7 +71,7 @@ explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
    to the directory `configurations`.
 
 * **Run your script.** If successful, you will have generated your first 
-   video with CurveSimulator.
+   video with CurveSimulator. You will find it in the directory `animations`.
 
 For questions, comments, or troubleshooting, please open an issue on the 
 [CurveSimulator GitHub repository](https://github.com/lichtgestalter/curvesimulator/issues).
