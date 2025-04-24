@@ -38,7 +38,7 @@ _results_ contains all program parameters, star system parameters and
 transit data (transit times, impact parameters, ...). The content of 
 _results_ will be stored in the [results file](Results), which is specified in 
 the 
-[configuration file]([Config File and Parameters]).
+[configuration file]([Config-File-and-Parameters]).
 
 _lightcurve.array_ contains all brightness values calculated during the 
 simulation.
