@@ -55,8 +55,7 @@ explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
 1. **Install the package using pip:** pip install curvesimulator
 
 2. **Download and set up ffmpeg:** CurveSimulator uses ffmpeg to convert 
-   the data into a video. Visit 
-3. [ffmpeg.org](https://www.ffmpeg.org/download.html) to download an executable version. Extract the zip file and add the bin directory to your system's 
+   the data into a video. Visit [ffmpeg.org](https://www.ffmpeg.org/download.html) to download an executable version. Extract the zip file and add the bin directory to your system's 
    PATH environment variable.
 
 3. **Create a Python script:** Use 
