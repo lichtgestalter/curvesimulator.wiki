@@ -1,7 +1,7 @@
 This page describes the config file and its parameters.
 
 Alternatively, have a look at this 
-[example config file](https://github.com/lichtgestalter/curvesimulator.wiki/blob/master/docs/Config_all_lines.ini) 
+[example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/doc/Config_all_lines.ini) 
 where each parameter is explained in an inline comment.
 
 The config file consists of the sections `Astronomical Constants`, `Video`, 
