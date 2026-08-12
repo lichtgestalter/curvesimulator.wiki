@@ -13,4 +13,9 @@ Find all example files in the CurveSimulator repository under doc/examples/.
 
 [//]: # (| X Upcoming   | LMFit: Least-squares fit to find the parameter set that best fits the observed flux.                                                                         |)
 
-[Example 1](Example1).
+[Example 1](Example1)
+[Example 2](Example2)
+[Example 3](Example3)
+[Example 4](Example4)
+[Example 5](Example5)
+
