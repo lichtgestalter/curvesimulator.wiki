@@ -1,6 +1,7 @@
-# Examples on how to use CurveSimulator
+# Example Videos
 
-Find all example files in the CurveSimulator repository under doc/examples/.
+Find all example videos in the CurveSimulator repository under 
+doc/examples/videos.
 
 | Subdirectory | Filename         | Description                                                                                                                                                                                                                                                                                                                     |
 |--------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
