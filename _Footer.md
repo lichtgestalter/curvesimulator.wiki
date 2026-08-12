@@ -1,2 +1,4 @@
- CurveSimulator Wiki - For questions, comments, or troubleshooting, please open an issue on the 
-[CurveSimulator GitHub repository](https://github.com/lichtgestalter/curvesimulator/issues).
+ CurveSimulator Wiki - For questions, comments, or troubleshooting, please  
+ [click here](https://docs.google.com/forms/d/e/1FAIpQLSfjFyUesCHSrrERwh3ZeaG0uRqxMrtJIjsDE0Cul12uVj2Umw/viewform)
+
+[//]: # ([CurveSimulator GitHub repository]&#40;https://github.com/lichtgestalter/curvesimulator/issues&#41;.)
