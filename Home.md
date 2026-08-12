@@ -1,5 +1,3 @@
-# Home
-
 _CurveSimulator_ is a reliable n-Body Python package for fast and 
   flexible Orbital Parameter Determination (MCMC).   
 
