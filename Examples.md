@@ -12,3 +12,5 @@ Find all example files in the CurveSimulator repository under doc/examples/.
 | videos       | Some example videos from real star systems.                                                                                                                  |
 
 [//]: # (| X Upcoming   | LMFit: Least-squares fit to find the parameter set that best fits the observed flux.                                                                         |)
+
+[Example 1](Example1).
