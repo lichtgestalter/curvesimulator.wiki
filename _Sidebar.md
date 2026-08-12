@@ -6,5 +6,7 @@
 - [[Orbital Elements]]
 - [[Video]]
 - [[Results]]
+- [[Examples]]
 - [[Result Evaluation]]
 - [[How CurveSimulator works]]
+- [[Contact-the-Developers]]
