@@ -9,4 +9,4 @@
 - [[Examples]]
 - [[Result Evaluation]]
 - [[How CurveSimulator works]]
-- [[Contact-the-Developers]]
+- [[Contact the Developers]]
