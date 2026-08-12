@@ -1,5 +1,3 @@
-# Example Videos
-
 Find all example videos in the CurveSimulator repository under 
 doc/examples/videos.
 

@@ -40,11 +40,11 @@ observed transit times (LMfit package).
   diagnostics. 
 
 #### Performance Example
-* Let's fit 50 parameters using 20000 flux data points and integrate 3 
-  body movements over 7 years.
-* Then 5000 iterations of 100 MCMC Walkers on an average Windows PC take 
+* The task: Fit 50 parameters using 20000 flux data points and integrate the 
+  movements of 3 bodies over 7 years with a time step of 75000 seconds.
+* 5000 iterations of 100 MCMC Walkers on an average Windows PC take 
   under 3 hours.
-* That's 45 simulation runs per second.
+* That corresponds to 45 simulation runs per second.
 
 
 ### Videos of planetary systems

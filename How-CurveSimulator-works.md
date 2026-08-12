@@ -23,7 +23,7 @@ CurveSimulator operates through the following main steps:
    * Select a subsample of calculated positions and luminosities for animation.
    * Generate individual frames using matplotlib (1 frame per 
      _sampling_rate_ iterations).
-   * Compile frames into a [video](Video) using ffmpeg.
+   * Compile frames into a [video](Example-Videos) using ffmpeg.
 
 * **Result Output**
     * Save the program's configuratiuon and the simulated transit parameters 

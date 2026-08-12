@@ -10,7 +10,7 @@ This script:
 * Reads the [configuration file]([Config-File-and-Parameters]),
   where the behavior of the program is defined
 * Simulates the motions of celestial bodies
-* Generates a [video](Video) displaying the moving bodies and the resulting 
+* Generates a [video](Example-Videos) displaying the moving bodies and the resulting 
   light curve
 * Saves transit events and other [results](Results) in a JSON file
  
