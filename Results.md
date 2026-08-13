@@ -1,5 +1,5 @@
-CurveSimulator generates a result file in JSON format. This page describes the 
-result file's structure and content.
+CurveSimulator generates one or more result files in JSON format. This page 
+describes the result file's structure and content.
 
 The JSON file describes a planetary system and transit events. It has a 
 hierarchical structure with nested dictionaries and lists.
