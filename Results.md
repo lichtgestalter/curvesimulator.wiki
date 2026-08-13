@@ -1,5 +1,3 @@
-## Results
-
 CurveSimulator generates a result file in JSON format. This page describes the 
 result file's structure and content.
 
