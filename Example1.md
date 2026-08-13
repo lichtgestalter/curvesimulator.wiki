@@ -34,7 +34,7 @@ For example you can
 | flux.csv                       | Flux observations.                                                                                                                        |                                                                                     |
 | sector_params.csv              | Parameters for flux offset and jitter per sector.                                                                                         |                                                                                     |
 | rv.csv                         | Radial velocity observations.                                                                                                             |
-| tt.csv                         | Tansit times observations.                                                                                                                |                                                                             |
+| tt.csv                         | Transit times observations.                                                                                                               |                                                                             |
 | **Output:**                    | Created by CurveSimulator in this example.                                                                                                |
 | sim_flux.csv                   | Simulated flux including white noise.                                                                                                     |
 | video.mp4                      | Video of the simulation.                                                                                                                  |
