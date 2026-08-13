@@ -52,8 +52,8 @@ The JSON file has 4 main keys at the top level:
     * `b`: Impact parameter
     * `depth`: Transit depth
 
-  * `Fit`: A dictionary containing information about the fit quality 
-    like `chi_squared_rv`, `pvalue_tt` and `log_maxlikelihood_flux`.
+* `Fit`: A dictionary containing information about the fit quality like 
+  `chi_squared_rv`, `pvalue_tt` and `log_maxlikelihood_flux`.   
 
 Note: Some transit parameters may be null if they are not available or 
 applicable to a particular transit event (for example T2, T3, T12, T23, T34 
