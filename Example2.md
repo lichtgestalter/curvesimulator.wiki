@@ -12,10 +12,10 @@ configuration file by setting the parameters `show_left_plot`,
 
 ## Files in this example
 
-| File            | Description                                                                                      |
-|-----------------|--------------------------------------------------------------------------------------------------|
-| run_example2.py | Execute this Python script to run this example yourself. It uses a Windows-safe main entrypoint. |
-| **Input:**      |                                                                                                  |
-| config2.ini     | This configuration file controls what CurveSimulator does.                                       |
-| **Output:**     | Created by CurveSimulator in this example.                                                       |
-| video.mp4       | Video of the simulation.                                                                         |
+| File            | Description                                                |
+|-----------------|------------------------------------------------------------|
+| run_example2.py | Execute this Python script to run this example yourself.   |
+| **Input:**      |                                                            |
+| config2.ini     | This configuration file controls what CurveSimulator does. |
+| **Output:**     | Created by CurveSimulator in this example.                 |
+| video.mp4       | Video of the simulation.                                   |
