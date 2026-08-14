@@ -1,16 +1,21 @@
 # Getting started
 
 ## Install CurveSimulator
-Use pip: `pip install curvesimulator`
+Install the package like any other Python package.   
+For example with `pip install curvesimulator`.   
+Installing takes a while because there are a lot of dependencies.
 
 ## Install ffmpeg
 
-If you want to enerate videos, you need to download and set up ffmpeg.   
+If you want to generate videos, you need to download and set up ffmpeg.   
 
+* Linux: Check if you already have ffmpeg installed. There is a good chance 
+  that you do.
 * Visit [ffmpeg.org](https://www.ffmpeg.org/download.html) to download an 
 executable version. 
 * Extract the zip file
-* Add ffmpeg's bin directory to your system's PATH environment variable.  
+* Windows: Add ffmpeg's bin directory to your system's PATH environment 
+  variable.  
 
 ## Run Examples
 
