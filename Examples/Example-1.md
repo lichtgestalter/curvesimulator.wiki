@@ -1,4 +1,4 @@
-# Example 1: Comparing Computed vs. Observed Flux, RV and Transit Times and generating a video
+# Comparing Computed vs. Observed Flux, RV and Transit Times and generating a video
 
 ## What it does
 Running `run_example1.py` reads `config1.ini`, which instructs the program to:
