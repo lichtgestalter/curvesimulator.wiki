@@ -7,8 +7,8 @@ config file to use.
 
 Everything Curvesimulator does is controlled by this config file.
 
-Use [config_all_lines] as a starting point for your own config file, or 
-use one of the config files from the [examples].
+Use [all_params.ini](all_params.ini) as a starting point for your own config file, or 
+use one of the config files from the [Examples].
 
 ## All possible parameters
 

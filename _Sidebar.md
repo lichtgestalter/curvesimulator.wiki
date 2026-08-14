@@ -9,7 +9,6 @@
     - [[Video]]
     - [[Result Evaluation]]
 - [[Examples]]
-    - [1](Example1)
 - [[Contact the Developers]]
 
 
