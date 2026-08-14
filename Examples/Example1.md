@@ -1,4 +1,4 @@
-# Example 1: Comparing Computed and Observed Flux, RV and Transit Times and generating a video
+# Example 1: Comparing Computed vs. Observed Flux, RV and Transit Times and generating a video
 
 ## What it does
 Running `run_example1.py` reads `config1.ini`, which instructs the program to:
@@ -29,7 +29,7 @@ For example you can
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | run_example1.py                | Execute this Python script to run this example yourself.                                                                                  |
 | run_example1_advanced.py       | Does the same as run_example1.py but also demonstrates how to access the Python objects containing the results of the CurveSimulator run. |
-| **Input:**                     |                                                                                                                                           |
+| **[Input](Input Files):**      |                                                                                                                                           |
 | config1.ini                    | This configuration file controls what CurveSimulator does.                                                                                |
 | flux.csv                       | Flux observations.                                                                                                                        |                                                                                     |
 | sector_params.csv              | Parameters for flux offset and jitter per sector.                                                                                         |                                                                                     |
