@@ -1,4 +1,4 @@
-### Find your way in the CurveSimulator Documentation:
+### Find your way in CurveSimulator's documentation:
 
 - [[Home]]
 - [[Your Python Code]]
