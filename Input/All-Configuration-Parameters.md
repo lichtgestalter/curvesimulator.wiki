@@ -9,7 +9,7 @@ Everything Curvesimulator does is controlled by this config file.
 
 Use [all_params.ini](Input/all_params.ini) as a starting point for your own 
 config file, or 
-use one of the config files from the [Examples].
+use one of the config files from the [Examples](Examples).
 
 ## All possible parameters
 
