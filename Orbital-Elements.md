@@ -16,32 +16,24 @@ system's primary star.
 * The primary star's velocity vector is derived from the masses and 
   velocity vectors of all other bodies in the system.
 
-### Orbital Element Notation
-For each orbital element, the following information is provided in parentheses:
-* Abbreviation used in the software
-* A typical value for a transiting planet 
-
 ## Orbital Elements
 
-#### Mandatory parameters:
-* semi-major axis (a) or period (P)
-* eccentricity (e = 0, circular orbit)
-* inclination (i = 90, creates an observable transit)
+### Mandatory parameters:
+* semi-major axis `a` or period `P`
+* eccentricity (`e` = 0 -> circular orbit)
+* inclination (`i` near 90 degree -> observable transit)
 
 #### Two of the following three parameters have to be provided:
-* longitude of ascending node (Ω = 0)
-* longitude of periapsis (ϖ = 0)
-* argument of periapsis (ω = 0)
+* longitude of ascending node `Ω`
+* longitude of periapsis `ϖ`
+* argument of periapsis `ω`
 
 #### One of the following five parameters has to be provided in order to specify the initial position on the orbit.
-* mean longitude (L = 0 at periapsis) or mean anomaly (ma = 0 at periapsis)
-* true anomaly (nu = 0 at periapsis, nu = 90 at time of primary transit, nu 
+* mean longitude (`L` = 0 at periapsis) or mean anomaly (`ma` = 0 at periapsis)
+* true anomaly (`nu` = 0 at periapsis, `nu` = 90 at time of primary transit, `nu` 
   = 270 at time of secondary transit)
-* eccentric anomaly (ea = 0 at periapsis)
-* time of periapsis (T = 0 at periapsis)
-
-There is also an optional parameter t, if you wish to specify an additional 
-time difference, by which the initial position is moved.
+* eccentric anomaly (`ea` = 0 at periapsis)
+* time of periapsis (`T` = 0 at periapsis)
 
 ## Effect of the individual parameters
 ![Coordinate_system](https://github.com/user-attachments/assets/1dce3937-9b65-42ed-a20e-c08f28cbe0d5)
