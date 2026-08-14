@@ -1,12 +1,17 @@
 ### Find your way in CurveSimulator's documentation:
 
 - [[Home]]
-  - [[Your Python Code]]
-- [[Config File and Parameters]]
-- [[Orbital Elements]]
-- [[Video]]
-  - [[Results]]
+- [[Setup]]
+    - [[Your Python Code]]
+- [[Input]]
+    - [[Config File and Parameters]]
+- [[Output]]
+    - [[Video]]
+    - [[Result Evaluation]]
 - [[Examples]]
-- [[Result Evaluation]]
-- [[How CurveSimulator works]]
+    - [1](Example1)
 - [[Contact the Developers]]
+
+
+- [[How CurveSimulator works]]
+- [[Orbital Elements]]
