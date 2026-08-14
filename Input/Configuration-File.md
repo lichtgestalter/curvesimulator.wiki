@@ -84,6 +84,9 @@ of the possible parameters.
 This is an overview of all available parameters for the configuration of 
 CurveSimulator runs.   
 
+In some web browsers you may have to scroll to the right in order to see the 
+rightmost column `Example Value`.
+
 
 | Section / Parameter | Comment | Default Value | Example Value |
 |---|---|---|---|
