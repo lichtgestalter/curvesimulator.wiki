@@ -9,12 +9,12 @@ Decimal separator is "."
 
 ### Columns
 
-| Name     | Unit   | Description                                                                                |
-|----------|--------|--------------------------------------------------------------------------------------------|
-| eclipser | -      | Name of the eclipsing body.                                                                |
-| tt       | [days] | Time of observed transit midpoint, typically expressed as a Barycentric Julian Date (TDB). |
-| tt_err   | [days] | Standard deviation of this particular observation.                                         |
-| nr       | [1]    | Index of the primary transits of this planet; starting from 0; chronologically ordered.    |
+| Name     | Unit   | Description                                                                                           |
+|----------|--------|-------------------------------------------------------------------------------------------------------|
+| eclipser | -      | Name of the eclipsing body.                                                                           |
+| tt       | [days] | Time of observed transit midpoint, typically expressed as a Barycentric Julian Date (TDB).            |
+| tt_err   | [days] | Standard deviation of this particular observation.                                                    |
+| nr       | [1]    | Index of the primary transits with this planet as eclipser; starting from 0; chronologically ordered. |
 
 The transit times file can have many additional columns, e.g. T1 and T4 
 which can be used to automatically extract transits from flux data. But this 
