@@ -1,15 +1,14 @@
 # CurveSimulator
 
-_CurveSimulator_ is a reliable n-Body Python package for fast and 
-  flexible Orbital Parameter Determination (MCMC).   
+_CurveSimulator_ is a reliable n-body Python package for fast and 
+  flexible orbital parameter determination (MCMC).   
 
 It can also generate highly configurable videos for teaching, public outreach, 
 and scientific insight.   
 
 If _CurveSimulator_ could be useful for your next research project feel 
 free to [reach out to us](Contact-the-Developers). Let’s analyze your system 
-together. Help shape the 
-next version of CurveSimulator with your feedback.   
+together. Help shape the next version of CurveSimulator with your feedback!   
 
 ### Fast and easy to use
 
