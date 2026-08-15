@@ -1,4 +1,4 @@
-# Example 5: Fitting Flux with MCMC
+# Fitting Flux with MCMC
 
 ## What it does
 Running `run_example5.py` reads `config5.ini`, which instructs the program to:

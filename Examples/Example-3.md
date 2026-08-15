@@ -1,4 +1,4 @@
-# Example 3: Fitting Transit Times with LMFit
+# Fitting Transit Times with LMFit
 
 ## What it does
 Running `run_example3.py` reads `config3.ini`, which instructs the program to:

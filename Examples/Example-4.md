@@ -1,4 +1,4 @@
-# Example 4: Fitting Transit Times with MCMC
+# Fitting Transit Times with MCMC
 
 ## What it does
 Running `run_example4.py` reads `config4.ini`, which instructs the program to:

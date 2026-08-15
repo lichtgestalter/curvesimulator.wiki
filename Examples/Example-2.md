@@ -1,4 +1,4 @@
-# Example 2: Just generating a video
+# Just generating a video
 
 ## What it does
 Running `run_example2.py` reads `config2.ini`, which instructs the program to:
