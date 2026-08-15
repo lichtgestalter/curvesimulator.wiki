@@ -20,9 +20,4 @@
   - [[Results]]
   - [[Result Evaluation]]
 
-
 [[Contact the Developers]]
-
-#### ...
-- [[How CurveSimulator works]]
-- [[Orbital Elements]]
