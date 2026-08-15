@@ -10,7 +10,7 @@ Decimal separator is "."
 | Name   | Unit   | Description                                                                                           |
 |--------|--------|-------------------------------------------------------------------------------------------------------|
 | time   | [days] | Time of observation, typically expressed as a Barycentric Julian Date (TDB); chronologically ordered. |
-| rv | [m/s]  | Observed radial velocity.                                                                             |
+| rv     | [m/s]  | Observed radial velocity.                                                                             |
 | rv_err | [m/s]  | Standard deviation of this particular observation.                                                    |
 
 ### Example

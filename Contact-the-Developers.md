@@ -5,10 +5,10 @@ We would be happy to hear from you.
 
 * Do you need a helping hand getting _CurveSimulator_ up and running?
 * Let us help you to get the best out of _CurveSimulator_!
-* Let us know when you are using _CurveSimulator_ in your project!
 * Do you have a suggestion for improvement?
 * Do you have a request for a new feature?
 * Have you found a bug?
+* Let us know when you are using _CurveSimulator_ in your project!
 
 We don’t necessarily want lots of users; we want happy users!    
 So there’s a good chance that we’ll soon have a video call together if you 
