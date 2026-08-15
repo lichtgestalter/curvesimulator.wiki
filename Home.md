@@ -63,6 +63,21 @@ generate.
 The videos are highly customizable and use very little disk space - only 0.5 
 MB per minute of playing time.   
 
+### Contact us! Involve us!
+
+CurveSimulator is continuously being developed and thrives on your feedback.    
+We would be happy to hear from you.
+
+* Do you need a helping hand getting CurveSimulator up and running?
+* Let us help you to get the best out of CurveSimulator!
+* Do you have a suggestion for improvement?
+* Do you have a request for a new feature?
+* Have you found a bug?
+
+We don’t necessarily want lots of users; we want happy users!    
+So there’s a good chance that we’ll soon have a video call together if you 
+want to.
+
 ### Getting started
 
 Use the navigation panel on the right hand side 

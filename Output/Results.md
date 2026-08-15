@@ -105,5 +105,10 @@ of a grazing transit).
 }
 ```
 
+### Learn more
 Find examples for complete result files in the subdirectories named "0000" 
 under each [Example](Examples).
+
+In the same subdirectories, you will also find a variety of other files 
+containing results of the simulation runs, in particular plots.   
+
