@@ -1,3 +1,6 @@
+If run into problems at any point using _CurveSimulator_, 
+please [contact us](Contact-the-Developers)!
+
 ### 1. Install CurveSimulator
 Install the package like any other Python package.   
 For example with `pip install curvesimulator`.   
