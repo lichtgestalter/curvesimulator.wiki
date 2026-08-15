@@ -1,9 +1,11 @@
+## Orbital Elements
 
 To gain a deeper understanding of how orbital elements influence the orbits 
 shown in the video, refer to the [Orbital Elements](Orbital-Elements) section.
 
 
 ## Why use CurveSimulator?
+
 * fast
 * user friendly
 * flexible
@@ -11,7 +13,9 @@ shown in the video, refer to the [Orbital Elements](Orbital-Elements) section.
 * ongoing development
 * you can team up with the developers
 
+
 ## CurveSimulator's Core Algorithm
+
 CurveSimulator operates through the following main steps:
 
 * **Parameter Acquisition**
@@ -45,3 +49,9 @@ CurveSimulator operates through the following main steps:
 
 Note: The physics simulation runs much faster than the animation process, 
 hence the use of subsampling for video creation.
+
+
+## Result Evaluation
+
+CurveSimulator generates a [result file](Results) in JSON format. This page 
+describes how to extract data from this file.
