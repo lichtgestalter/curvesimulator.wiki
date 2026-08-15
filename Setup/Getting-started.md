@@ -24,9 +24,9 @@ This lets you check if your installation is successful.
 Also, you can probably adapt one of the examples in order to start your own 
 project.
 
-### 4. Keep it simple for now
+### 4. Start your own Project 
 
-Start easy:
+Keep it simple for now:
 * Start with a single run - not with fitting.
 * Just make a simulation. Do not provide observations yet.
 * It is probably easiest to start with the files from [Example 2](Example-2).
