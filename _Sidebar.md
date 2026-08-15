@@ -12,8 +12,8 @@
   - [Transit Times](Transit-Times)
   - [Flux](Flux)
   - [Radial Velocity](Radial-Velocity)
-  - [Sector Parameters](Sector-Parameters)
   - [Fitting Parameters](Fitting-Parameters)
+  - [Sector Parameters](Input/Sector-Parameters)
 
 #### Output
   - [[Video]]
