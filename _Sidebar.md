@@ -1,8 +1,8 @@
 ### Find your way in CurveSimulator's documentation:
 
-- [Home](Home)
-- [[Setup]]
-    - [[Your Python Code]]
+[Home](Home)
+[[Setup]]
+  - [[Your Python Code]]
 - Input
     - [Configuration](Configuration)
     - [Transit Times](Transit-Times)
