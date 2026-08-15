@@ -13,7 +13,7 @@
   - [Flux](Flux)
   - [Radial Velocity](Radial-Velocity)
   - [Fitting Parameters](Fitting-Parameters)
-  - [Sector Parameters](Input/Sector-Parameters)
+  - [Sector Parameters](Sector-Parameters)
 
 #### Output
   - [[Video]]
