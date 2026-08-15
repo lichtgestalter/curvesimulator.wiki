@@ -1,19 +1,22 @@
 ### Find your way in CurveSimulator's documentation:
 
 [Home](Home)   
+
 #### Setup
   - [[Your Python Code]]
+
 #### Input
-    - [Configuration](Configuration)
-    - [Transit Times](Transit-Times)
-    - [Flux](Flux)
-    - [Radial Velocity](Radial-Velocity)
-    - [Sector Parameters](Sector-Parameters)
-    - [Fitting Parameters](Fitting-Parameters)
+  - [Configuration](Configuration)
+  - [Transit Times](Transit-Times)
+  - [Flux](Flux)
+  - [Radial Velocity](Radial-Velocity)
+  - [Sector Parameters](Sector-Parameters)
+  - [Fitting Parameters](Fitting-Parameters)
+
 #### Output
-    - [[Video]]
-    - [[Results]]
-    - [[Result Evaluation]]
+  - [[Video]]
+  - [[Results]]
+  - [[Result Evaluation]]
 - [[Examples]]
 - [[Contact the Developers]]
 
