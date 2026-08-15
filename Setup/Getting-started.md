@@ -1,11 +1,9 @@
-# Getting started
-
-## Install CurveSimulator
+### 1. Install CurveSimulator
 Install the package like any other Python package.   
 For example with `pip install curvesimulator`.   
 Installing takes a while because there are a lot of dependencies.
 
-## Install ffmpeg
+### 2. Install ffmpeg
 
 If you want to generate videos, you need to download and set up ffmpeg.   
 
@@ -17,17 +15,35 @@ executable version.
 * Windows: Add ffmpeg's bin directory to your system's PATH environment 
   variable.  
 
-## Run Examples
+### 3. Run Examples
 
-* **Create a Python script:** Use 
-   [this code](Your-Python-Code).
+Run the [examples](Examples).
 
-* **Create a configuration file:** Download this
-   [example configuration file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
-   to the directory `configurations`.
+This lets you check if your installation is succesful.
 
-* **Run your script.** If successful, you will have generated your first 
-   video with CurveSimulator. You will find it in the directory `animations`.
+You can probably adapt one of the examples in order to start your own project.
 
-For questions, comments, or troubleshooting, please open an issue on the 
-[CurveSimulator GitHub repository](https://github.com/lichtgestalter/curvesimulator/issues).
+### 4. Keep it simple for now
+
+Start easy:
+* Start with a single run - not with fitting.
+* Just make a simulation. Do not provide observations.
+* It is probably easiest to start with the files from [Example 2](Example-2).
+* Because even if you do not plan to use _CurveSimulator_ for video generation, 
+  in the beginning it is helpful to get visual confirmation that everything 
+  is ok.  
+
+When that works:
+* Stick to single runs for now.
+* Add one type of observations (flux or transit times or radial velocity).
+* Read the page in section **Input** on this type of observations.
+
+Your first fit:
+* Change the parameter `action` in your configuration file to `mcmc` or 
+  `lmfit` and add fit-specific parameters to the configuration file or use a 
+  configuration from example 3, 4 or 5.
+* For now there a some temporary limitations in _CurveSimultor_:
+  * `mcmc`: use flux _or_ transit times
+  * `lmfit`: use transit times
+* Turn one or a few of the body parameters in your configuration file into 
+  fitting parameters. Read [here](Fitting-Parameters) how.

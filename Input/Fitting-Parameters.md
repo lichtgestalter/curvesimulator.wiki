@@ -19,7 +19,7 @@ commas) are treated as fitting parameters.
     a standard deviation several times larger than the interval breadth 
     [lower bound; upper bound]. 
 
-## Sector Parameters
+### Sector Parameters
 
 All properties of sector parameters are specified 
 in the [Sector Parameter File](Sector-Parameters). 
