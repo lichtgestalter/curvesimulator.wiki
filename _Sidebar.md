@@ -3,7 +3,9 @@
 [Home](Home)   
 
 #### Setup
+  - [[Getting Started]]    
   - [[Your Python Code]]
+  - [[Examples]]    
 
 #### Input
   - [Configuration](Configuration)
@@ -19,7 +21,6 @@
   - [[Result Evaluation]]
 
 
-[[Examples]]    
 [[Contact the Developers]]
 
 #### ...
