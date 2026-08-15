@@ -10,14 +10,14 @@ If _CurveSimulator_ could be useful for your next research project feel
 free to [reach out to us](Contact-the-Developers). Let’s analyze your system 
 together. Help shape the next version of CurveSimulator with your feedback!   
 
-### Fast and easy to use
+### Easy to use
 
 Just run five lines of Python code that never need to change.   
 Everything else is controlled through one user-friendly configuration file.   
 The software is continuously developed and improved.   
 
 
-### Robust and Fast Planetary System Parameter Estimation
+### Fast and Robust Planetary System Parameter Estimation
 
 _CurveSimulator_ determines orbital parameters of exoplanet systems using 
 n-Body simulations (rebound package).
@@ -41,6 +41,7 @@ observed transit times (LMfit package).
 * Plots, e.g. parameter histograms, observed vs. computed data, sampling 
   diagnostics. 
 
+
 #### Performance Example
 * The task: Fit 50 parameters using 20000 flux data points and integrate the 
   movements of 3 bodies over 7 years with a time step of 75000 seconds.
@@ -62,6 +63,7 @@ Video generation is very fast: One minute playing time takes only seconds to
 generate.   
 The videos are highly customizable and use very little disk space - only 0.5 
 MB per minute of playing time.   
+
 
 ### Contact us! Involve us!
 

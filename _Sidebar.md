@@ -1,11 +1,11 @@
-### Find your way in CurveSimulator's documentation:
+[//]: # (### Find your way in CurveSimulator's documentation:)
 
 [Home](Home)   
 
 #### Setup
   - [[Getting Started]]    
-  - [[Your Python Code]]
   - [[Examples]]    
+  - [[Your Python Code]]
 
 #### Input
   - [Configuration](Configuration)
@@ -18,6 +18,5 @@
 #### Output
   - [[Video]]
   - [[Results]]
-  - [[Result Evaluation]]
 
 [[Contact the Developers]]
