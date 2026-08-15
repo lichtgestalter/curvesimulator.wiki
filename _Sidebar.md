@@ -4,11 +4,12 @@
 - [[Setup]]
     - [[Your Python Code]]
 - [[Input]]
-    - [Configuration](Configuration-File)
-    - [Transit Times](TT-File)
-    - [Flux](Flux-File)
-    - [Radial Velocity](RV-File)
-    - [Sector Parameters](Sector-Params-File)
+    - [Configuration](Configuration)
+    - [Transit Times](Transit-Times)
+    - [Flux](Flux)
+    - [Radial Velocity](Radial-Velocity)
+    - [Sector Parameters](Sector-Parameters)
+    - [Fitting Parameters](Fitting-Parameters)
 - [[Output]]
     - [[Video]]
     - [[Results]]
