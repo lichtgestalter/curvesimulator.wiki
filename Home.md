@@ -77,7 +77,12 @@ We would be happy to hear from you.
 
 We don’t necessarily want lots of users; we want happy users!    
 So there’s a good chance that we’ll soon have a video call together if you 
-want to.
+want to. 
+
+Please 
+[click here](https://docs.google.com/forms/d/e/1FAIpQLSfjFyUesCHSrrERwh3ZeaG0uRqxMrtJIjsDE0Cul12uVj2Umw/viewform) 
+to get in touch.    
+
 
 ### Getting started
 
