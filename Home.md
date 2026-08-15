@@ -62,3 +62,8 @@ Video generation is very fast: One minute playing time takes only seconds to
 generate.   
 The videos are highly customizable and use very little disk space - only 0.5 
 MB per minute of playing time.   
+
+### Getting started
+
+Use the navigation panel on the right hand side 
+or [click here](Getting-started).
