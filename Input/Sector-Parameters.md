@@ -1,5 +1,3 @@
-# Sector Parameters File
-
 Set the parameter `sector_params_file` in the config file to the path and 
 name of the sector parameters file.
 
