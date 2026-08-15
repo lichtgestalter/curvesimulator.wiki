@@ -3,14 +3,14 @@
 [Home](Home)   
 #### Setup
   - [[Your Python Code]]
-- Input
+#### Input
     - [Configuration](Configuration)
     - [Transit Times](Transit-Times)
     - [Flux](Flux)
     - [Radial Velocity](Radial-Velocity)
     - [Sector Parameters](Sector-Parameters)
     - [Fitting Parameters](Fitting-Parameters)
-- #### Output
+#### Output
     - [[Video]]
     - [[Results]]
     - [[Result Evaluation]]
