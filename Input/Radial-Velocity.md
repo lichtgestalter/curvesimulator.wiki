@@ -1,5 +1,3 @@
-# Radial Velocity File
-
 Set the parameter `rv_file` in the configuration file to the path and name of the 
 radial velocity file.
 
