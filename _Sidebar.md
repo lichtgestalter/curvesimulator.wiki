@@ -1,6 +1,6 @@
 ### Find your way in CurveSimulator's documentation:
 
-- [Home](CurveSimulator)
+- [Home](Home)
 - [[Setup]]
     - [[Your Python Code]]
 - [[Input]]
