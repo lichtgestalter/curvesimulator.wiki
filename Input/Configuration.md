@@ -15,7 +15,7 @@ This page describes all sections and parameters of the configuration file.
 
 ## Sections
 
-The configuration file consists of the sections
+The configuration file consists of these sections:
 * `Astronomical Constants`
 * `Results`
 * `Simulation`
@@ -26,12 +26,12 @@ The configuration file consists of the sections
 * one section for each celestial body in the simulation   
 
 ### Astronomical Constants
-The parameters in this section are primarily provided for your convenience. 
+The parameters in this section are provided for your convenience. 
 You may utilize them when defining other parameters within the 
 configuration file.
 
 Example: Expressing the size of the visible area in a plot in astronomical 
-units (in section `Scale`):
+units (in section `VideoScale`):
 
 ```python
 scope_left = 2.5 * au
@@ -98,6 +98,8 @@ CurveSimulator runs.
 In some web browsers you may have to scroll to the right in order to see the 
 rightmost column `Example Value`.
 
+All parameters with their explanatory comments can also be viewed in
+[this textfile](Input/all_params.ini).
 
 | Section / Parameter | Comment | Default Value | Example Value |
 |---|---|---|---|
