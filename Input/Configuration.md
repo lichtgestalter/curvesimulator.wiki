@@ -5,8 +5,11 @@ configuration file to use.
 
 Everything Curvesimulator does is controlled by this configuration file.
 
-Use [all_params.ini](Input/all_params.ini) as a starting point for your own 
-configuration file, or use one of the configuration files from the [Examples](Examples).
+For your own configuration file use one of the configuration files from the 
+[Examples](Examples) as a starting point.    
+Then have a look at all existing parameters 
+in [all_params.ini](Input/all_params.ini) and perhaps copy&paste some 
+additional parameters from there.    
 
 This page describes all sections and parameters of the configuration file.
 
@@ -33,6 +36,16 @@ units (in section `Scale`):
 ```python
 scope_left = 2.5 * au
 ```
+
+### Results
+...
+
+### Simulation
+...
+
+### Fitting
+...
+
 ### Video
 This section controls location, length and quality of the generated video.
 
@@ -55,14 +68,12 @@ Alternatively, with `autoscaling = off`, you can manually define separate
 scales for stars and planets in both the overhead (left) and edge-on (right)
 views.
 
-
 ### VideoPlot
 This section controls the simulation's start date, the size of the moving 
 red dot on the light curve, and the size of the overhead view and edge-on 
 view. Apart from `start_date`, it is best not to change the other 
 parameters in this section, except if the plots do not fit well on your 
 screen, for example, because your screen has an uncommon aspect ratio.
-
 
 ### Celestial Body Sections
 
