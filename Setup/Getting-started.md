@@ -3,7 +3,7 @@ Install the package like any other Python package.
 For example with `pip install curvesimulator`.   
 Installing takes a while because there are a lot of dependencies.
 
-### 2. Install ffmpeg
+### 2. Install FFMpeg
 
 If you want to generate videos, you need to download and set up ffmpeg.   
 
@@ -12,14 +12,14 @@ If you want to generate videos, you need to download and set up ffmpeg.
 * Visit [ffmpeg.org](https://www.ffmpeg.org/download.html) to download an 
 executable version. 
 * Extract the zip file
-* Windows: Add ffmpeg's bin directory to your system's PATH environment 
+* Windows: Add FFMpeg's bin directory to your system's PATH environment 
   variable.  
 
 ### 3. Run Examples
 
 Run the [examples](Examples).
 
-This lets you check if your installation is succesful.
+This lets you check if your installation is successful.
 
 You can probably adapt one of the examples in order to start your own project.
 
@@ -42,7 +42,7 @@ Your first fit:
 * Change the parameter `action` in your configuration file to `mcmc` or 
   `lmfit` and add fit-specific parameters to the configuration file or use a 
   configuration from example 3, 4 or 5.
-* For now there a some temporary limitations in _CurveSimultor_:
+* For now there a some temporary limitations in _CurveSimulator_:
   * `mcmc`: use flux _or_ transit times
   * `lmfit`: use transit times
 * Turn one or a few of the body parameters in your configuration file into 
