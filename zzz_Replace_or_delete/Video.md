@@ -25,14 +25,14 @@ The video can simultaneously display any combination of:
 * Projects the 3D space onto 2D space (x=right, y=up).
 * The z-axis points towards the viewpoint.
 
-#### Upper Bottom: Radial Velocity Curve
-* Displays the resulting radial velocity over time.
-* Features a moving green dot that correlates the current position on the 
-  radial velocity curve with the planetary configurations shown in the above 
-  animations at this point in time.
-
-#### Lower Bottom: Light Curve
-* Displays the resulting light curve.
+#### Upper Bottom: Light Curve
+* Displays the total luminosity over time.
 * Features a moving red dot that correlates the current position on the 
   light curve with the planetary configurations shown in the above 
+  animations at this point in time.
+
+#### Lower Bottom: Radial Velocity Curve
+* Displays the radial velocity over time.
+* Features a moving green dot that correlates the current position on the 
+  radial velocity curve with the planetary configurations shown in the above 
   animations at this point in time.
