@@ -77,18 +77,17 @@ screen, for example, because your screen has an uncommon aspect ratio.
 
 ### Celestial Body Sections
 
-All following sections define physical bodies in the simulation. The 
+All other sections define physical bodies in the simulation. The 
 section names define the names of the bodies.
 
 The first body in the configuration file is considered to be the primary star of 
 the system. No orbit parameters are needed for this body. 
 
-Note that not all 
-[Kepler orbit parameters](Orbital-Elements) have to be provided because 
-some parameters can be derived from others. This gives you some flexibility.
-Instead of Kepler parameters you can also just provide a state vector. For 
-each celestial body, the provided orbit paramters may be a different subset 
-of the possible parameters.
+Some [Kepler orbit parameters](Orbital-Elements) can be derived from others.    
+For each celestial body, the provided orbit paramters may be a different 
+subset of the possible parameters.         
+Future feature: Instead of Kepler parameters you can also just provide a state 
+vector.   
 
 ## Parameters
 
