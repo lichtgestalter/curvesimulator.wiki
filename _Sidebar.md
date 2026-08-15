@@ -5,6 +5,7 @@
     - [[Your Python Code]]
 - [[Input]]
     - [[Configuration File]]
+    - [Flux](Flux File)
 - [[Output]]
     - [[Video]]
     - [[Result Evaluation]]
