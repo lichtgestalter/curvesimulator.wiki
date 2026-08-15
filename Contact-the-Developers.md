@@ -1,4 +1,4 @@
-### Contact us! Involve us!
+### Involve us!
 
 _CurveSimulator_ is continuously being developed and thrives on your feedback.    
 We would be happy to hear from you.
