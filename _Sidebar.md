@@ -17,9 +17,9 @@
   - [[Video]]
   - [[Results]]
   - [[Result Evaluation]]
-- [[Examples]]
-- [[Contact the Developers]]
+  - [[Examples]]
+  - [[Contact the Developers]]
 
-
+#### ...
 - [[How CurveSimulator works]]
 - [[Orbital Elements]]
