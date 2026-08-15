@@ -9,6 +9,9 @@ Running `run_example3.py` reads `config3.ini`, which instructs the program to:
   `lmfit_best_fits.txt`
 
 ## Files in this example
+
+Find these files in the CurveSimulator repository under doc/examples/3.
+
 | File                           | Description                                                                                           |
 |--------------------------------|-------------------------------------------------------------------------------------------------------|
 | run_example3.py                | Execute this Python script to run this example yourself.                                              |

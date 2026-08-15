@@ -25,6 +25,8 @@ For example you can
 
 ## Files in this example
 
+Find these files in the CurveSimulator repository under doc/examples/1.
+
 | File                           | Description                                                                                                                               |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | run_example1.py                | Execute this Python script to run this example yourself.                                                                                  |

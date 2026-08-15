@@ -8,6 +8,9 @@ Running `run_example4.py` reads `config4.ini`, which instructs the program to:
 - save the results of each run in a separate numbered subdirectory
 
 ## Files in this example
+
+Find these files in the CurveSimulator repository under doc/examples/4.
+
 | File                           | Description                                                                                           |
 |--------------------------------|-------------------------------------------------------------------------------------------------------|
 | run_example4.py                | Execute this Python script to run this example yourself.                                              |
