@@ -7,7 +7,7 @@ from curvesimulator import CurveSimulator
 CurveSimulator("MyConfigFile.ini")
 ```
 The above script
-* Reads the [configuration file]([Config-File-and-Parameters]),
+* Reads the [configuration file](Configuration),
   where the behavior of the program is defined and runs CurveSimulator 
   accordingly.
 * In the configuration file you can specify 

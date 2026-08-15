@@ -25,8 +25,8 @@ executable version.
 * On the same level as the directory where you placed the Python script, 
   create 3 directories with the names `configurations`, `animations` and `results`.
 
-* **Create a config file:** Download this
-   [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
+* **Create a configuration file:** Download this
+   [example configuration file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
    to the directory `configurations`.
 
 * **Run your script.** If successful, you will have generated your first 

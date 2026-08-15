@@ -1,6 +1,6 @@
 # Flux File
 
-Set the parameter `flux_file` in the config file to the path and name of the 
+Set the parameter `flux_file` in the configuration file to the path and name of the 
 flux file.
 
 ### Format

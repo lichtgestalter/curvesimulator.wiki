@@ -1,6 +1,6 @@
 # Transit Time File
 
-Set the parameter `tt_file` in the config file to the path and name of the 
+Set the parameter `tt_file` in the configuration file to the path and name of the 
 transit time file.
 
 ### Format

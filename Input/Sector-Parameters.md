@@ -1,4 +1,4 @@
-Set the parameter `sector_params_file` in the config file to the path and 
+Set the parameter `sector_params_file` in the configuration file to the path and 
 name of the sector parameters file.
 
 ### Format

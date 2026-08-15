@@ -1,6 +1,6 @@
 # Radial Velocity File
 
-Set the parameter `rv_file` in the config file to the path and name of the 
+Set the parameter `rv_file` in the configuration file to the path and name of the 
 radial velocity file.
 
 ### Format
@@ -24,5 +24,5 @@ time,rv,rv_err
 ```
 
 ### Offset and Jitter
-Specify the parameters `rv_offset` and `rv_jitter` for the star in the config file.
+Specify the parameters `rv_offset` and `rv_jitter` for the star in the configuration file.
 

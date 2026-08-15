@@ -9,7 +9,7 @@ of the star system, accompanied by a graph showing the system's total
 luminosity over time.
 
 Users can specify the physical properties of stars and planets in their 
-system through a [configuration file](Config-File-and-Parameters). 
+system through a [configuration file](Configuration-File-and-Parameters). 
 Additionally, various parameters for the desired video output can be set.
 
 Apart from the video, a [result file](Results) gets saved in JSON format. 
@@ -66,8 +66,8 @@ explore the [How CurveSimulator Works](How-CurveSimulator-works) section.
 * On the same level as the directory where you placed the Python script, 
   create 3 directories with the names `configurations`, `animations` and `results`.
 
-* **Create a config file:** Download this
-   [example config file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
+* **Create a configuration file:** Download this
+   [example configuration file](https://github.com/lichtgestalter/curvesimulator/blob/master/configurations/MyFirstConfigFile.ini) 
    to the directory `configurations`.
 
 * **Run your script.** If successful, you will have generated your first 

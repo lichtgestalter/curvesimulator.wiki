@@ -2,7 +2,7 @@
 
 ## Configuration
 
-Config File
+Configuration File
 
 ## Observations
 

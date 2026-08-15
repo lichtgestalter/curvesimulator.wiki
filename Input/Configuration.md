@@ -1,18 +1,18 @@
 ## How it works
 
 The only thing you have to do in Python is to tell Curvesimulator which 
-config file to use.  
+configuration file to use.  
 
-Everything Curvesimulator does is controlled by this config file.
+Everything Curvesimulator does is controlled by this configuration file.
 
 Use [all_params.ini](Input/all_params.ini) as a starting point for your own 
-config file, or use one of the config files from the [Examples](Examples).
+configuration file, or use one of the configuration files from the [Examples](Examples).
 
-This page describes all sections and parameters of the config file.
+This page describes all sections and parameters of the configuration file.
 
 ## Sections
 
-The config file consists of the sections
+The configuration file consists of the sections
 * `Astronomical Constants`
 * `Results`
 * `Simulation`
@@ -69,7 +69,7 @@ screen, for example, because your screen has an uncommon aspect ratio.
 All following sections define physical bodies in the simulation. The 
 section names define the names of the bodies.
 
-The first body in the config file is considered to be the primary star of 
+The first body in the configuration file is considered to be the primary star of 
 the system. No orbit parameters are needed for this body. 
 
 Note that not all 

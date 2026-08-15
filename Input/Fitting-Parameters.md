@@ -1,6 +1,6 @@
 ## How to specify fixed values, initial values and bounds for fitting
 
-- Body parameters in the config file may be specified either as a single 
+- Body parameters in the configuration file may be specified either as a single 
 number/expression or as a tuple of four numbers.  
 - For single runs, only the single value or the first value of the tuple is 
 relevant.  

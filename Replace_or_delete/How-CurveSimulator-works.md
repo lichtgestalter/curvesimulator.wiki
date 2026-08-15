@@ -2,11 +2,11 @@
 CurveSimulator operates through the following main steps:
 
 * **Parameter Acquisition**
-   * Read parameters from the [configuration file](Config-File-and-Parameters).
+   * Read parameters from the [configuration file](Configuration).
 
 * **System Initialization**
    * Initialize celestial bodies.
-   * If not provided in the config file, calculate each body's state vector 
+   * If not provided in the configuration file, calculate each body's state vector 
      from its Kepler orbit parameters.
 
 * **Iterative Simulation**
@@ -15,7 +15,7 @@ CurveSimulator operates through the following main steps:
   bodies:
    * Calculate eclipses and resulting total luminosity of the star system.
    * Project body positions after a short time interval (as defined in the 
-     config file), assuming linear motion.
+     configuration file), assuming linear motion.
    * Compute inter-body gravitational forces and update velocities accordingly.
    * Proceed to the next iteration with updated positions and velocities.
 
