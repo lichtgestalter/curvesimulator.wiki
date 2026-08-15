@@ -36,3 +36,8 @@ The video can simultaneously display any combination of:
 * Features a moving green dot that correlates the current position on the 
   radial velocity curve with the planetary configurations shown in the above 
   animations at this point in time.
+
+### Learn more
+See the [configuration file documentation](Configuration) on sections `Video`, 
+`VideoScale` and `VideoPlot` to learn about the numerous options for 
+configuring the videos.    
