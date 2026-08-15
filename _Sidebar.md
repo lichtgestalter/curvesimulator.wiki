@@ -4,7 +4,7 @@
 - [[Setup]]
     - [[Your Python Code]]
 - [[Input]]
-    - [[Config File and Parameters]]
+    - [[Configuration File]]
 - [[Output]]
     - [[Video]]
     - [[Result Evaluation]]
