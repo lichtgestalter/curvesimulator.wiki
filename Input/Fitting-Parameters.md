@@ -1,10 +1,14 @@
 ## How to specify fixed values, initial values and bounds for fitting
 
-- Body parameters in the configuration file may be specified either as a single 
-number/expression or as a tuple of four numbers.  
-- For single runs, only the single value or the first value of the tuple is 
-relevant.  
-- When fitting, parameters specified as single numbers are treated as fixed 
+### Body Parameters
+
+Body parameters in the configuration file may be specified either as a single 
+number/expression or as a tuple of four numbers.     
+
+For single runs, only the single value or the first value of the tuple is 
+relevant.
+
+When fitting, parameters specified as single numbers are treated as fixed 
 values, while parameters specified as tuples of four numbers (separated by 
 commas) are treated as fitting parameters.  
   - The first item of the tuple is the initial value.  
@@ -14,3 +18,8 @@ commas) are treated as fitting parameters.
   - If you want (almost) uniformly distributed starting values, just specify 
     a standard deviation several times larger than the interval breadth 
     [lower bound; upper bound]. 
+
+## Sector Parameters
+
+All properties of sector parameters are specified 
+in the [Sector Parameter File](Sector-Parameters). 
