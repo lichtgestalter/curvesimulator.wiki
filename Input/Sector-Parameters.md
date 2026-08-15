@@ -10,7 +10,7 @@ Decimal separator is "."
 | Name          | Unit | Description                                                                              |
 |---------------|------|------------------------------------------------------------------------------------------|
 | sector        | [1]  | An id that is shared by all observations with the same offset and jitter.                |
-| offset        | [1]  | Initial value for fitting. flux_corr = flux + offset.                                    |
+| offset        | [1]  | Initial value for fitting. flux_corr = flux - offset.                                    |
 | offset_low    | [1]  | Lower bound for offset while fitting.                                                    |
 | offset_up     | [1]  | Upper bound for offset while fitting.                                                    |
 | offset_spread | [1]  | Standard deviation of the normally distributed starting values around the initial value. |
