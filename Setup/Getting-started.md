@@ -49,3 +49,6 @@ When that works too, you are ready for your first fit:
 * Do not use sector parameters for now.
 * Turn one or a few of the body parameters in your configuration file into 
   fitting parameters. Read [here](Fitting-Parameters) how.
+* MCMC: start with small chunk sizes so you can monitor the results soon
+* Later on, use larger chunks. Otherwise result generation will take up too 
+  much time.
