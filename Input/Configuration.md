@@ -38,13 +38,17 @@ scope_left = 2.5 * au
 ```
 
 ### Results
-...
+This section defines where simulation outputs are saved, what metadata is 
+included, and how detailed the generated results should be. 
 
 ### Simulation
-...
+This section defines what action to perform and configures the numerical 
+simulation itself, including the simulation mode, time span, time step, and 
+optional simulated flux output. 
 
 ### Fitting
-...
+This section configures parameter fitting, including least-squares and MCMC 
+optimization, input data, and fitting weights. 
 
 ### Video
 This section controls location, length and quality of the generated video.
@@ -69,11 +73,8 @@ scales for stars and planets in both the overhead (left) and edge-on (right)
 views.
 
 ### VideoPlot
-This section controls the simulation's start date, the size of the moving 
-red dot on the light curve, and the size of the overhead view and edge-on 
-view. Apart from `start_date`, it is best not to change the other 
-parameters in this section, except if the plots do not fit well on your 
-screen, for example, because your screen has an uncommon aspect ratio.
+This section controls which plots are shown in the video and their 
+appearance, including titles, dimensions, axis limits, and marker sizes. 
 
 ### Celestial Body Sections
 
