@@ -6,7 +6,7 @@ _CurveSimulator_ is a reliable n-body Python package for fast and
 It can also generate highly configurable videos for teaching, public outreach, 
 and scientific insight.   
 
-If _CurveSimulator_ could be useful for your next research project feel 
+If _CurveSimulator_ could be useful for your next research project, feel 
 free to [reach out to us](Contact-the-Developers). Let’s analyze your system 
 together. Help shape the next version of CurveSimulator with your feedback!   
 
@@ -20,9 +20,9 @@ The software is continuously developed and improved.
 ### Fast and Robust Planetary System Parameter Estimation
 
 _CurveSimulator_ determines orbital parameters of exoplanet systems using 
-n-Body simulations (rebound package).
+n-body simulations (rebound package).
 
-Markov Chain Monte Carlo (MCMC) sampler build the parameter 
+Markov Chain Monte Carlo (MCMC) samplers build the parameter 
 posteriors and obtain parameter uncertainties (emcee package).
 
 _CurveSimulator_ can process different types of observations: Flux, 

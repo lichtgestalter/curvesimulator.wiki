@@ -25,7 +25,7 @@ hierarchical structure with nested dictionaries and lists.
 
 The JSON file has 4 main keys at the top level:
 
-* `CurveSimulator Documentation`: A string providing an URL to 
+* `CurveSimulator Documentation`: A string providing a URL to 
   CurveSimulator's documentation.
 
 * `ProgramParameters`: A dictionary containing various 

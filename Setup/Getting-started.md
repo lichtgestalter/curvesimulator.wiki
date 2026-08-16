@@ -1,4 +1,4 @@
-**If run into problems at any point using _CurveSimulator_, 
+**If you run into problems at any point using _CurveSimulator_, 
 please [contact us](Contact-the-Developers)!**
 
 ### 1. Install CurveSimulator
@@ -46,7 +46,7 @@ When that works too, you are ready for your first fit:
 * Change the parameter `action` in your configuration file to `mcmc` or 
   `lmfit` and add fit-specific parameters to the configuration file or use a 
   configuration from [example 3](Example-3), [4](Example-4) or [5](Example-5).
-* For now there a some temporary limitations in _CurveSimulator_:
+- For now there are some temporary limitations in _CurveSimulator_:
   * `mcmc`: use flux _or_ transit times
   * `lmfit`: use transit times
 * Do not use sector parameters for now.

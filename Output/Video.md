@@ -4,7 +4,7 @@ public outreach, and scientific insight.
 This page explains the content and layout of these videos.
 
 ### Example Videos
-Best start by watching the [Example Videos](Example-Videos) 
+It's best to start by watching the [Example Videos](Example-Videos).
 
 ### Exoplanet Inclination Convention
 _CurveSimulator_ uses the convention that for exoplanetary systems, an 

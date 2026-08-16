@@ -21,7 +21,7 @@ system's primary star.
 ### Mandatory parameters:
 * semi-major axis `a` or period `P`
 * eccentricity (`e` = 0 -> circular orbit)
-* inclination (`i` near 90 degree -> observable transit)
+* inclination (`i` near 90 degrees -> observable transit)
 
 #### Two of the following three parameters have to be provided:
 * longitude of ascending node `Ω`

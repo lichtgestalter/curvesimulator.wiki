@@ -16,7 +16,7 @@ The above script
   * what output CurveSimulator generates
  
 Especially under Windows it is safer to do exactly the same with these five 
-lines of python code instead:
+lines of Python code instead:
 
 ```python
 from curvesimulator import CurveSimulator
