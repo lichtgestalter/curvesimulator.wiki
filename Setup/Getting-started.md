@@ -50,10 +50,10 @@ When that works too, you are ready for your first fit:
   the future _CurveSimulator_ will be able to fit any combination of flux, 
   transit_times and radial velocity.
 * `lmfit` is only meant for fitting transit times. Once you obtain a 
-  reasonable fit there, it is better to switch to `mcmc`.
-* Do not use sector parameters for now.
+  reasonable fit, for fitting flux it is better to switch to `mcmc`.
 * Turn one or a few of the body parameters in your configuration file into 
   fitting parameters. Read [here](Fitting-Parameters) how.
+* To keep it simple, do not use sector parameters for the time being.
 * MCMC: start with small chunk sizes so you can monitor the results soon.
 * Later on, use larger chunks. Otherwise result generation will take up too 
   much time.
