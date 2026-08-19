@@ -29,10 +29,10 @@ project.
 
 ### 4. Start your own Project 
 
-Keep it simple for now:
+Keep it simple for the moment:
 * Start with a single run - not with fitting.
 * Just make a simulation. Do not provide observations yet.
-* It is probably easiest to start with the files from [Example 2](Example-2).
+* It is probably best to start with the files from [Example 2](Example-2).
 * Because even if you do not plan to use _CurveSimulator_ for video generation, 
   in the beginning it is helpful to get visual confirmation that everything 
   is ok.  
@@ -46,9 +46,11 @@ When that works too, you are ready for your first fit:
 * Change the parameter `action` in your configuration file to `mcmc` or 
   `lmfit` and add fit-specific parameters to the configuration file or use a 
   configuration from [example 3](Example-3), [4](Example-4) or [5](Example-5).
-- For now there are some temporary limitations in _CurveSimulator_:
-  * `mcmc`: use flux _or_ transit times
-  * `lmfit`: use transit times
+* Using `mcmc`, for the present you can only fit flux _or_ transit times. In 
+  the future _CurveSimulator_ will be able to fit any combination of flux, 
+  transit_times and radial velocity.
+* `lmfit` is only meant for fitting transit times. Once you obtain a 
+  reasonable fit there, it is better to switch to `mcmc`.
 * Do not use sector parameters for now.
 * Turn one or a few of the body parameters in your configuration file into 
   fitting parameters. Read [here](Fitting-Parameters) how.
