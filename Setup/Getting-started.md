@@ -26,7 +26,7 @@ In the downloaded repository, delete every file outside the `doc` folder,
 unless you specifically want to use the current CurveSimulator code instead 
 of the package you just installed. You probably do not.  
 
-Run the [examples](Examples).
+Find the [examples](Examples) under `doc/examples` and run them.
 
 This lets you check if your installation is successful.
 
