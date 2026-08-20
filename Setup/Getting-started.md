@@ -20,6 +20,12 @@ executable version.
 
 ### 3. Run Examples
 
+Clone [the repository](https://github.com/lichtgestalter/curvesimulator.git)
+
+In the downloaded repository, delete every file outside the `doc` folder, 
+unless you specifically want to use the current CurveSimulator code instead 
+of the package you just installed. You probably do not.  
+
 Run the [examples](Examples).
 
 This lets you check if your installation is successful.
