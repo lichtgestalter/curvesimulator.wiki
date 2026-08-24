@@ -32,12 +32,12 @@ Find these files in the CurveSimulator repository under doc/examples/1.
 | run_example1.py                | Execute this Python script to run this example yourself.                                                                                  |
 | run_example1_advanced.py       | Does the same as run_example1.py but also demonstrates how to access the Python objects containing the results of the CurveSimulator run. |
 | **Input:**                     |                                                                                                                                           |
-| config1.ini                    | This configuration file controls what CurveSimulator does.                                                                                |
+| config1.ini                    | This configuration file controls what CurveSimulator does. A copy is save in the result directory.                                        |
 | flux.csv                       | Flux observations.                                                                                                                        |                                                                                     |
 | sector_params.csv              | Parameters for flux offset and jitter per sector.                                                                                         |                                                                                     |
 | rv.csv                         | Radial velocity observations.                                                                                                             |
 | tt.csv                         | Transit times observations.                                                                                                               |                                                                             |
 | **Output:**                    | Created by CurveSimulator in this example.                                                                                                |
+| Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more.                                     |
 | sim_flux.csv                   | Simulated flux including white noise.                                                                                                     |
 | video.mp4                      | Video of the simulation.                                                                                                                  |
-| Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more.                                     |
