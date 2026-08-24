@@ -2,9 +2,10 @@
 please [contact us](Contact-the-Developers)!**
 
 ### 1. Install CurveSimulator
+Interpreter: Use Python 3.12, 3.13 or 3.14.   
 Install the package like any other Python package.   
-For example with `pip install curvesimulator`.   
-Installing takes a while because there are a lot of dependencies.
+For example with _pip install curvesimulator_.   
+
 
 ### 2. Install FFmpeg
 
@@ -12,11 +13,12 @@ If you want to generate videos, you need to download and set up FFmpeg.
 
 * Linux: Check if you already have FFmpeg installed. There is a good chance 
   that you do.
-* Visit [ffmpeg.org](https://www.ffmpeg.org/download.html) to download an 
-executable version. 
-* Extract the zip file
-* Windows: Add FFmpeg's bin directory to your system's PATH environment 
-  variable.  
+* Visit [ffmpeg.org](https://www.ffmpeg.org/download.html).
+* Find a link there to download an executable version of FFmpeg. 
+* Extract the zip file.
+* Windows: The zip file you just unzipped created, among others, a directory
+  named `bin`. Add this directory to your system's PATH environment variable.
+
 
 ### 3. Run Examples
 
