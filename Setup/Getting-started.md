@@ -4,7 +4,7 @@ please [contact us](Contact-the-Developers)!**
 ### 1. Install CurveSimulator
 **Interpreter**: Use Python 3.12 or 3.13, preferably Python 3.13.13.   
 Install the package like any other Python package.   
-For example with `pip install curvesimulator`.   
+For example with _pip install curvesimulator_.   
 Installing takes a while because there are a lot of dependencies.
 
 
