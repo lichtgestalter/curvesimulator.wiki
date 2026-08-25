@@ -14,11 +14,10 @@ configuration file by setting the parameters `show_left_plot`,
 
 Find these files in the CurveSimulator repository under doc/examples/2.
 
-| File                           | Description                                                                                           |
-|--------------------------------|-------------------------------------------------------------------------------------------------------|
-| run_example2.py                | Execute this Python script to run this example yourself.                                              |
-| **Input:**                     |                                                                                                       |
-| config2.ini                    | This configuration file controls what CurveSimulator does.  A copy is save in the result directory.   |
-| **Output:**                    | Created by CurveSimulator in this example.                                                            |
-| Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more. |
-| video.mp4                      | Video of the simulation.                                                                              |
+| File                           | Description                                                                                          |
+|--------------------------------|------------------------------------------------------------------------------------------------------|
+| run_example2.py                | Execute this Python script to run this example yourself.                                             |
+| **Input:**                     |                                                                                                      |
+| config2.ini                    | This configuration file controls what CurveSimulator does.  A copy is saved in the result directory. |
+| **Output:**                    | Created by CurveSimulator in this example.                                                           |
+| Subdirectories 0000, 0001, ... | Contain the video and a JSON file with transit parameters, body parameters, fit quality, and more.   |

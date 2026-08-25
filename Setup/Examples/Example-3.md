@@ -12,11 +12,11 @@ Running `run_example3.py` reads `config3.ini`, which instructs the program to:
 
 Find these files in the CurveSimulator repository under doc/examples/3.
 
-| File                           | Description                                                                                           |
-|--------------------------------|-------------------------------------------------------------------------------------------------------|
-| run_example3.py                | Execute this Python script to run this example yourself.                                              |
-| **Input:**                     |                                                                                                       |
-| config3.ini                    | This configuration file controls what CurveSimulator does.                                            |
-| tt.csv                         | Transit Time Observations                                                                             |
-| **Output:**                    | Created by CurveSimulator in this example.                                                            |
-| Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more. |
+| File                           | Description                                                                                         |
+|--------------------------------|-----------------------------------------------------------------------------------------------------|
+| run_example3.py                | Execute this Python script to run this example yourself.                                            |
+| **Input:**                     |                                                                                                     |
+| config3.ini                    | This configuration file controls what CurveSimulator does. A copy is saved in the result directory. |
+| tt.csv                         | Transit Time Observations                                                                           |
+| **Output:**                    | Created by CurveSimulator in this example.                                                          |
+| Subdirectories 0000, 0001, ... | Contain a text file with the best fit parameter sets. One lmfit run per line.                       |

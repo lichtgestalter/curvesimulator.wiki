@@ -11,12 +11,13 @@ Running `run_example5.py` reads `config5.ini`, which instructs the program to:
 
 Find these files in the CurveSimulator repository under doc/examples/5.
 
-| File                           | Description                                                                                           |
-|--------------------------------|-------------------------------------------------------------------------------------------------------|
-| run_example5.py                | Execute this Python script to run this example yourself.                                              |
-| **Input:**                     |                                                                                                       |
-| config5.ini                    | This configuration file controls what CurveSimulator does.                                            |
-| flux.csv                       | Transit Time Observations                                                                             |
-| **Output:**                    | Created by CurveSimulator in this example.                                                            |
-| Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more. |
+| File                           | Description                                                                                                                                               |
+|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| run_example5.py                | Execute this Python script to run this example yourself.                                                                                                  |
+| **Input:**                     |                                                                                                                                                           |
+| config5.ini                    | This configuration file controls what CurveSimulator does. A copy is saved in the result directory.                                                       |
+| flux.csv                       | Transit Time Observations                                                                                                                                 |
+| backend.h5                     | Emcee checkpoint file. Useful after for example a computer crash. If you want, you can resume MCMC from this checkpoint instead of starting from scratch. |
+| **Output:**                    | Created by CurveSimulator in this example.                                                                                                                |
+| Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more.                                                     |
 

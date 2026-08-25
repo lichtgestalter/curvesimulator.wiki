@@ -15,7 +15,7 @@ Find these files in the CurveSimulator repository under doc/examples/4.
 |--------------------------------|-------------------------------------------------------------------------------------------------------|
 | run_example4.py                | Execute this Python script to run this example yourself.                                              |
 | **Input:**                     |                                                                                                       |
-| config4.ini                    | This configuration file controls what CurveSimulator does.                                            |
+| config4.ini                    | This configuration file controls what CurveSimulator does. A copy is saved in the result directory.                                           |
 | tt.csv                         | Transit Time Observations                                                                             |
 | **Output:**                    | Created by CurveSimulator in this example.                                                            |
 | Subdirectories 0000, 0001, ... | Contain result plots and a JSON file with transit parameters, body parameters, fit quality, and more. |
