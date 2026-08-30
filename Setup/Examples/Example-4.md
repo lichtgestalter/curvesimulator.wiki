@@ -3,8 +3,9 @@
 ## What it does
 Running `run_example4.py` reads `config4.ini`, which instructs the program to:
 - read `tt.csv`
-- perform a Markov Chain Monte Carlo fit with 2 fitting parameters: the mean anomaly 
-  of the inner and the outer planet
+- perform a Markov Chain Monte Carlo fit with 2 fitting parameters: 
+  - the mean anomaly of the inner planet (which has a normal prior)
+  - the mean anomaly of the outer planet
 - save the results of each run in a separate numbered subdirectory
 
 ## Files in this example
