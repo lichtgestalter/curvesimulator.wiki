@@ -22,3 +22,5 @@
 [[Contact the Developers]]
 
 [[YouTube]]
+
+[Changelog]]
