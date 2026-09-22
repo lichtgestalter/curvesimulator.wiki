@@ -162,3 +162,7 @@ rebound.
 ### 0.6.6 VideoPlot: more parameters
 * In videos, every color, fontsize, label position and more can now be 
   controlled via the configuration file.
+### 0.6.7.1 Observations
+* All observations and their corresponding computed values are now 
+  collected in a single object and made accessible through the Python API 
+  via the `observations` attribute.  
