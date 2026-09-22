@@ -22,7 +22,7 @@ lines of Python code instead:
 from curvesimulator import CurveSimulator
 
 def main():
-    CurveSimulator(config_file="config1.ini")
+    CurveSimulator(config_file="MyConfigFile.ini")
 
 if __name__ == "__main__":
     main()
@@ -38,32 +38,25 @@ also directly access them like this:
 from curvesimulator import CurveSimulator
 
 def main():
-    cs = CurveSimulator("config1.ini")
+    cs = CurveSimulator("MyConfigFile.ini")
     print("\n\n")
     print(cs.parameters)
     print(cs.bodies)
+    print(cs.observations)
     print(cs.results)
-    print(cs.sim_flux)
 
 if __name__ == "__main__":
     main()
 ```
+
 `parameters` contains configuration settings.
 
-`bodies` holds celestial body parameters from the configuration file plus 
-calculated attributes.    
-The attribute `bodies[n].positions` stores all 3D 
-positions calculated during the simulation for each body (where n is the  
-zero-based index of the body).
+`bodies` holds celestial-body parameters from the configuration file, along with calculated attributes.
 
-`results` contains all program parameters, star system parameters and 
-transit data (transit times, impact parameters, ...).    
-The content of `results` will also be stored in the [results file](Results).
+`observations` contains all observations (flux, radial velocity, transit times) and the corresponding computed values. It also contains simulated data.
 
-`sim_flux` contains the total luminosity over time calculated during 
-the simulation.
+`results` contains all program parameters, stellar-system parameters, and transit data (transit times, impact parameters, ...).
 
-Printing these objects provides just basic information. For a comprehensive 
-view of the available data, use a debugger to inspect the objects in detail 
-or refer to the saved [results file](Results). 
+The content of `results` is also stored in the [results file](Results).
 
+Printing these objects provides only basic information. For a comprehensive view of the available data, use a debugger to inspect the objects in detail or refer to the saved [results file](Results).
