@@ -10,12 +10,12 @@ files in folder "debug".
 * conservation of momentum and the center of mass motion.
 ### 0.2.20  Correct handling of secondary stars
 ### 0.2.21  Configfile errorproofing
-### 0.2.22  Example videos
+### 0.2.22.1  Example videos (RELEASE)
 * TIC470710327 (with hacked velocity correction)
 * TOI-4504 / TIC349972412 (1 star, 2 transiting planets, 1 non-transiting planet)
 ### 0.3.0   Limb darkening alternative models/parameters
 ### 0.3.1   Check if ffmpeg is available
-### 0.3.2   Parameter output to JSON-File
+### 0.3.2   Parameter output to JSON-File (RELEASE)
 * b (Transit Impact parameter): minimum projected separation at the time of transit, in stellar radii
     Bug Gefahr: der relative Radius bezieht sich auf den verdeckten Koerper? Das waere bei sekundaeren Eclipses wohl unerwuenscht
 * Transit times:
@@ -74,7 +74,7 @@ files in folder "debug".
     * Juliet: Project inactive?
     * exoplanet: Project inactive?
     * Exofast? Seems professionell. Doubtful if it works on Windows .
-### 0.4.3 Fitting TOI-4504
+### 0.4.3 Fitting TOI-4504 (RELEASE)
 ### 0.5 Partial Rebound integration
 * CurveSimulator now uses Rebound for integration and for calculating results (T1, T2, TT, T3, T4, depth, impact).
 ### 0.5.2
@@ -109,14 +109,14 @@ in section Video.
 * rebound is now called with the option jacobimasses=True in order to ensure 
 compatibility with Exostriker, FastTTV and for example Almenera's use of 
 rebound.
-### 0.6.0 Preparing new release
+### 0.6.0 Preparing new release (RELEASE)
 * if bodies have parameter `primary` then Rebound considers orbit parameters 
   to be astrocentric, otherwise Jacobian 
 * Parameter rv_body is now only mandatory in config file when it is actually 
   used.
 * new parameters rv_offset and rv_jitter for stars
 * robust check for required columns when reading RV/TT/Flux-Data from files.
-### 0.6.1 Preparing new release
+### 0.6.1 Preparing new release (RELEASE)
 ### 0.6.2 Sector Parameters + New Config Parameters
 * sector_params_file: offset and jitter per sector as additional fitting 
   parameters
@@ -138,9 +138,9 @@ rebound.
   calculation)
 * Prevented redundant tt residual plot
 * null and NaN values removed from JSON results
-### 0.6.3 Derived Parameters
+### 0.6.3 Derived Parameters (RELEASE)
 * Just a first little test. Tag `# derivedparams`
-### 0.6.3.1 Package compatibilities
+### 0.6.3.1 Package compatibilities (RELEASE)
 * works now with all numpy versions (np.trapezoid vs. np.trapz)
 * insists now on rebound version >= 5.1.1
 * removed cs_flux_data from package because that makes CurveSimulator 
@@ -149,7 +149,7 @@ rebound.
 * Bugfix mcmc backend
 * Parameters result_file, video_file, sim_flux_file are now supposed to be 
   just filenames. Files are stored in result_directory.
-### 0.6.4.1 Package Administration
+### 0.6.4.1 Package Administration (RELEASE)
 * Now based on pyproject.toml instead of setup.py
 ### 0.6.5 Normal Priors
 * Now you can specify fitting parameters with 6 instead of 4 paramers where 
@@ -159,10 +159,14 @@ rebound.
   integrator
 * Renamed lightcurve and rv plots to upper and lower plot. In the future, 
   these plots will be able to show other measures than flux and rv.
-### 0.6.6 VideoPlot: more parameters
+### 0.6.6 VideoPlot: more parameters (RELEASE)
 * In videos, every color, fontsize, label position and more can now be 
   controlled via the configuration file.
-### 0.6.7.1 Observations
+### 0.6.7.1 Observations (RELEASE)
 * All observations and their corresponding computed values are now 
   collected in a single object and made accessible through the Python API 
-  via the `observations` attribute.  
+  via the `observations` attribute.
+### 0.6.7.3 Nicer Plots
+* Plots with one figure per fitting parameter now look better for 
+  very few and very many fitting parameters (histograms, traces, 
+  autocorrelation)
