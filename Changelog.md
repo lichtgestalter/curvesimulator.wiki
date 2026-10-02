@@ -170,3 +170,9 @@ rebound.
 * Plots with one figure per fitting parameter now look better for 
   very few and very many fitting parameters (histograms, traces, 
   autocorrelation)
+### 0.6.7.4 Video: x,y offset
+* New configuration parameters: Offset in x and y direction for both 
+  animations. Offset = 0 : The system's center of mass is in the center of 
+  the plot.
+### 0.6.7.5 Robust Configuration
+* Additional plausibility checks for most configuration parameters.
