@@ -174,5 +174,5 @@ rebound.
 * New configuration parameters: Offset in x and y direction for both 
   animations. Offset = 0 : The system's center of mass is in the center of 
   the plot.
-### 0.6.7.5 Robust Configuration
+### 0.6.7.5 Robust Configuration (RELEASE)
 * Additional plausibility checks for most configuration parameters.
