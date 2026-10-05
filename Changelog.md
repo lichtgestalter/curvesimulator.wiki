@@ -176,6 +176,6 @@ rebound.
   the plot.
 ### 0.6.7.5 Robust Configuration (RELEASE)
 * Additional plausibility checks for most configuration parameters.
-### 0.6.7.6 WASP-94
+### 0.6.7.6 WASP-94 (RELEASE)
 * New parameter print_initial_body_states 
 * Added videos of WASP-94
