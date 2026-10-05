@@ -167,12 +167,15 @@ rebound.
   collected in a single object and made accessible through the Python API 
   via the `observations` attribute.
 ### 0.6.7.3 Nicer Plots
-* Plots with one figure per fitting parameter now look better for 
-  very few and very many fitting parameters (histograms, traces, 
-  autocorrelation)
+* Plots with one figure per fitting parameter now have a reasonable layout 
+  for very few and very many fitting parameters too. (Histograms, traces, 
+  autocorrelation.)
 ### 0.6.7.4 Video: x,y offset
 * New configuration parameters: Offset in x and y direction for both 
   animations. Offset = 0 : The system's center of mass is in the center of 
   the plot.
 ### 0.6.7.5 Robust Configuration (RELEASE)
 * Additional plausibility checks for most configuration parameters.
+### 0.6.7.6 WASP-94
+* New parameter print_initial_body_states 
+* Added videos of WASP-94
