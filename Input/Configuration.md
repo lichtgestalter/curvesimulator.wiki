@@ -103,7 +103,7 @@ All parameters with their explanatory comments can also be viewed in
 
 | Section / Parameter           | Comment                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Default Value                                                                                                                                                                                                                               | Example Value                                                                                                                                                                                                                               |
 |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **[Astronomical Constants]** | Do not remove any parameters from this section! You may use the constants defined in this section in all subsequent sections, e.g. "scope_left = 1.9 * au". | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[Astronomical Constants]** | Do not remove any parameters from this section! You may use the constants defined in this section in all subsequent sections, e.g. "scope_left = 1.9 * au". | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | g | [m^3 / (kg * s^2)] Gravitational constant | 6.67430e-11 | 6.67430e-11 |
 | au | [m]   Astronomical unit | 1.495978707e11 | 1.495978707e11 |
 | l_sun | [W]   Solar luminosity | 3.828e26 | 3.828e26 |
@@ -120,7 +120,7 @@ All parameters with their explanatory comments can also be viewed in
 | year | [s]   Julian year | 60 * 60 * 24 * 365.25 | 60 * 60 * 24 * 365.25 |
 | rad2deg | Conversion factor: radians to degrees (180 / π) | 57.29577951308232 | 57.29577951308232 |
 |  |  |  |  |
-| **[Results]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[Results]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | results_directory | Results are saved in the next available numbered subdirectory. | . | ../results/mcmc |
 | comment | Optional comment for use via the Python API e.g. as the title of result plots. | No comment | TESS Sectors 21 - 98 |
 | verbose | If False, only error messages are printed to the console. Useful when running MCMC. | False | True |
@@ -136,7 +136,7 @@ All parameters with their explanatory comments can also be viewed in
 | scale | Dictionary: Conversion factors applied to each parameter so that values are displayed in the units specified in parameter unit. | {"mass": 1/m_jup, "radius": 1/r_jup, "e": 1, "i": rad2deg, "P": 1/day, "a": 1/au, "Omega": rad2deg, "omega": rad2deg, "pomega": rad2deg, "L": rad2deg, "ma": rad2deg, "ea": rad2deg, "nu": rad2deg, "T": 1, "rv_offset": 1, "rv_jitter": 1} | {"mass": 1/m_jup, "radius": 1/r_jup, "e": 1, "i": rad2deg, "P": 1/day, "a": 1/au, "Omega": rad2deg, "omega": rad2deg, "pomega": rad2deg, "L": rad2deg, "ma": rad2deg, "ea": rad2deg, "nu": rad2deg, "T": 1, "rv_offset": 1, "rv_jitter": 1} |
 | free_parameters | Integer: Relevant in single runs only. Used to calculate the correct p-values. | None | 15 |
 |  |  |  |  |
-| **[Simulation]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[Simulation]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | action | Allowed values: mcmc (MCMC fit), lmfit (least-squares fit), single_run (run one simulation), guifit (upcoming feature), results_only (upcoming feature, read existing results and generate reports) | None | single_run |
 | integrator | REBOUND parameter. CurveSimulator uses WHFAST for single star systems, otherwise IAS15. You can overrule this by specifying this parameter. | None | ias15 |
 | jacobi_masses | REBOUND parameter. See https://rebound.hanno-rein.de/ipython_examples/OrbitalElements/ . | True | False |
@@ -150,7 +150,7 @@ All parameters with their explanatory comments can also be viewed in
 | computed_flux_file | If specified, the computed flux is saved to this CSV file into the <results_directory>. Has columns time, flux, and flux_err. Column time is identical in sim_flux_file and computed_flux_file. Filename only (contains no path). | None | com001.csv |
 | rv_body_name | Name of the relevant star for radial velocity measurements. There can be max one RV body. | None | TOI4504 |
 |  |  |  |  |
-| **[Fitting]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[Fitting]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | lmfit_method | LMfit parameter specifying the optimization algorithm. Try powell, nelder, or differential_evolution. See https://lmfit.github.io/lmfit-py/fitting.html . | powell | nelder |
 | ls_chunk_size | Integer: Number of least square runs before process queue gets emptied and multiprocessing restarts. | 1000 | 1000 |
 | ls_steps | Integer: Total number of least square runs. Simply use a huge number and stop the program when the results are stable. | 1000000 | 10000 |
@@ -172,13 +172,13 @@ All parameters with their explanatory comments can also be viewed in
 | eclipsees_names | Only transits across these bodies are considered when fitting transit times or when calculating transit parameters. Separate body names with commas. Eclipsees must have luminosity and limb darkening. | None | TOI4504 |
 | rv_file | Radial velocity measurements. Expected columns are time, rv and rv_err. | None | ../data/TOI-4504/rv.csv |
 |  |  |  |  |
-| **[Video]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[Video]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | video_file | The generated video is saved to this file into the <results_directory>. Comment out this parameter to disable video generation. Filename only (contains no path). | None | First_Transit.mp4 |
 | frames | Integer: Number of video frames. Increasing this value increases both rendering time and animation length. | 250 | 80 |
 | fps | Integer: Frames per second. Set to 25 or higher for good quality. Higher values make the animation play faster and shorten its duration. | 25 | 30 |
 | clockwise | When viewed from above, do the bodies orbit their primary clockwise? (The x‑coordinates in video plots swap sign if clockwise is false.) | False | True |
 |  |  |  |  |
-| **[VideoScale]** | Controls the visual scale of objects in the animation. | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[VideoScale]** | Controls the visual scale of objects in the animation. | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | offset_x_left | [m] The left plot is centered on (offset_x_left, offset_y_left). A higher offset moves bodies to the left. | 0 | 0.2 * au |
 | offset_y_left | [m] The left plot is centered on (offset_x_left, offset_y_left). A higher offset moves bodies down. | 0 | 0.2 * au |
 | scope_left | [m] The left plot displays the region [-scope_left + offset, scope_left + offset] in x and y direction. | au | 0.3 * au |
@@ -195,7 +195,7 @@ All parameters with their explanatory comments can also be viewed in
 | min_radius | [%] If autoscaling is enabled, the smallest celestial body has this radius relative to the plot size. Radius = 100 would fill the entire plot. | 0.4 | 0.4 |
 | max_radius | [%] If autoscaling is enabled, the largest celestial body has this radius relative to the plot size. Radius = 100 would fill the entire plot. If necessary, scaling is performed logarithmically instead of linearly. | 2.0 | 2.0 |
 |  |  |  |  |
-| **[VideoPlot]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[VideoPlot]** |   | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | video_background_color | Specify all colors in this configuration file as RGB tuples e.g. 0.5, 0.2, 0.9 or as strings (e.g. white.) | xkcd:black | blue |
 | video_text_color | Color of all texts apart from main title. Also color of all tics and scale bars. | xkcd:light gray | white |
 | separator_line_color | Color of vertical separator line between left plot and right plot. | xkcd:medium gray | white |
@@ -238,7 +238,7 @@ All parameters with their explanatory comments can also be viewed in
 | xlim | Left and right views show x-values between -xlim and +xlim. Adjust this parameter only if the plots in the video do not fit on your screen. | 1.25 | 1.25 |
 | ylim | Left and right views show y-values between -ylim and +ylim. Adjust this parameter only if the plots in the video do not fit on your screen. | 1.0 | 1.0 |
 |  |  |  |  |
-| **[All Body Parameters]** | All subsequent sections define celestial bodies in the simulation. Section names define the body names. REBOUND supports only plain ASCII characters in body names. When Jacobi coordinates are used, bodies must be ordered from the inside out (e.g., star, inner planet, outer planet). This section is intended solely as a reference example. It specifies every supported parameter, although many of them are mutually exclusive or redundant, and therefore should not be used as an actual body definition. | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 |
+| **[All Body Parameters]** | All subsequent sections define celestial bodies in the simulation. Section names define the body names. REBOUND supports only plain ASCII characters in body names. When Jacobi coordinates are used, bodies must be ordered from the inside out (e.g., star, inner planet, outer planet). This section is intended solely as a reference example. It specifies every supported parameter, although many of them are mutually exclusive or redundant, and therefore should not be used as an actual body definition. | 🟨🟨🟨🟨🟨🟨🟨🟨 | 🟨🟨🟨🟨🟨🟨🟨🟨 |
 | file | Upcoming feature: Load all body parameters from this file. If file is not None, all other parameters in this section are ignored. | None | TOI4504c.bdy |
 | color | [1]*3 RGB values used in the animation. All three values must be between 0 and 1. | None | 0.99, 0.99, 0.11 |
 | image_file_left | Experimental: Use this image to represent the body in videos instead of the default circle. Image dimensions may not match the body size. | None | star_large.png |
