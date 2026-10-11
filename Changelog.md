@@ -179,3 +179,6 @@ rebound.
 ### 0.6.7.6 WASP-94 (RELEASE)
 * New parameter print_initial_body_states 
 * Added videos of WASP-94
+### 0.6.7.7 e, omega to u, v conversion
+* fitting parameters u, v instead of e, omega:
+  u = sqrt(e)*sin(omega) and v = sqrt(e)*cos(omega)
