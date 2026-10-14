@@ -180,5 +180,6 @@ rebound.
 * New parameter print_initial_body_states 
 * Added videos of WASP-94
 ### 0.6.7.7 e, omega to u, v conversion
-* fitting parameters u, v instead of e, omega:
+* Fitting parameters u, v instead of e, omega:
   u = sqrt(e)*sin(omega) and v = sqrt(e)*cos(omega)
+* Added plot with reduced chi^2 development during fitting.
