@@ -21,3 +21,9 @@ Find these files in the CurveSimulator repository under doc/examples/2.
 | config2.ini                    | This configuration file controls what CurveSimulator does.  A copy is saved in the result directory. |
 | **Output:**                    | Created by CurveSimulator in this example.                                                           |
 | Subdirectories 0000, 0001, ... | Contain the video and a JSON file with transit parameters, body parameters, fit quality, and more.   |
+
+## Experiment with the video options
+
+In the configuration file `config2.ini`, remove the semicolon at the 
+beginning of a few lines in the `VideoPlot` section to activate them, and 
+see how this changes the video when you run `run_example2.py` again.  
