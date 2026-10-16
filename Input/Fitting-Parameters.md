@@ -13,10 +13,11 @@ values, while parameters specified as tuples of four or six numbers
 (separated by commas) are treated as fitting parameters.  
   - The first item of the tuple is the initial value.  
   - The second and third items are the lower and upper bounds.  
-  - The fourth item is the standard deviation used to generate random, normally 
-    distributed starting values around the initial value. If you want (almost) 
-    uniformly distributed starting values, just specify a standard deviation 
-    several times larger than the interval breadth [lower bound; upper bound].
+  - The fourth item is the spread, i.e. the standard deviation used to generate 
+    random, normally distributed starting values around the initial value. 
+    If you want (almost) uniformly distributed starting values, just specify 
+    a standard deviation several times larger than the interval breadth 
+    [lower bound; upper bound].   
 
 In order to add a (informed) normal prior, specify two more items:
   - The fifth item is the prior mean/expectation.
