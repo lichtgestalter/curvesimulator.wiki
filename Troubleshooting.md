@@ -1,5 +1,10 @@
 If MCMC seems to behave erratically and cannot find a good best fit, try the following:
 
+- Instead of fitting flux observations with mcmc from the start, 
+  - first use transit times observations instead and fit them with lmfit,
+  - then fit transit times observations  with mcmc.
+  - This should provide you with good start values of many parameters for 
+    fitting flux with mcmc.
 - If you already know good fitting values for the 
   [fitting parameters](Fitting-Parameters): 
   - Use them as initial values (1st value of the parameter in the configuration file).
