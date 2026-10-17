@@ -17,7 +17,8 @@
 
 #### Output
   - [[Video]]
-  - [[Results]]
+  - [Single-Run Results](Single-Run-Results)
+  - [MCMC Results](MCMC-Results)
 
 [[Contact the Developers]]
 

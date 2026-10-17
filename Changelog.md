@@ -183,3 +183,6 @@ rebound.
 * Fitting parameters u, v instead of e, omega:
   u = sqrt(e)*sin(omega) and v = sqrt(e)*cos(omega)
 * Added plot with reduced chi^2 development during fitting.
+### 0.6.7.8 Result control
+* Now you can control with result_control.txt which results will be 
+  generated while fitting.
