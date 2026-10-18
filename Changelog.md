@@ -186,3 +186,4 @@ rebound.
 ### 0.6.7.8 Result control
 * Now you can control with result_control.txt which results will be 
   generated while fitting.
+* Console output is now being saved in console.txt
