@@ -15,16 +15,17 @@ chi_squared                      # Plot the development of reduced chi squared d
 
 # All lines after the first line that starts with # are ignored.
 
+acceptance                       # Plot the acceptance fraction: acceptance.png.
+all                              # Generates all results!
+autocorrelation_function         # Plot the autocorrelation function per fitting parameter: autocorrelation.png.
+corner                           # Plot the pairwise relation of the fitting parameters in a scatter-plot matrix: corner.png.
+histogram                        # Plot one or more histograms per fitting parameter (see configuration parameter bins): histograms_{bins}.png.
 integrated_autocorrelation_time  # Plot the integrated autocorrelation time per fitting parameter: int_autocorr_time.png and steps_per_i_ac_time.png.
 mcmc_results                     # Save results_mcmc.json.
 save_bodies                      # Save the maximum-likelihood parameters of each body as a separate file with the extension .bdy.
 traces                           # Plot the traces/walkers per fitting parameter: traces.png.
 tt_delta                         # Plot observed vs. computed transit midpoints: tt_delta.png.
 tt_multi_delta                   # Plot the development of computed transit midpoints during fitting: tt_delta_delta.png.
-acceptance                       # Plot the acceptance fraction: acceptance.png.
-autocorrelation_function         # Plot the autocorrelation function per fitting parameter: autocorrelation.png.
-corner                           # Plot the pairwise relation of the fitting parameters in a scatter-plot matrix: corner.png.
-histogram                        # Plot one or more histograms per fitting parameter (see configuration parameter bins): histograms_{bins}.png.
 ```
 
 - Place this file into your working directory (where the python script is, 
