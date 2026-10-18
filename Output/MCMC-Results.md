@@ -4,7 +4,7 @@
 - You can modify this file while the fitting is running.
 - This allows you for example to save a lot of time by generating no or very 
   few results in the early stages of your fitting run. 
-- Later you can generate more results or all of them, simply by adding the 
+- Later you can generate more results. Or all of them, simply by adding the 
   command `all` to the file.    
 
 In this example, only the first and second result will be generated:
@@ -29,17 +29,34 @@ histogram                        # Plot one or more histograms per fitting param
 
 - Place this file into your working directory (where the python script is, 
 that you are executing).
-- After an MCMC chunk has finished being calculated, this file is re-read.
+- After each MCMC chunk has been calculated, this file is re-read.
+- All lines after the first line that starts with `#` are ignored.
 - All lines containing a valid command cause the creation of specific result 
   files/plots.
-- All lines after the first line that starts with `#` are ignored.
 - If the file is empty, or if a line starting with `#` appears before any 
   command lines, no results are generated.
 - If the file does not exist or contains the command `all`, all results are 
   generated.
 
 ### results_mcmc.json
-- ...
+This JSON file describes a MCMC fitting process and the resulting 
+fitting parameters.    
+It has a hierarchical structure with nested dictionaries and lists and 3 or 
+4 main keys at the top level: 
+
+* `CurveSimulator Documentation`: A string providing a URL to 
+  CurveSimulator's documentation.
+
+* `MCMC Performance`: A dictionary containing various parameters related to 
+  the runtime and performance of the MCMC fitting process. When fitting 
+  transit midpoints, it also contains information on fit quality.
+
+* `Fitting Parameters`: A dictionary containing statistics for each fitting 
+  parameter separately (mean, median, hdi, standard deviation, ...)
+
+* `measured_tt_list`: When fitting transit midpoints, this dictionary 
+  contains information on observed vs. computed transit times.
+
 
 ### Other Results and their commands in result_control.txt
 - `all`   Generates all results
