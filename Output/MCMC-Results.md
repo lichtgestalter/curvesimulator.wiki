@@ -35,8 +35,9 @@ that you are executing).
   files/plots.
 - If the file is empty, or if a line starting with `#` appears before any 
   command lines, no results are generated.
-- If the file does not exist or contains the command `all`, all results are 
-  generated.
+- If the file contains the command `all`, all results are generated.
+- If the file does not exist, all results are generated and you will get a 
+  warning message.
 
 ### results_mcmc.json
 This JSON file describes a MCMC fitting process and the resulting 
