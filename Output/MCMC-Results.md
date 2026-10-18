@@ -54,7 +54,7 @@ It has a hierarchical structure with nested dictionaries and lists and 3 or
   transit midpoints, it also contains information on fit quality.
 
 * `Fitting Parameters`: A dictionary containing statistics for each fitting 
-  parameter separately (mean, median, hdi, standard deviation, ...)
+  parameter separately (mean, median, hdi, standard deviation, histogram, ...)
 
 * `measured_tt_list`: When fitting transit midpoints, this dictionary 
   contains information on observed vs. computed transit times.
