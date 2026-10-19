@@ -187,7 +187,8 @@ rebound.
 * Now you can control with result_control.txt which results will be 
   generated while fitting.
 * Console output is now being saved in console.txt
-### 0.6.7.9 separate result/fitting time
+### 0.6.7.9 Separate result/fitting time
 * Performance metrics in result_mcmc.json now show time for result 
   generation and time for fitting separately. Steps/second is no longer 
   contaminated by result generation.
+### 0.6.7.10 Individual units for each body
