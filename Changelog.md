@@ -183,7 +183,7 @@ rebound.
 * Fitting parameters u, v instead of e, omega:
   u = sqrt(e)*sin(omega) and v = sqrt(e)*cos(omega)
 * Added plot with reduced chi^2 development during fitting.
-### 0.6.7.8 Result control
+### 0.6.7.8 Result control (RELEASE)
 * Now you can control with result_control.txt which results will be 
   generated while fitting.
 * Console output is now being saved in console.txt
@@ -192,3 +192,5 @@ rebound.
   generation and time for fitting separately. Steps/second is no longer 
   contaminated by result generation.
 ### 0.6.7.10 Individual units for each body
+Overrule the units of section [Results] for a specific body for parameters 
+mass, radius, P, a and T.
