@@ -194,3 +194,6 @@ rebound.
 ### 0.6.7.10 Individual units for each body
 Overrule the units of section [Results] for a specific body for parameters 
 mass, radius, P, a and T.
+### 0.6.8 Integrating backwards (RELEASE)
+Epoch may now lie before, within, or after the simulation interval. We 
+recommend placing it at or slightly before sim_start.
