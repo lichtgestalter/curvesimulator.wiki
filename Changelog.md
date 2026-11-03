@@ -197,3 +197,7 @@ mass, radius, P, a and T.
 ### 0.6.8 Integrating backwards (RELEASE)
 Epoch may now lie before, within, or after the simulation interval. We 
 recommend placing it at or slightly before sim_start.
+### 0.6.9 Fitting Limb Darkening (RELEASE)
+Limb darkening parameters can now be fitting parameters. Uses u1, u2 
+(quadratic law) internally. Config file also accepts a1, a2 (polynomial) and 
+q1, q2 (Kipping).
