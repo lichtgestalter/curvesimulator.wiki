@@ -7,17 +7,17 @@ Decimal separator is "."
 
 ### Columns
 
-| Name          | Unit | Description                                                                              |
-|---------------|------|------------------------------------------------------------------------------------------|
-| sector        | [1]  | An id that is shared by all observations with the same offset and jitter.                |
-| offset        | [1]  | Initial value for fitting. flux_corr = flux - offset.                                    |
-| offset_low    | [1]  | Lower bound for offset while fitting.                                                    |
-| offset_up     | [1]  | Upper bound for offset while fitting.                                                    |
-| offset_spread | [1]  | Standard deviation of the normally distributed starting values around the initial value. |
-| jitter        | [1]  | Initial value for fitting. flux_total_err = sqrt(flux_err^2 + jitter^2).                 |
-| jitter_low    | [1]  | Lower bound for jitter while fitting.                                                    |
-| jitter_up     | [1]  | Upper bound for jitter while fitting.                                                    |
-| jitter_spread | [1]  | Standard deviation of the normally distributed starting values around the initial value. |
+| Name          | Unit | Description                                                                                      |
+|---------------|------|--------------------------------------------------------------------------------------------------|
+| sector        | [1]  | (int) An id that is shared by all observations with the same offset and jitter.                  |
+| offset        | [1]  | (float) Initial value for fitting. flux_corr = flux - offset.                                    |
+| offset_low    | [1]  | (float) Lower bound for offset while fitting.                                                    |
+| offset_up     | [1]  | (float) Upper bound for offset while fitting.                                                    |
+| offset_spread | [1]  | (float) Standard deviation of the normally distributed starting values around the initial value. |
+| jitter        | [1]  | (float) Initial value for fitting. flux_total_err = sqrt(flux_err^2 + jitter^2).                 |
+| jitter_low    | [1]  | (float) Lower bound for jitter while fitting.                                                    |
+| jitter_up     | [1]  | (float) Upper bound for jitter while fitting.                                                    |
+| jitter_spread | [1]  | (float) Standard deviation of the normally distributed starting values around the initial value. |
 
 ### Example
 ```csv
