@@ -27,7 +27,6 @@
       - sector parameters
       - result_control.txt
   - all output files that were generated in this run
-  - the console output of this run, including the error message
 
 I will get back to you!
 
