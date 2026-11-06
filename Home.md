@@ -20,16 +20,16 @@ The software is continuously developed and improved.
 ### Fast and Robust Planetary System Parameter Estimation
 
 _CurveSimulator_ determines orbital parameters of exoplanet systems using 
-n-body simulations (rebound package).
+n-body simulations ([rebound package](https://rebound.hanno-rein.de/)).
 
 Markov Chain Monte Carlo (MCMC) samplers build the parameter 
-posteriors and obtain parameter uncertainties (emcee package).
+posteriors and obtain parameter uncertainties ([emcee package](https://emcee.readthedocs.io/en/stable/)).
 
 _CurveSimulator_ can process different types of observations: Flux, 
 transit times and radial velocity.
 
 For fast preliminary results, run least-squares fits on 
-observed transit times (LMfit package).
+observed transit times ([LMfit package](https://lmfit.github.io/lmfit-py/)).
 
 
 #### Output
