@@ -201,3 +201,7 @@ recommend placing it at or slightly before sim_start.
 Limb darkening parameters can now be fitting parameters. Uses u1, u2 
 (quadratic law) internally. Config file also accepts a1, a2 (polynomial) and 
 q1, q2 (Kipping).
+### 0.6.11 Redundant Body Parameters
+Single run results include now all alternative body parameters. Example: If a, 
+omega, ma were given in the config file, the results also include P, pomega, 
+nu, L, T and ea.
