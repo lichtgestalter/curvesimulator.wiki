@@ -206,5 +206,5 @@ Single run results include now all alternative body parameters. Example: If a,
 omega, ma were given in the config file, the results also include P, pomega, 
 nu, L, T and ea.
 ### 0.6.13 State Vector (RELEASE)
-Bodies now can be specified by their state vector (position and velocity) 
+Bodies can now be specified by their state vector (position and velocity) 
 instead of their Kepler Parameters.
