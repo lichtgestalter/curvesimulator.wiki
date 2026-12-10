@@ -208,3 +208,5 @@ nu, L, T and ea.
 ### 0.6.13 State Vector
 Bodies now can be specified by their state vector (position and velocity) 
 instead of their Kepler Parameters.
+### 0.6.14 (RELEASE)
+Prints version number into console
