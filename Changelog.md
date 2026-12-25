@@ -210,3 +210,5 @@ Bodies can now be specified by their state vector (position and velocity)
 instead of their Kepler Parameters.
 ### 0.6.14 (RELEASE)
 Prints version number into console
+### 0.6.15 Plot/video quality
+New configuration parameters for plots and videos: height, width, dpi.
